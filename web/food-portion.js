@@ -68,7 +68,7 @@ template.innerHTML = `
       left: calc(50% + var(--x) * var(--width));
       aspect-ratio: var(--ratio);
       filter: drop-shadow(0 4px 5px rgb(40 32 18 / 12%));
-      transition: transform 145ms ease-out, width 145ms ease-out, left 145ms ease-out, opacity 100ms;
+      transition: transform 145ms ease-out, width 145ms ease-out, left 145ms ease-out, opacity 100ms, --fp-fill-level 110ms ease-out;
     }
     img {
       position: absolute;
@@ -76,7 +76,15 @@ template.innerHTML = `
       width: 100%;
       height: 100%;
       object-fit: contain;
-      transition: clip-path 110ms ease-out, opacity 110ms;
+      transition: clip-path 110ms ease-out;
+    }
+    /* Add weights inside each vessel, including the alpha of the glass. */
+    .fill { isolation: isolate; }
+    .fill img {
+      /* Only neighboring frames contribute, even when a drag reverses. */
+      --offset: calc(var(--fp-fill-level) - var(--frame));
+      opacity: max(0, 1 - max(var(--offset), -1 * var(--offset)));
+      mix-blend-mode: plus-lighter;
     }
     .extra {
       position: absolute;
@@ -286,13 +294,17 @@ export class FoodPortion extends HTMLElement {
       this.#art.style.setProperty('--ratio', main.naturalWidth / main.naturalHeight)
       for (let i = 0; i < maxVisible; i++) {
         const sample = document.createElement('div')
-        sample.className = 'sample'
+        sample.className = food.mode === 'fill' ? 'sample fill' : 'sample'
         if (food.mode === 'pieces') {
           const ghost = main.cloneNode()
           ghost.style.opacity = '.1'
           sample.append(ghost)
         }
-        for (const image of images) sample.append(image.cloneNode())
+        for (const [frame, image] of images.entries()) {
+          const layer = image.cloneNode()
+          if (food.mode === 'fill') layer.style.setProperty('--frame', frame)
+          sample.append(layer)
+        }
         this.#art.append(sample)
       }
       this.#sync()
@@ -324,8 +336,8 @@ export class FoodPortion extends HTMLElement {
     this.#decrease.disabled = range.disabled || amount <= min
     this.#increase.disabled = range.disabled || amount + Number(range.step) > max + Number.EPSILON * max
     const unit = this.getAttribute('unit') || (this.#food?.mode === 'pieces' ? 'piece' : 'serving')
-    const label = amount === 1 ? unit : this.getAttribute('plural') || unit + 's'
-    this.#output.textContent = displayAmount(amount) + ' ' + (amount > 0 && amount < 1 ? unit : label)
+    const label = amount > 0 && amount <= 1 ? unit : this.getAttribute('plural') || unit + 's'
+    this.#output.textContent = displayAmount(amount) + ' ' + label
     range.setAttribute('aria-label', this.#food ? this.#food.name + ' portion' : 'Portion')
     const ofFood = this.#food ? ' of ' + this.#food.name : ''
     this.#increase.setAttribute('aria-label', 'Increase portion' + ofFood)
@@ -346,21 +358,18 @@ export class FoodPortion extends HTMLElement {
       const portion = Math.max(0, Math.min(1, visible - index))
       const x = Math.min(index * .76, span) - span / 2
       let scale = 1
+      let opacity = Math.min(1, portion * 10)
       if (this.#food.mode === 'pieces') {
         const cut = (1 - portion) * 100 + '%'
         sample.lastChild.style.clipPath = index ? 'inset(0 0 0 ' + cut + ')' : 'inset(0 ' + cut + ' 0 0)'
       } else if (this.#food.mode === 'fill') {
         const level = portion * sample.childElementCount
-        scale = Math.min(1, Math.sqrt(level))
-        // Keep the lower layer opaque so the cup behind it never shows through.
-        const lower = Math.max(0, Math.floor(level) - 1)
-        for (const [i, image] of Array.from(sample.children).entries()) {
-          image.style.opacity = i === lower ? 1 : i === lower + 1 ? Math.max(0, level - i) : 0
-        }
+        opacity = Math.min(1, Math.sqrt(level))
+        sample.style.setProperty('--fp-fill-level', Math.max(0, level - 1))
       } else {
         scale = Math.sqrt(portion)
       }
-      sample.style.opacity = Math.min(1, portion * 10)
+      sample.style.opacity = opacity
       sample.style.setProperty('--x', x)
       sample.style.transform = 'translate(-50%, -50%) scale(' + scale + ')'
     }
@@ -381,4 +390,9 @@ export class FoodPortion extends HTMLElement {
   }
 }
 
-if (!customElements.get('food-portion')) customElements.define('food-portion', FoodPortion)
+if (!customElements.get('food-portion')) {
+  // Animate a single position. Independent image transitions can lose opacity
+  // when interrupted. Older browsers simply update the position immediately.
+  CSS.registerProperty?.({ name: '--fp-fill-level', syntax: '<number>', inherits: true, initialValue: '0' })
+  customElements.define('food-portion', FoodPortion)
+}

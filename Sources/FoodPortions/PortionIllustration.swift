@@ -96,7 +96,7 @@ public struct PortionIllustration: View {
             let width = min(size.height * 1.35, size.width / max(1, CGFloat(plan.fractions.count)))
             HStack(spacing: 0) {
                 ForEach(plan.fractions.indices, id: \.self) { index in
-                    unit(plan.fractions[index])
+                    PortionUnit(food: food, fraction: plan.fractions[index], image: image)
                         .frame(width: width, height: size.height)
                 }
             }
@@ -116,8 +116,22 @@ public struct PortionIllustration: View {
         .accessibilityValue(Text(max(0, amount.isFinite ? amount : 0), format: .number))
         .allowsHitTesting(false)
     }
+}
 
-    @ViewBuilder private func unit(_ fraction: Double) -> some View {
+// Animate the amount, so a drag through a level boundary changes both images
+// together. An independent opacity animation would retain the previous level.
+@MainActor
+private struct PortionUnit: View, Animatable {
+    let food: FoodItem
+    var fraction: Double
+    let image: PortionImageLookup
+
+    var animatableData: Double {
+        get { fraction }
+        set { fraction = newValue }
+    }
+
+    var body: some View {
         switch PortionStyle(food: food, fraction: fraction) {
         case let .slice(path, fraction):
             artwork(path).mask {
@@ -130,10 +144,16 @@ public struct PortionIllustration: View {
             artwork(path).scaleEffect(scale)
         case let .fill(path, next, blend):
             ZStack {
-                artwork(path)
-                if let next, blend > 0 { artwork(next).opacity(blend) }
+                artwork(path).opacity(1 - blend)
+                if let next, blend > 0 {
+                    artwork(next).opacity(blend).blendMode(.plusLighter)
+                }
             }
-            .scaleEffect(min(1, sqrt(fraction * Double(food.levels?.count ?? 1))))
+            // Add the weighted pixels within one vessel, including its alpha.
+            // Keep the vessel size fixed even below the smallest illustration.
+            .compositingGroup()
+            .opacity(min(1, sqrt(fraction * Double(food.levels?.count ?? 1))))
+            .transaction { $0.animation = nil }
         }
     }
 

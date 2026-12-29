@@ -49,6 +49,7 @@ main {
   align-items: start; gap: var(--gap);
 }
 .preview {
+  container-type: inline-size;
   --fp-accent: var(--accent);
   grid-column: 2; grid-row: 1;
   position: sticky; top: 16px;
@@ -83,12 +84,39 @@ food-portion {
   min-height: 48px;
   padding: 6px; text-align: center;
 }
+#downloads { padding: 0; gap: 0; position: relative; }
+#downloads a { display: grid; place-items: center; min-height: 44px; }
+#downloads:not(.levels) a { padding: 6px; margin-left: 4px; }
+#downloads:not(.levels) a::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+#downloads.levels { flex: 0 0 auto; padding-inline: 12px 3px; }
+#downloads.levels svg { width: 16px; margin-right: 4px; }
+#png-label { color: var(--muted); font-size: .75rem; margin-right: 6px; }
+.levels a { min-width: 38px; border-radius: 999px; color: var(--accent); }
+.levels a:not(#download) { font-size: 1.05rem; }
+@container (min-width: 390px) {
+  .levels a { min-width: 44px; }
+}
+@container (315px <= width < 367px) {
+  .levels + #copy svg { display: none; }
+  #downloads.levels { padding-left: 8px; }
+  .levels a { min-width: 36px; }
+}
+@container (width < 315px) {
+  .actions:has(.levels) { flex-direction: column; align-items: stretch; }
+  #downloads.levels { justify-content: space-evenly; }
+}
 #copy, dialog button { background: var(--accent); color: white; border: none; }
 
 .library { grid-column: 1; grid-row: 1; }
-.library-top { margin: 4px 0 16px; }
+.library-top { margin-bottom: 8px; flex-wrap: wrap; row-gap: 0; }
+.fill-filter {
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 44px; cursor: pointer;
+  font-weight: 550; font-size: .9rem;
+}
+.fill-filter input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); cursor: pointer; }
 .library h2, dialog h2 { font-size: 1.45rem; }
-#count { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+#count { margin-right: auto; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
 .filters { margin-bottom: 20px; }
 .filters label { position: relative; }
 .filters label:first-child { flex: 1; min-width: 0; }
@@ -96,14 +124,14 @@ food-portion {
 .filters svg { position: absolute; top: calc(50% - 10px); color: var(--muted); pointer-events: none; }
 .filters label:first-child svg { left: 16px; }
 .filters label:last-child svg { right: 12px; }
-input, select {
+#search, select {
   appearance: none;
   width: 100%; height: 48px;
   border: 1px solid var(--line); border-radius: 14px;
   background: white;
 }
-input { padding-inline: 44px 12px; }
-input::placeholder { color: var(--muted); }
+#search { padding-inline: 44px 12px; }
+#search::placeholder { color: var(--muted); }
 select { font-weight: 500; padding-inline: 14px 40px; text-overflow: ellipsis; }
 .grid {
   display: grid; gap: 12px;
@@ -143,7 +171,7 @@ textarea { resize: vertical; background: var(--page); border: 1px solid var(--li
 dialog form { margin-top: 12px; text-align: right; }
 
 @media (hover: hover) {
-  .arrows button:enabled:hover, #download:hover, #more:hover, #clear:hover { background: #eeefe9; }
+  .arrows button:enabled:hover, #downloads:not(.levels):hover, .levels a:hover, #more:hover, #clear:hover { background: #eeefe9; }
   #copy:hover, dialog button:hover { background: #173e2d; }
   .tile:hover img { transform: translateY(-3px) scale(1.04); }
 }
@@ -170,7 +198,8 @@ dialog form { margin-top: 12px; text-align: right; }
   food-portion { --fp-height: clamp(112px, 19svh, 180px); --fp-gap: 2px; }
   .actions { padding-top: 10px; }
   .actions > * { min-height: 44px; gap: 5px; }
-  .library-top { margin-block: 6px 12px; }
+  .library-top { margin-block: 0 6px; gap: 7px; }
+  #count, .fill-filter { font-size: .82rem; }
   .library h2 { font-size: 1.25rem; }
   .filters { margin-bottom: 12px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 9px; }
@@ -182,14 +211,14 @@ dialog form { margin-top: 12px; text-align: right; }
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .filters, .actions { gap: 7px; }
   .filters label:first-child svg { left: 10px; }
-  input { padding-inline: 35px 6px; }
+  #search { padding-inline: 35px 6px; }
   select { padding-inline: 10px 30px; }
   .filters label:last-child svg { right: 7px; }
 }
 @media (max-width: 365px) {
   h1 { font-size: 1.325rem; gap: 6px; }
   .repo { font-size: .82rem; }
-  .actions svg { display: none; }
+  .actions > :not(.levels) svg { display: none; }
   .filters { flex-direction: column; align-items: stretch; }
   .filters label:last-child { max-width: 100%; }
 }

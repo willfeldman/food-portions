@@ -96,9 +96,15 @@
       "id": "blueberries",
       "name": "Blueberries",
       "category": "Fruit",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/blueberries.png",
-      "single": "images/blueberries-single.png"
+      "single": "images/blueberries-single.png",
+      "levels": [
+        "images/blueberries-1.png",
+        "images/blueberries-2.png",
+        "images/blueberries-3.png",
+        "images/blueberries.png"
+      ]
     },
     {
       "id": "banana",
@@ -153,9 +159,15 @@
       "id": "almonds",
       "name": "Almonds",
       "category": "Nuts and spreads",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/almonds.png",
-      "single": "images/almonds-single.png"
+      "single": "images/almonds-single.png",
+      "levels": [
+        "images/almonds-1.png",
+        "images/almonds-2.png",
+        "images/almonds-3.png",
+        "images/almonds.png"
+      ]
     },
     {
       "id": "kale",
@@ -356,33 +368,57 @@
       "id": "grapes",
       "name": "Grapes",
       "category": "Fruit",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/grapes.png",
-      "single": "images/grapes-single.png"
+      "single": "images/grapes-single.png",
+      "levels": [
+        "images/grapes-1.png",
+        "images/grapes-2.png",
+        "images/grapes-3.png",
+        "images/grapes.png"
+      ]
     },
     {
       "id": "cherries",
       "name": "Cherries",
       "category": "Fruit",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/cherries.png",
-      "single": "images/cherries-single.png"
+      "single": "images/cherries-single.png",
+      "levels": [
+        "images/cherries-1.png",
+        "images/cherries-2.png",
+        "images/cherries-3.png",
+        "images/cherries.png"
+      ]
     },
     {
       "id": "raspberries",
       "name": "Raspberries",
       "category": "Fruit",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/raspberries.png",
-      "single": "images/raspberries-single.png"
+      "single": "images/raspberries-single.png",
+      "levels": [
+        "images/raspberries-1.png",
+        "images/raspberries-2.png",
+        "images/raspberries-3.png",
+        "images/raspberries.png"
+      ]
     },
     {
       "id": "blackberries",
       "name": "Blackberries",
       "category": "Fruit",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/blackberries.png",
-      "single": "images/blackberries-single.png"
+      "single": "images/blackberries-single.png",
+      "levels": [
+        "images/blackberries-1.png",
+        "images/blackberries-2.png",
+        "images/blackberries-3.png",
+        "images/blackberries.png"
+      ]
     },
     {
       "id": "cantaloupe",
@@ -468,8 +504,14 @@
       "id": "peas",
       "name": "Peas",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/peas.png"
+      "mode": "fill",
+      "image": "images/peas.png",
+      "levels": [
+        "images/peas-1.png",
+        "images/peas-2.png",
+        "images/peas-3.png",
+        "images/peas.png"
+      ]
     },
     {
       "id": "sweet-potato",
@@ -617,71 +659,131 @@
       "id": "edamame",
       "name": "Edamame",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/edamame.png"
+      "mode": "fill",
+      "image": "images/edamame.png",
+      "levels": [
+        "images/edamame-1.png",
+        "images/edamame-2.png",
+        "images/edamame-3.png",
+        "images/edamame.png"
+      ]
     },
     {
       "id": "oatmeal",
       "name": "Oatmeal",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/oatmeal.png"
+      "mode": "fill",
+      "image": "images/oatmeal.png",
+      "levels": [
+        "images/oatmeal-1.png",
+        "images/oatmeal-2.png",
+        "images/oatmeal-3.png",
+        "images/oatmeal.png"
+      ]
     },
     {
       "id": "quinoa",
       "name": "Quinoa",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/quinoa.png"
+      "mode": "fill",
+      "image": "images/quinoa.png",
+      "levels": [
+        "images/quinoa-1.png",
+        "images/quinoa-2.png",
+        "images/quinoa-3.png",
+        "images/quinoa.png"
+      ]
     },
     {
       "id": "spaghetti",
       "name": "Spaghetti",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/spaghetti.png"
+      "mode": "fill",
+      "image": "images/spaghetti.png",
+      "levels": [
+        "images/spaghetti-1.png",
+        "images/spaghetti-2.png",
+        "images/spaghetti-3.png",
+        "images/spaghetti.png"
+      ]
     },
     {
       "id": "penne",
       "name": "Penne",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/penne.png"
+      "mode": "fill",
+      "image": "images/penne.png",
+      "levels": [
+        "images/penne-1.png",
+        "images/penne-2.png",
+        "images/penne-3.png",
+        "images/penne.png"
+      ]
     },
     {
       "id": "noodles",
       "name": "Noodles",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/noodles.png"
+      "mode": "fill",
+      "image": "images/noodles.png",
+      "levels": [
+        "images/noodles-1.png",
+        "images/noodles-2.png",
+        "images/noodles-3.png",
+        "images/noodles.png"
+      ]
     },
     {
       "id": "couscous",
       "name": "Couscous",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/couscous.png"
+      "mode": "fill",
+      "image": "images/couscous.png",
+      "levels": [
+        "images/couscous-1.png",
+        "images/couscous-2.png",
+        "images/couscous-3.png",
+        "images/couscous.png"
+      ]
     },
     {
       "id": "lentils",
       "name": "Lentils",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/lentils.png"
+      "mode": "fill",
+      "image": "images/lentils.png",
+      "levels": [
+        "images/lentils-1.png",
+        "images/lentils-2.png",
+        "images/lentils-3.png",
+        "images/lentils.png"
+      ]
     },
     {
       "id": "chickpeas",
       "name": "Chickpeas",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/chickpeas.png"
+      "mode": "fill",
+      "image": "images/chickpeas.png",
+      "levels": [
+        "images/chickpeas-1.png",
+        "images/chickpeas-2.png",
+        "images/chickpeas-3.png",
+        "images/chickpeas.png"
+      ]
     },
     {
       "id": "kidney-beans",
       "name": "Kidney beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/kidney-beans.png"
+      "mode": "fill",
+      "image": "images/kidney-beans.png",
+      "levels": [
+        "images/kidney-beans-1.png",
+        "images/kidney-beans-2.png",
+        "images/kidney-beans-3.png",
+        "images/kidney-beans.png"
+      ]
     },
     {
       "id": "white-bread",
@@ -764,15 +866,27 @@
       "id": "cream-cheese",
       "name": "Cream cheese",
       "category": "Dairy",
-      "mode": "serving",
-      "image": "images/cream-cheese.png"
+      "mode": "fill",
+      "image": "images/cream-cheese.png",
+      "levels": [
+        "images/cream-cheese-1.png",
+        "images/cream-cheese-2.png",
+        "images/cream-cheese-3.png",
+        "images/cream-cheese.png"
+      ]
     },
     {
       "id": "cottage-cheese",
       "name": "Cottage cheese",
       "category": "Dairy",
-      "mode": "serving",
-      "image": "images/cottage-cheese.png"
+      "mode": "fill",
+      "image": "images/cottage-cheese.png",
+      "levels": [
+        "images/cottage-cheese-1.png",
+        "images/cottage-cheese-2.png",
+        "images/cottage-cheese-3.png",
+        "images/cottage-cheese.png"
+      ]
     },
     {
       "id": "butter",
@@ -785,22 +899,40 @@
       "id": "milk",
       "name": "Milk",
       "category": "Dairy",
-      "mode": "serving",
-      "image": "images/milk.png"
+      "mode": "fill",
+      "image": "images/milk.png",
+      "levels": [
+        "images/milk-1.png",
+        "images/milk-2.png",
+        "images/milk-3.png",
+        "images/milk.png"
+      ]
     },
     {
       "id": "ice-cream",
       "name": "Ice cream",
       "category": "Desserts",
-      "mode": "serving",
-      "image": "images/ice-cream.png"
+      "mode": "fill",
+      "image": "images/ice-cream.png",
+      "levels": [
+        "images/ice-cream-1.png",
+        "images/ice-cream-2.png",
+        "images/ice-cream-3.png",
+        "images/ice-cream.png"
+      ]
     },
     {
       "id": "pudding",
       "name": "Pudding",
       "category": "Desserts",
-      "mode": "serving",
-      "image": "images/pudding.png"
+      "mode": "fill",
+      "image": "images/pudding.png",
+      "levels": [
+        "images/pudding-1.png",
+        "images/pudding-2.png",
+        "images/pudding-3.png",
+        "images/pudding.png"
+      ]
     },
     {
       "id": "chocolate",
@@ -848,118 +980,214 @@
       "id": "cashews",
       "name": "Cashews",
       "category": "Nuts and spreads",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/cashews.png",
-      "single": "images/cashews-single.png"
+      "single": "images/cashews-single.png",
+      "levels": [
+        "images/cashews-1.png",
+        "images/cashews-2.png",
+        "images/cashews-3.png",
+        "images/cashews.png"
+      ]
     },
     {
       "id": "peanuts",
       "name": "Peanuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/peanuts.png",
-      "single": "images/peanuts-single.png"
+      "single": "images/peanuts-single.png",
+      "levels": [
+        "images/peanuts-1.png",
+        "images/peanuts-2.png",
+        "images/peanuts-3.png",
+        "images/peanuts.png"
+      ]
     },
     {
       "id": "pistachios",
       "name": "Pistachios",
       "category": "Nuts and spreads",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/pistachios.png",
-      "single": "images/pistachios-single.png"
+      "single": "images/pistachios-single.png",
+      "levels": [
+        "images/pistachios-1.png",
+        "images/pistachios-2.png",
+        "images/pistachios-3.png",
+        "images/pistachios.png"
+      ]
     },
     {
       "id": "pecans",
       "name": "Pecans",
       "category": "Nuts and spreads",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/pecans.png",
-      "single": "images/pecans-single.png"
+      "single": "images/pecans-single.png",
+      "levels": [
+        "images/pecans-1.png",
+        "images/pecans-2.png",
+        "images/pecans-3.png",
+        "images/pecans.png"
+      ]
     },
     {
       "id": "walnuts",
       "name": "Walnuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
+      "mode": "fill",
       "image": "images/walnuts.png",
-      "single": "images/walnuts-single.png"
+      "single": "images/walnuts-single.png",
+      "levels": [
+        "images/walnuts-1.png",
+        "images/walnuts-2.png",
+        "images/walnuts-3.png",
+        "images/walnuts.png"
+      ]
     },
     {
       "id": "peanut-butter",
       "name": "Peanut butter",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/peanut-butter.png"
+      "mode": "fill",
+      "image": "images/peanut-butter.png",
+      "levels": [
+        "images/peanut-butter-1.png",
+        "images/peanut-butter-2.png",
+        "images/peanut-butter-3.png",
+        "images/peanut-butter.png"
+      ]
     },
     {
       "id": "almond-butter",
       "name": "Almond butter",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/almond-butter.png"
+      "mode": "fill",
+      "image": "images/almond-butter.png",
+      "levels": [
+        "images/almond-butter-1.png",
+        "images/almond-butter-2.png",
+        "images/almond-butter-3.png",
+        "images/almond-butter.png"
+      ]
     },
     {
       "id": "chia-seeds",
       "name": "Chia seeds",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/chia-seeds.png"
+      "mode": "fill",
+      "image": "images/chia-seeds.png",
+      "levels": [
+        "images/chia-seeds-1.png",
+        "images/chia-seeds-2.png",
+        "images/chia-seeds-3.png",
+        "images/chia-seeds.png"
+      ]
     },
     {
       "id": "sunflower-seeds",
       "name": "Sunflower seeds",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/sunflower-seeds.png"
+      "mode": "fill",
+      "image": "images/sunflower-seeds.png",
+      "levels": [
+        "images/sunflower-seeds-1.png",
+        "images/sunflower-seeds-2.png",
+        "images/sunflower-seeds-3.png",
+        "images/sunflower-seeds.png"
+      ]
     },
     {
       "id": "pumpkin-seeds",
       "name": "Pumpkin seeds",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/pumpkin-seeds.png"
+      "mode": "fill",
+      "image": "images/pumpkin-seeds.png",
+      "levels": [
+        "images/pumpkin-seeds-1.png",
+        "images/pumpkin-seeds-2.png",
+        "images/pumpkin-seeds-3.png",
+        "images/pumpkin-seeds.png"
+      ]
     },
     {
       "id": "honey",
       "name": "Honey",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/honey.png"
+      "mode": "fill",
+      "image": "images/honey.png",
+      "levels": [
+        "images/honey-1.png",
+        "images/honey-2.png",
+        "images/honey-3.png",
+        "images/honey.png"
+      ]
     },
     {
       "id": "maple-syrup",
       "name": "Maple syrup",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/maple-syrup.png"
+      "mode": "fill",
+      "image": "images/maple-syrup.png",
+      "levels": [
+        "images/maple-syrup-1.png",
+        "images/maple-syrup-2.png",
+        "images/maple-syrup-3.png",
+        "images/maple-syrup.png"
+      ]
     },
     {
       "id": "strawberry-jam",
       "name": "Strawberry jam",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/strawberry-jam.png"
+      "mode": "fill",
+      "image": "images/strawberry-jam.png",
+      "levels": [
+        "images/strawberry-jam-1.png",
+        "images/strawberry-jam-2.png",
+        "images/strawberry-jam-3.png",
+        "images/strawberry-jam.png"
+      ]
     },
     {
       "id": "hummus",
       "name": "Hummus",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/hummus.png"
+      "mode": "fill",
+      "image": "images/hummus.png",
+      "levels": [
+        "images/hummus-1.png",
+        "images/hummus-2.png",
+        "images/hummus-3.png",
+        "images/hummus.png"
+      ]
     },
     {
       "id": "guacamole",
       "name": "Guacamole",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/guacamole.png"
+      "mode": "fill",
+      "image": "images/guacamole.png",
+      "levels": [
+        "images/guacamole-1.png",
+        "images/guacamole-2.png",
+        "images/guacamole-3.png",
+        "images/guacamole.png"
+      ]
     },
     {
       "id": "salsa",
       "name": "Salsa",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/salsa.png"
+      "mode": "fill",
+      "image": "images/salsa.png",
+      "levels": [
+        "images/salsa-1.png",
+        "images/salsa-2.png",
+        "images/salsa-3.png",
+        "images/salsa.png"
+      ]
     },
     {
       "id": "pizza",
@@ -1042,22 +1270,40 @@
       "id": "chicken-soup",
       "name": "Chicken soup",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/chicken-soup.png"
+      "mode": "fill",
+      "image": "images/chicken-soup.png",
+      "levels": [
+        "images/chicken-soup-1.png",
+        "images/chicken-soup-2.png",
+        "images/chicken-soup-3.png",
+        "images/chicken-soup.png"
+      ]
     },
     {
       "id": "mac-and-cheese",
       "name": "Mac and cheese",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/mac-and-cheese.png"
+      "mode": "fill",
+      "image": "images/mac-and-cheese.png",
+      "levels": [
+        "images/mac-and-cheese-1.png",
+        "images/mac-and-cheese-2.png",
+        "images/mac-and-cheese-3.png",
+        "images/mac-and-cheese.png"
+      ]
     },
     {
       "id": "chili",
       "name": "Chili",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/chili.png"
+      "mode": "fill",
+      "image": "images/chili.png",
+      "levels": [
+        "images/chili-1.png",
+        "images/chili-2.png",
+        "images/chili-3.png",
+        "images/chili.png"
+      ]
     },
     {
       "id": "chicken-nugget",
@@ -1077,113 +1323,209 @@
       "id": "coffee",
       "name": "Coffee",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/coffee.png"
+      "mode": "fill",
+      "image": "images/coffee.png",
+      "levels": [
+        "images/coffee-1.png",
+        "images/coffee-2.png",
+        "images/coffee-3.png",
+        "images/coffee.png"
+      ]
     },
     {
       "id": "tea",
       "name": "Tea",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/tea.png"
+      "mode": "fill",
+      "image": "images/tea.png",
+      "levels": [
+        "images/tea-1.png",
+        "images/tea-2.png",
+        "images/tea-3.png",
+        "images/tea.png"
+      ]
     },
     {
       "id": "soda",
       "name": "Soda",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/soda.png"
+      "mode": "fill",
+      "image": "images/soda.png",
+      "levels": [
+        "images/soda-1.png",
+        "images/soda-2.png",
+        "images/soda-3.png",
+        "images/soda.png"
+      ]
     },
     {
       "id": "orange-juice",
       "name": "Orange juice",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/orange-juice.png"
+      "mode": "fill",
+      "image": "images/orange-juice.png",
+      "levels": [
+        "images/orange-juice-1.png",
+        "images/orange-juice-2.png",
+        "images/orange-juice-3.png",
+        "images/orange-juice.png"
+      ]
     },
     {
       "id": "lemonade",
       "name": "Lemonade",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/lemonade.png"
+      "mode": "fill",
+      "image": "images/lemonade.png",
+      "levels": [
+        "images/lemonade-1.png",
+        "images/lemonade-2.png",
+        "images/lemonade-3.png",
+        "images/lemonade.png"
+      ]
     },
     {
       "id": "berry-smoothie",
       "name": "Berry smoothie",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/berry-smoothie.png"
+      "mode": "fill",
+      "image": "images/berry-smoothie.png",
+      "levels": [
+        "images/berry-smoothie-1.png",
+        "images/berry-smoothie-2.png",
+        "images/berry-smoothie-3.png",
+        "images/berry-smoothie.png"
+      ]
     },
     {
       "id": "beer",
       "name": "Beer",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/beer.png"
+      "mode": "fill",
+      "image": "images/beer.png",
+      "levels": [
+        "images/beer-1.png",
+        "images/beer-2.png",
+        "images/beer-3.png",
+        "images/beer.png"
+      ]
     },
     {
       "id": "red-wine",
       "name": "Red wine",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/red-wine.png"
+      "mode": "fill",
+      "image": "images/red-wine.png",
+      "levels": [
+        "images/red-wine-1.png",
+        "images/red-wine-2.png",
+        "images/red-wine-3.png",
+        "images/red-wine.png"
+      ]
     },
     {
       "id": "water",
       "name": "Water",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/water.png"
+      "mode": "fill",
+      "image": "images/water.png",
+      "levels": [
+        "images/water-1.png",
+        "images/water-2.png",
+        "images/water-3.png",
+        "images/water.png"
+      ]
     },
     {
       "id": "protein-shake",
       "name": "Protein shake",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/protein-shake.png"
+      "mode": "fill",
+      "image": "images/protein-shake.png",
+      "levels": [
+        "images/protein-shake-1.png",
+        "images/protein-shake-2.png",
+        "images/protein-shake-3.png",
+        "images/protein-shake.png"
+      ]
     },
     {
       "id": "mayonnaise",
       "name": "Mayonnaise",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/mayonnaise.png"
+      "mode": "fill",
+      "image": "images/mayonnaise.png",
+      "levels": [
+        "images/mayonnaise-1.png",
+        "images/mayonnaise-2.png",
+        "images/mayonnaise-3.png",
+        "images/mayonnaise.png"
+      ]
     },
     {
       "id": "mustard",
       "name": "Mustard",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/mustard.png"
+      "mode": "fill",
+      "image": "images/mustard.png",
+      "levels": [
+        "images/mustard-1.png",
+        "images/mustard-2.png",
+        "images/mustard-3.png",
+        "images/mustard.png"
+      ]
     },
     {
       "id": "ketchup",
       "name": "Ketchup",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/ketchup.png"
+      "mode": "fill",
+      "image": "images/ketchup.png",
+      "levels": [
+        "images/ketchup-1.png",
+        "images/ketchup-2.png",
+        "images/ketchup-3.png",
+        "images/ketchup.png"
+      ]
     },
     {
       "id": "ranch",
       "name": "Ranch",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/ranch.png"
+      "mode": "fill",
+      "image": "images/ranch.png",
+      "levels": [
+        "images/ranch-1.png",
+        "images/ranch-2.png",
+        "images/ranch-3.png",
+        "images/ranch.png"
+      ]
     },
     {
       "id": "soy-sauce",
       "name": "Soy sauce",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/soy-sauce.png"
+      "mode": "fill",
+      "image": "images/soy-sauce.png",
+      "levels": [
+        "images/soy-sauce-1.png",
+        "images/soy-sauce-2.png",
+        "images/soy-sauce-3.png",
+        "images/soy-sauce.png"
+      ]
     },
     {
       "id": "vinaigrette",
       "name": "Vinaigrette",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/vinaigrette.png"
+      "mode": "fill",
+      "image": "images/vinaigrette.png",
+      "levels": [
+        "images/vinaigrette-1.png",
+        "images/vinaigrette-2.png",
+        "images/vinaigrette-3.png",
+        "images/vinaigrette.png"
+      ]
     },
     {
       "id": "papaya",
@@ -1266,22 +1608,40 @@
       "id": "raisins",
       "name": "Raisins",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/raisins.png"
+      "mode": "fill",
+      "image": "images/raisins.png",
+      "levels": [
+        "images/raisins-1.png",
+        "images/raisins-2.png",
+        "images/raisins-3.png",
+        "images/raisins.png"
+      ]
     },
     {
       "id": "cranberries",
       "name": "Cranberries",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/cranberries.png"
+      "mode": "fill",
+      "image": "images/cranberries.png",
+      "levels": [
+        "images/cranberries-1.png",
+        "images/cranberries-2.png",
+        "images/cranberries-3.png",
+        "images/cranberries.png"
+      ]
     },
     {
       "id": "gooseberries",
       "name": "Gooseberries",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/gooseberries.png"
+      "mode": "fill",
+      "image": "images/gooseberries.png",
+      "levels": [
+        "images/gooseberries-1.png",
+        "images/gooseberries-2.png",
+        "images/gooseberries-3.png",
+        "images/gooseberries.png"
+      ]
     },
     {
       "id": "honeydew-melon",
@@ -1364,8 +1724,14 @@
       "id": "green-grapes",
       "name": "Green grapes",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/green-grapes.png"
+      "mode": "fill",
+      "image": "images/green-grapes.png",
+      "levels": [
+        "images/green-grapes-1.png",
+        "images/green-grapes-2.png",
+        "images/green-grapes-3.png",
+        "images/green-grapes.png"
+      ]
     },
     {
       "id": "nectarine",
@@ -1385,29 +1751,53 @@
       "id": "dried-mango",
       "name": "Dried mango",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/dried-mango.png"
+      "mode": "fill",
+      "image": "images/dried-mango.png",
+      "levels": [
+        "images/dried-mango-1.png",
+        "images/dried-mango-2.png",
+        "images/dried-mango-3.png",
+        "images/dried-mango.png"
+      ]
     },
     {
       "id": "dried-apricots",
       "name": "Dried apricots",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/dried-apricots.png"
+      "mode": "fill",
+      "image": "images/dried-apricots.png",
+      "levels": [
+        "images/dried-apricots-1.png",
+        "images/dried-apricots-2.png",
+        "images/dried-apricots-3.png",
+        "images/dried-apricots.png"
+      ]
     },
     {
       "id": "banana-chips",
       "name": "Banana chips",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/banana-chips.png"
+      "mode": "fill",
+      "image": "images/banana-chips.png",
+      "levels": [
+        "images/banana-chips-1.png",
+        "images/banana-chips-2.png",
+        "images/banana-chips-3.png",
+        "images/banana-chips.png"
+      ]
     },
     {
       "id": "fruit-salad",
       "name": "Fruit salad",
       "category": "Fruit",
-      "mode": "serving",
-      "image": "images/fruit-salad.png"
+      "mode": "fill",
+      "image": "images/fruit-salad.png",
+      "levels": [
+        "images/fruit-salad-1.png",
+        "images/fruit-salad-2.png",
+        "images/fruit-salad-3.png",
+        "images/fruit-salad.png"
+      ]
     },
     {
       "id": "eggplant",
@@ -1630,8 +2020,14 @@
       "id": "bamboo-shoots",
       "name": "Bamboo shoots",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/bamboo-shoots.png"
+      "mode": "fill",
+      "image": "images/bamboo-shoots.png",
+      "levels": [
+        "images/bamboo-shoots-1.png",
+        "images/bamboo-shoots-2.png",
+        "images/bamboo-shoots-3.png",
+        "images/bamboo-shoots.png"
+      ]
     },
     {
       "id": "jalapeno",
@@ -1679,15 +2075,27 @@
       "id": "cherry-tomatoes",
       "name": "Cherry tomatoes",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/cherry-tomatoes.png"
+      "mode": "fill",
+      "image": "images/cherry-tomatoes.png",
+      "levels": [
+        "images/cherry-tomatoes-1.png",
+        "images/cherry-tomatoes-2.png",
+        "images/cherry-tomatoes-3.png",
+        "images/cherry-tomatoes.png"
+      ]
     },
     {
       "id": "sun-dried-tomatoes",
       "name": "Sun-dried tomatoes",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/sun-dried-tomatoes.png"
+      "mode": "fill",
+      "image": "images/sun-dried-tomatoes.png",
+      "levels": [
+        "images/sun-dried-tomatoes-1.png",
+        "images/sun-dried-tomatoes-2.png",
+        "images/sun-dried-tomatoes-3.png",
+        "images/sun-dried-tomatoes.png"
+      ]
     },
     {
       "id": "tomatillo",
@@ -1707,22 +2115,40 @@
       "id": "black-olives",
       "name": "Black olives",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/black-olives.png"
+      "mode": "fill",
+      "image": "images/black-olives.png",
+      "levels": [
+        "images/black-olives-1.png",
+        "images/black-olives-2.png",
+        "images/black-olives-3.png",
+        "images/black-olives.png"
+      ]
     },
     {
       "id": "green-olives",
       "name": "Green olives",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/green-olives.png"
+      "mode": "fill",
+      "image": "images/green-olives.png",
+      "levels": [
+        "images/green-olives-1.png",
+        "images/green-olives-2.png",
+        "images/green-olives-3.png",
+        "images/green-olives.png"
+      ]
     },
     {
       "id": "capers",
       "name": "Capers",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/capers.png"
+      "mode": "fill",
+      "image": "images/capers.png",
+      "levels": [
+        "images/capers-1.png",
+        "images/capers-2.png",
+        "images/capers-3.png",
+        "images/capers.png"
+      ]
     },
     {
       "id": "daikon-radish",
@@ -1742,8 +2168,14 @@
       "id": "water-chestnuts",
       "name": "Water chestnuts",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/water-chestnuts.png"
+      "mode": "fill",
+      "image": "images/water-chestnuts.png",
+      "levels": [
+        "images/water-chestnuts-1.png",
+        "images/water-chestnuts-2.png",
+        "images/water-chestnuts-3.png",
+        "images/water-chestnuts.png"
+      ]
     },
     {
       "id": "shiitake-mushrooms",
@@ -1791,8 +2223,14 @@
       "id": "seaweed-salad",
       "name": "Seaweed salad",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/seaweed-salad.png"
+      "mode": "fill",
+      "image": "images/seaweed-salad.png",
+      "levels": [
+        "images/seaweed-salad-1.png",
+        "images/seaweed-salad-2.png",
+        "images/seaweed-salad-3.png",
+        "images/seaweed-salad.png"
+      ]
     },
     {
       "id": "nori",
@@ -1805,36 +2243,66 @@
       "id": "kimchi",
       "name": "Kimchi",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/kimchi.png"
+      "mode": "fill",
+      "image": "images/kimchi.png",
+      "levels": [
+        "images/kimchi-1.png",
+        "images/kimchi-2.png",
+        "images/kimchi-3.png",
+        "images/kimchi.png"
+      ]
     },
     {
       "id": "sauerkraut",
       "name": "Sauerkraut",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/sauerkraut.png"
+      "mode": "fill",
+      "image": "images/sauerkraut.png",
+      "levels": [
+        "images/sauerkraut-1.png",
+        "images/sauerkraut-2.png",
+        "images/sauerkraut-3.png",
+        "images/sauerkraut.png"
+      ]
     },
     {
       "id": "roasted-red-peppers",
       "name": "Roasted red peppers",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/roasted-red-peppers.png"
+      "mode": "fill",
+      "image": "images/roasted-red-peppers.png",
+      "levels": [
+        "images/roasted-red-peppers-1.png",
+        "images/roasted-red-peppers-2.png",
+        "images/roasted-red-peppers-3.png",
+        "images/roasted-red-peppers.png"
+      ]
     },
     {
       "id": "pickled-red-onions",
       "name": "Pickled red onions",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/pickled-red-onions.png"
+      "mode": "fill",
+      "image": "images/pickled-red-onions.png",
+      "levels": [
+        "images/pickled-red-onions-1.png",
+        "images/pickled-red-onions-2.png",
+        "images/pickled-red-onions-3.png",
+        "images/pickled-red-onions.png"
+      ]
     },
     {
       "id": "mashed-potatoes",
       "name": "Mashed potatoes",
       "category": "Vegetables",
-      "mode": "serving",
-      "image": "images/mashed-potatoes.png"
+      "mode": "fill",
+      "image": "images/mashed-potatoes.png",
+      "levels": [
+        "images/mashed-potatoes-1.png",
+        "images/mashed-potatoes-2.png",
+        "images/mashed-potatoes-3.png",
+        "images/mashed-potatoes.png"
+      ]
     },
     {
       "id": "roasted-potatoes",
@@ -1973,57 +2441,105 @@
       "id": "ground-cinnamon",
       "name": "Ground cinnamon",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/ground-cinnamon.png"
+      "mode": "fill",
+      "image": "images/ground-cinnamon.png",
+      "levels": [
+        "images/ground-cinnamon-1.png",
+        "images/ground-cinnamon-2.png",
+        "images/ground-cinnamon-3.png",
+        "images/ground-cinnamon.png"
+      ]
     },
     {
       "id": "paprika",
       "name": "Paprika",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/paprika.png"
+      "mode": "fill",
+      "image": "images/paprika.png",
+      "levels": [
+        "images/paprika-1.png",
+        "images/paprika-2.png",
+        "images/paprika-3.png",
+        "images/paprika.png"
+      ]
     },
     {
       "id": "cumin-seeds",
       "name": "Cumin seeds",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/cumin-seeds.png"
+      "mode": "fill",
+      "image": "images/cumin-seeds.png",
+      "levels": [
+        "images/cumin-seeds-1.png",
+        "images/cumin-seeds-2.png",
+        "images/cumin-seeds-3.png",
+        "images/cumin-seeds.png"
+      ]
     },
     {
       "id": "black-peppercorns",
       "name": "Black peppercorns",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/black-peppercorns.png"
+      "mode": "fill",
+      "image": "images/black-peppercorns.png",
+      "levels": [
+        "images/black-peppercorns-1.png",
+        "images/black-peppercorns-2.png",
+        "images/black-peppercorns-3.png",
+        "images/black-peppercorns.png"
+      ]
     },
     {
       "id": "sea-salt",
       "name": "Sea salt",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/sea-salt.png"
+      "mode": "fill",
+      "image": "images/sea-salt.png",
+      "levels": [
+        "images/sea-salt-1.png",
+        "images/sea-salt-2.png",
+        "images/sea-salt-3.png",
+        "images/sea-salt.png"
+      ]
     },
     {
       "id": "chili-flakes",
       "name": "Chili flakes",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/chili-flakes.png"
+      "mode": "fill",
+      "image": "images/chili-flakes.png",
+      "levels": [
+        "images/chili-flakes-1.png",
+        "images/chili-flakes-2.png",
+        "images/chili-flakes-3.png",
+        "images/chili-flakes.png"
+      ]
     },
     {
       "id": "curry-powder",
       "name": "Curry powder",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/curry-powder.png"
+      "mode": "fill",
+      "image": "images/curry-powder.png",
+      "levels": [
+        "images/curry-powder-1.png",
+        "images/curry-powder-2.png",
+        "images/curry-powder-3.png",
+        "images/curry-powder.png"
+      ]
     },
     {
       "id": "cloves",
       "name": "Cloves",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/cloves.png"
+      "mode": "fill",
+      "image": "images/cloves.png",
+      "levels": [
+        "images/cloves-1.png",
+        "images/cloves-2.png",
+        "images/cloves-3.png",
+        "images/cloves.png"
+      ]
     },
     {
       "id": "star-anise",
@@ -2036,8 +2552,14 @@
       "id": "cardamom",
       "name": "Cardamom",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/cardamom.png"
+      "mode": "fill",
+      "image": "images/cardamom.png",
+      "levels": [
+        "images/cardamom-1.png",
+        "images/cardamom-2.png",
+        "images/cardamom-3.png",
+        "images/cardamom.png"
+      ]
     },
     {
       "id": "nutmeg",
@@ -2064,15 +2586,27 @@
       "id": "poppy-seeds",
       "name": "Poppy seeds",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/poppy-seeds.png"
+      "mode": "fill",
+      "image": "images/poppy-seeds.png",
+      "levels": [
+        "images/poppy-seeds-1.png",
+        "images/poppy-seeds-2.png",
+        "images/poppy-seeds-3.png",
+        "images/poppy-seeds.png"
+      ]
     },
     {
       "id": "garlic-powder",
       "name": "Garlic powder",
       "category": "Herbs and spices",
-      "mode": "serving",
-      "image": "images/garlic-powder.png"
+      "mode": "fill",
+      "image": "images/garlic-powder.png",
+      "levels": [
+        "images/garlic-powder-1.png",
+        "images/garlic-powder-2.png",
+        "images/garlic-powder-3.png",
+        "images/garlic-powder.png"
+      ]
     },
     {
       "id": "cinnamon-stick",
@@ -2085,8 +2619,14 @@
       "id": "ground-beef",
       "name": "Ground beef",
       "category": "Meat and eggs",
-      "mode": "serving",
-      "image": "images/ground-beef.png"
+      "mode": "fill",
+      "image": "images/ground-beef.png",
+      "levels": [
+        "images/ground-beef-1.png",
+        "images/ground-beef-2.png",
+        "images/ground-beef-3.png",
+        "images/ground-beef.png"
+      ]
     },
     {
       "id": "roast-beef",
@@ -2176,8 +2716,14 @@
       "id": "ground-turkey",
       "name": "Ground turkey",
       "category": "Meat and eggs",
-      "mode": "serving",
-      "image": "images/ground-turkey.png"
+      "mode": "fill",
+      "image": "images/ground-turkey.png",
+      "levels": [
+        "images/ground-turkey-1.png",
+        "images/ground-turkey-2.png",
+        "images/ground-turkey-3.png",
+        "images/ground-turkey.png"
+      ]
     },
     {
       "id": "bison-steak",
@@ -2197,8 +2743,14 @@
       "id": "pulled-pork",
       "name": "Pulled pork",
       "category": "Meat and eggs",
-      "mode": "serving",
-      "image": "images/pulled-pork.png"
+      "mode": "fill",
+      "image": "images/pulled-pork.png",
+      "levels": [
+        "images/pulled-pork-1.png",
+        "images/pulled-pork-2.png",
+        "images/pulled-pork-3.png",
+        "images/pulled-pork.png"
+      ]
     },
     {
       "id": "pork-belly",
@@ -2323,8 +2875,14 @@
       "id": "shredded-chicken",
       "name": "Shredded chicken",
       "category": "Meat and eggs",
-      "mode": "serving",
-      "image": "images/shredded-chicken.png"
+      "mode": "fill",
+      "image": "images/shredded-chicken.png",
+      "levels": [
+        "images/shredded-chicken-1.png",
+        "images/shredded-chicken-2.png",
+        "images/shredded-chicken-3.png",
+        "images/shredded-chicken.png"
+      ]
     },
     {
       "id": "fried-chicken",
@@ -2379,15 +2937,27 @@
       "id": "chicken-liver",
       "name": "Chicken liver",
       "category": "Meat and eggs",
-      "mode": "serving",
-      "image": "images/chicken-liver.png"
+      "mode": "fill",
+      "image": "images/chicken-liver.png",
+      "levels": [
+        "images/chicken-liver-1.png",
+        "images/chicken-liver-2.png",
+        "images/chicken-liver-3.png",
+        "images/chicken-liver.png"
+      ]
     },
     {
       "id": "egg-whites",
       "name": "Egg whites",
       "category": "Meat and eggs",
-      "mode": "serving",
-      "image": "images/egg-whites.png"
+      "mode": "fill",
+      "image": "images/egg-whites.png",
+      "levels": [
+        "images/egg-whites-1.png",
+        "images/egg-whites-2.png",
+        "images/egg-whites-3.png",
+        "images/egg-whites.png"
+      ]
     },
     {
       "id": "poached-egg",
@@ -2456,8 +3026,14 @@
       "id": "canned-tuna",
       "name": "Canned tuna",
       "category": "Seafood",
-      "mode": "serving",
-      "image": "images/canned-tuna.png"
+      "mode": "fill",
+      "image": "images/canned-tuna.png",
+      "levels": [
+        "images/canned-tuna-1.png",
+        "images/canned-tuna-2.png",
+        "images/canned-tuna-3.png",
+        "images/canned-tuna.png"
+      ]
     },
     {
       "id": "lobster-tail",
@@ -2575,183 +3151,339 @@
       "id": "black-eyed-peas",
       "name": "Black eyed peas",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/black-eyed-peas.png"
+      "mode": "fill",
+      "image": "images/black-eyed-peas.png",
+      "levels": [
+        "images/black-eyed-peas-1.png",
+        "images/black-eyed-peas-2.png",
+        "images/black-eyed-peas-3.png",
+        "images/black-eyed-peas.png"
+      ]
     },
     {
       "id": "cannellini-beans",
       "name": "Cannellini beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/cannellini-beans.png"
+      "mode": "fill",
+      "image": "images/cannellini-beans.png",
+      "levels": [
+        "images/cannellini-beans-1.png",
+        "images/cannellini-beans-2.png",
+        "images/cannellini-beans-3.png",
+        "images/cannellini-beans.png"
+      ]
     },
     {
       "id": "pinto-beans",
       "name": "Pinto beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/pinto-beans.png"
+      "mode": "fill",
+      "image": "images/pinto-beans.png",
+      "levels": [
+        "images/pinto-beans-1.png",
+        "images/pinto-beans-2.png",
+        "images/pinto-beans-3.png",
+        "images/pinto-beans.png"
+      ]
     },
     {
       "id": "refried-beans",
       "name": "Refried beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/refried-beans.png"
+      "mode": "fill",
+      "image": "images/refried-beans.png",
+      "levels": [
+        "images/refried-beans-1.png",
+        "images/refried-beans-2.png",
+        "images/refried-beans-3.png",
+        "images/refried-beans.png"
+      ]
     },
     {
       "id": "lima-beans",
       "name": "Lima beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/lima-beans.png"
+      "mode": "fill",
+      "image": "images/lima-beans.png",
+      "levels": [
+        "images/lima-beans-1.png",
+        "images/lima-beans-2.png",
+        "images/lima-beans-3.png",
+        "images/lima-beans.png"
+      ]
     },
     {
       "id": "fava-beans",
       "name": "Fava beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/fava-beans.png"
+      "mode": "fill",
+      "image": "images/fava-beans.png",
+      "levels": [
+        "images/fava-beans-1.png",
+        "images/fava-beans-2.png",
+        "images/fava-beans-3.png",
+        "images/fava-beans.png"
+      ]
     },
     {
       "id": "red-lentils",
       "name": "Red lentils",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/red-lentils.png"
+      "mode": "fill",
+      "image": "images/red-lentils.png",
+      "levels": [
+        "images/red-lentils-1.png",
+        "images/red-lentils-2.png",
+        "images/red-lentils-3.png",
+        "images/red-lentils.png"
+      ]
     },
     {
       "id": "mung-beans",
       "name": "Mung beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/mung-beans.png"
+      "mode": "fill",
+      "image": "images/mung-beans.png",
+      "levels": [
+        "images/mung-beans-1.png",
+        "images/mung-beans-2.png",
+        "images/mung-beans-3.png",
+        "images/mung-beans.png"
+      ]
     },
     {
       "id": "split-peas",
       "name": "Split peas",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/split-peas.png"
+      "mode": "fill",
+      "image": "images/split-peas.png",
+      "levels": [
+        "images/split-peas-1.png",
+        "images/split-peas-2.png",
+        "images/split-peas-3.png",
+        "images/split-peas.png"
+      ]
     },
     {
       "id": "baked-beans",
       "name": "Baked beans",
       "category": "Plant proteins",
-      "mode": "serving",
-      "image": "images/baked-beans.png"
+      "mode": "fill",
+      "image": "images/baked-beans.png",
+      "levels": [
+        "images/baked-beans-1.png",
+        "images/baked-beans-2.png",
+        "images/baked-beans-3.png",
+        "images/baked-beans.png"
+      ]
     },
     {
       "id": "wild-rice",
       "name": "Wild rice",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/wild-rice.png"
+      "mode": "fill",
+      "image": "images/wild-rice.png",
+      "levels": [
+        "images/wild-rice-1.png",
+        "images/wild-rice-2.png",
+        "images/wild-rice-3.png",
+        "images/wild-rice.png"
+      ]
     },
     {
       "id": "fried-rice",
       "name": "Fried rice",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/fried-rice.png"
+      "mode": "fill",
+      "image": "images/fried-rice.png",
+      "levels": [
+        "images/fried-rice-1.png",
+        "images/fried-rice-2.png",
+        "images/fried-rice-3.png",
+        "images/fried-rice.png"
+      ]
     },
     {
       "id": "rice-noodles",
       "name": "Rice noodles",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/rice-noodles.png"
+      "mode": "fill",
+      "image": "images/rice-noodles.png",
+      "levels": [
+        "images/rice-noodles-1.png",
+        "images/rice-noodles-2.png",
+        "images/rice-noodles-3.png",
+        "images/rice-noodles.png"
+      ]
     },
     {
       "id": "barley",
       "name": "Barley",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/barley.png"
+      "mode": "fill",
+      "image": "images/barley.png",
+      "levels": [
+        "images/barley-1.png",
+        "images/barley-2.png",
+        "images/barley-3.png",
+        "images/barley.png"
+      ]
     },
     {
       "id": "farro",
       "name": "Farro",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/farro.png"
+      "mode": "fill",
+      "image": "images/farro.png",
+      "levels": [
+        "images/farro-1.png",
+        "images/farro-2.png",
+        "images/farro-3.png",
+        "images/farro.png"
+      ]
     },
     {
       "id": "buckwheat",
       "name": "Buckwheat",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/buckwheat.png"
+      "mode": "fill",
+      "image": "images/buckwheat.png",
+      "levels": [
+        "images/buckwheat-1.png",
+        "images/buckwheat-2.png",
+        "images/buckwheat-3.png",
+        "images/buckwheat.png"
+      ]
     },
     {
       "id": "bulgur",
       "name": "Bulgur",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/bulgur.png"
+      "mode": "fill",
+      "image": "images/bulgur.png",
+      "levels": [
+        "images/bulgur-1.png",
+        "images/bulgur-2.png",
+        "images/bulgur-3.png",
+        "images/bulgur.png"
+      ]
     },
     {
       "id": "millet",
       "name": "Millet",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/millet.png"
+      "mode": "fill",
+      "image": "images/millet.png",
+      "levels": [
+        "images/millet-1.png",
+        "images/millet-2.png",
+        "images/millet-3.png",
+        "images/millet.png"
+      ]
     },
     {
       "id": "polenta",
       "name": "Polenta",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/polenta.png"
+      "mode": "fill",
+      "image": "images/polenta.png",
+      "levels": [
+        "images/polenta-1.png",
+        "images/polenta-2.png",
+        "images/polenta-3.png",
+        "images/polenta.png"
+      ]
     },
     {
       "id": "grits",
       "name": "Grits",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/grits.png"
+      "mode": "fill",
+      "image": "images/grits.png",
+      "levels": [
+        "images/grits-1.png",
+        "images/grits-2.png",
+        "images/grits-3.png",
+        "images/grits.png"
+      ]
     },
     {
       "id": "rolled-oats",
       "name": "Rolled oats",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/rolled-oats.png"
+      "mode": "fill",
+      "image": "images/rolled-oats.png",
+      "levels": [
+        "images/rolled-oats-1.png",
+        "images/rolled-oats-2.png",
+        "images/rolled-oats-3.png",
+        "images/rolled-oats.png"
+      ]
     },
     {
       "id": "steel-cut-oats",
       "name": "Steel cut oats",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/steel-cut-oats.png"
+      "mode": "fill",
+      "image": "images/steel-cut-oats.png",
+      "levels": [
+        "images/steel-cut-oats-1.png",
+        "images/steel-cut-oats-2.png",
+        "images/steel-cut-oats-3.png",
+        "images/steel-cut-oats.png"
+      ]
     },
     {
       "id": "muesli",
       "name": "Muesli",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/muesli.png"
+      "mode": "fill",
+      "image": "images/muesli.png",
+      "levels": [
+        "images/muesli-1.png",
+        "images/muesli-2.png",
+        "images/muesli-3.png",
+        "images/muesli.png"
+      ]
     },
     {
       "id": "corn-flakes",
       "name": "Corn flakes",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/corn-flakes.png"
+      "mode": "fill",
+      "image": "images/corn-flakes.png",
+      "levels": [
+        "images/corn-flakes-1.png",
+        "images/corn-flakes-2.png",
+        "images/corn-flakes-3.png",
+        "images/corn-flakes.png"
+      ]
     },
     {
       "id": "oat-cereal",
       "name": "Oat cereal",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/oat-cereal.png"
+      "mode": "fill",
+      "image": "images/oat-cereal.png",
+      "levels": [
+        "images/oat-cereal-1.png",
+        "images/oat-cereal-2.png",
+        "images/oat-cereal-3.png",
+        "images/oat-cereal.png"
+      ]
     },
     {
       "id": "puffed-rice",
       "name": "Puffed rice",
       "category": "Grains",
-      "mode": "serving",
-      "image": "images/puffed-rice.png"
+      "mode": "fill",
+      "image": "images/puffed-rice.png",
+      "levels": [
+        "images/puffed-rice-1.png",
+        "images/puffed-rice-2.png",
+        "images/puffed-rice-3.png",
+        "images/puffed-rice.png"
+      ]
     },
     {
       "id": "ravioli",
@@ -2771,71 +3503,131 @@
       "id": "gnocchi",
       "name": "Gnocchi",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/gnocchi.png"
+      "mode": "fill",
+      "image": "images/gnocchi.png",
+      "levels": [
+        "images/gnocchi-1.png",
+        "images/gnocchi-2.png",
+        "images/gnocchi-3.png",
+        "images/gnocchi.png"
+      ]
     },
     {
       "id": "fettuccine",
       "name": "Fettuccine",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/fettuccine.png"
+      "mode": "fill",
+      "image": "images/fettuccine.png",
+      "levels": [
+        "images/fettuccine-1.png",
+        "images/fettuccine-2.png",
+        "images/fettuccine-3.png",
+        "images/fettuccine.png"
+      ]
     },
     {
       "id": "bow-tie-pasta",
       "name": "Bow tie pasta",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/bow-tie-pasta.png"
+      "mode": "fill",
+      "image": "images/bow-tie-pasta.png",
+      "levels": [
+        "images/bow-tie-pasta-1.png",
+        "images/bow-tie-pasta-2.png",
+        "images/bow-tie-pasta-3.png",
+        "images/bow-tie-pasta.png"
+      ]
     },
     {
       "id": "fusilli",
       "name": "Fusilli",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/fusilli.png"
+      "mode": "fill",
+      "image": "images/fusilli.png",
+      "levels": [
+        "images/fusilli-1.png",
+        "images/fusilli-2.png",
+        "images/fusilli-3.png",
+        "images/fusilli.png"
+      ]
     },
     {
       "id": "rigatoni",
       "name": "Rigatoni",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/rigatoni.png"
+      "mode": "fill",
+      "image": "images/rigatoni.png",
+      "levels": [
+        "images/rigatoni-1.png",
+        "images/rigatoni-2.png",
+        "images/rigatoni-3.png",
+        "images/rigatoni.png"
+      ]
     },
     {
       "id": "orzo",
       "name": "Orzo",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/orzo.png"
+      "mode": "fill",
+      "image": "images/orzo.png",
+      "levels": [
+        "images/orzo-1.png",
+        "images/orzo-2.png",
+        "images/orzo-3.png",
+        "images/orzo.png"
+      ]
     },
     {
       "id": "udon",
       "name": "Udon",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/udon.png"
+      "mode": "fill",
+      "image": "images/udon.png",
+      "levels": [
+        "images/udon-1.png",
+        "images/udon-2.png",
+        "images/udon-3.png",
+        "images/udon.png"
+      ]
     },
     {
       "id": "soba",
       "name": "Soba",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/soba.png"
+      "mode": "fill",
+      "image": "images/soba.png",
+      "levels": [
+        "images/soba-1.png",
+        "images/soba-2.png",
+        "images/soba-3.png",
+        "images/soba.png"
+      ]
     },
     {
       "id": "glass-noodles",
       "name": "Glass noodles",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/glass-noodles.png"
+      "mode": "fill",
+      "image": "images/glass-noodles.png",
+      "levels": [
+        "images/glass-noodles-1.png",
+        "images/glass-noodles-2.png",
+        "images/glass-noodles-3.png",
+        "images/glass-noodles.png"
+      ]
     },
     {
       "id": "vermicelli",
       "name": "Vermicelli",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/vermicelli.png"
+      "mode": "fill",
+      "image": "images/vermicelli.png",
+      "levels": [
+        "images/vermicelli-1.png",
+        "images/vermicelli-2.png",
+        "images/vermicelli-3.png",
+        "images/vermicelli.png"
+      ]
     },
     {
       "id": "lasagna",
@@ -2848,22 +3640,40 @@
       "id": "spaghetti-and-meatballs",
       "name": "Spaghetti and meatballs",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/spaghetti-and-meatballs.png"
+      "mode": "fill",
+      "image": "images/spaghetti-and-meatballs.png",
+      "levels": [
+        "images/spaghetti-and-meatballs-1.png",
+        "images/spaghetti-and-meatballs-2.png",
+        "images/spaghetti-and-meatballs-3.png",
+        "images/spaghetti-and-meatballs.png"
+      ]
     },
     {
       "id": "pesto-pasta",
       "name": "Pesto pasta",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/pesto-pasta.png"
+      "mode": "fill",
+      "image": "images/pesto-pasta.png",
+      "levels": [
+        "images/pesto-pasta-1.png",
+        "images/pesto-pasta-2.png",
+        "images/pesto-pasta-3.png",
+        "images/pesto-pasta.png"
+      ]
     },
     {
       "id": "fettuccine-alfredo",
       "name": "Fettuccine Alfredo",
       "category": "Pasta and noodles",
-      "mode": "serving",
-      "image": "images/fettuccine-alfredo.png"
+      "mode": "fill",
+      "image": "images/fettuccine-alfredo.png",
+      "levels": [
+        "images/fettuccine-alfredo-1.png",
+        "images/fettuccine-alfredo-2.png",
+        "images/fettuccine-alfredo-3.png",
+        "images/fettuccine-alfredo.png"
+      ]
     },
     {
       "id": "wheat-bread",
@@ -3002,8 +3812,14 @@
       "id": "ricotta",
       "name": "Ricotta",
       "category": "Dairy",
-      "mode": "serving",
-      "image": "images/ricotta.png"
+      "mode": "fill",
+      "image": "images/ricotta.png",
+      "levels": [
+        "images/ricotta-1.png",
+        "images/ricotta-2.png",
+        "images/ricotta-3.png",
+        "images/ricotta.png"
+      ]
     },
     {
       "id": "provolone",
@@ -3072,15 +3888,27 @@
       "id": "sour-cream",
       "name": "Sour cream",
       "category": "Dairy",
-      "mode": "serving",
-      "image": "images/sour-cream.png"
+      "mode": "fill",
+      "image": "images/sour-cream.png",
+      "levels": [
+        "images/sour-cream-1.png",
+        "images/sour-cream-2.png",
+        "images/sour-cream-3.png",
+        "images/sour-cream.png"
+      ]
     },
     {
       "id": "whipped-cream",
       "name": "Whipped cream",
       "category": "Dairy",
-      "mode": "serving",
-      "image": "images/whipped-cream.png"
+      "mode": "fill",
+      "image": "images/whipped-cream.png",
+      "levels": [
+        "images/whipped-cream-1.png",
+        "images/whipped-cream-2.png",
+        "images/whipped-cream-3.png",
+        "images/whipped-cream.png"
+      ]
     },
     {
       "id": "string-cheese",
@@ -3093,225 +3921,417 @@
       "id": "hazelnuts",
       "name": "Hazelnuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/hazelnuts.png"
+      "mode": "fill",
+      "image": "images/hazelnuts.png",
+      "levels": [
+        "images/hazelnuts-1.png",
+        "images/hazelnuts-2.png",
+        "images/hazelnuts-3.png",
+        "images/hazelnuts.png"
+      ]
     },
     {
       "id": "brazil-nuts",
       "name": "Brazil nuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/brazil-nuts.png"
+      "mode": "fill",
+      "image": "images/brazil-nuts.png",
+      "levels": [
+        "images/brazil-nuts-1.png",
+        "images/brazil-nuts-2.png",
+        "images/brazil-nuts-3.png",
+        "images/brazil-nuts.png"
+      ]
     },
     {
       "id": "macadamia-nuts",
       "name": "Macadamia nuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/macadamia-nuts.png"
+      "mode": "fill",
+      "image": "images/macadamia-nuts.png",
+      "levels": [
+        "images/macadamia-nuts-1.png",
+        "images/macadamia-nuts-2.png",
+        "images/macadamia-nuts-3.png",
+        "images/macadamia-nuts.png"
+      ]
     },
     {
       "id": "pine-nuts",
       "name": "Pine nuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/pine-nuts.png"
+      "mode": "fill",
+      "image": "images/pine-nuts.png",
+      "levels": [
+        "images/pine-nuts-1.png",
+        "images/pine-nuts-2.png",
+        "images/pine-nuts-3.png",
+        "images/pine-nuts.png"
+      ]
     },
     {
       "id": "flax-seeds",
       "name": "Flax seeds",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/flax-seeds.png"
+      "mode": "fill",
+      "image": "images/flax-seeds.png",
+      "levels": [
+        "images/flax-seeds-1.png",
+        "images/flax-seeds-2.png",
+        "images/flax-seeds-3.png",
+        "images/flax-seeds.png"
+      ]
     },
     {
       "id": "hemp-hearts",
       "name": "Hemp hearts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/hemp-hearts.png"
+      "mode": "fill",
+      "image": "images/hemp-hearts.png",
+      "levels": [
+        "images/hemp-hearts-1.png",
+        "images/hemp-hearts-2.png",
+        "images/hemp-hearts-3.png",
+        "images/hemp-hearts.png"
+      ]
     },
     {
       "id": "chestnuts",
       "name": "Chestnuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/chestnuts.png"
+      "mode": "fill",
+      "image": "images/chestnuts.png",
+      "levels": [
+        "images/chestnuts-1.png",
+        "images/chestnuts-2.png",
+        "images/chestnuts-3.png",
+        "images/chestnuts.png"
+      ]
     },
     {
       "id": "mixed-nuts",
       "name": "Mixed nuts",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/mixed-nuts.png"
+      "mode": "fill",
+      "image": "images/mixed-nuts.png",
+      "levels": [
+        "images/mixed-nuts-1.png",
+        "images/mixed-nuts-2.png",
+        "images/mixed-nuts-3.png",
+        "images/mixed-nuts.png"
+      ]
     },
     {
       "id": "tahini",
       "name": "Tahini",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/tahini.png"
+      "mode": "fill",
+      "image": "images/tahini.png",
+      "levels": [
+        "images/tahini-1.png",
+        "images/tahini-2.png",
+        "images/tahini-3.png",
+        "images/tahini.png"
+      ]
     },
     {
       "id": "sunflower-butter",
       "name": "Sunflower butter",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/sunflower-butter.png"
+      "mode": "fill",
+      "image": "images/sunflower-butter.png",
+      "levels": [
+        "images/sunflower-butter-1.png",
+        "images/sunflower-butter-2.png",
+        "images/sunflower-butter-3.png",
+        "images/sunflower-butter.png"
+      ]
     },
     {
       "id": "hazelnut-spread",
       "name": "Hazelnut spread",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/hazelnut-spread.png"
+      "mode": "fill",
+      "image": "images/hazelnut-spread.png",
+      "levels": [
+        "images/hazelnut-spread-1.png",
+        "images/hazelnut-spread-2.png",
+        "images/hazelnut-spread-3.png",
+        "images/hazelnut-spread.png"
+      ]
     },
     {
       "id": "apple-butter",
       "name": "Apple butter",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/apple-butter.png"
+      "mode": "fill",
+      "image": "images/apple-butter.png",
+      "levels": [
+        "images/apple-butter-1.png",
+        "images/apple-butter-2.png",
+        "images/apple-butter-3.png",
+        "images/apple-butter.png"
+      ]
     },
     {
       "id": "blackberry-jam",
       "name": "Blackberry jam",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/blackberry-jam.png"
+      "mode": "fill",
+      "image": "images/blackberry-jam.png",
+      "levels": [
+        "images/blackberry-jam-1.png",
+        "images/blackberry-jam-2.png",
+        "images/blackberry-jam-3.png",
+        "images/blackberry-jam.png"
+      ]
     },
     {
       "id": "orange-marmalade",
       "name": "Orange marmalade",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/orange-marmalade.png"
+      "mode": "fill",
+      "image": "images/orange-marmalade.png",
+      "levels": [
+        "images/orange-marmalade-1.png",
+        "images/orange-marmalade-2.png",
+        "images/orange-marmalade-3.png",
+        "images/orange-marmalade.png"
+      ]
     },
     {
       "id": "coconut-flakes",
       "name": "Coconut flakes",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/coconut-flakes.png"
+      "mode": "fill",
+      "image": "images/coconut-flakes.png",
+      "levels": [
+        "images/coconut-flakes-1.png",
+        "images/coconut-flakes-2.png",
+        "images/coconut-flakes-3.png",
+        "images/coconut-flakes.png"
+      ]
     },
     {
       "id": "cocoa-powder",
       "name": "Cocoa powder",
       "category": "Nuts and spreads",
-      "mode": "serving",
-      "image": "images/cocoa-powder.png"
+      "mode": "fill",
+      "image": "images/cocoa-powder.png",
+      "levels": [
+        "images/cocoa-powder-1.png",
+        "images/cocoa-powder-2.png",
+        "images/cocoa-powder-3.png",
+        "images/cocoa-powder.png"
+      ]
     },
     {
       "id": "barbecue-sauce",
       "name": "Barbecue sauce",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/barbecue-sauce.png"
+      "mode": "fill",
+      "image": "images/barbecue-sauce.png",
+      "levels": [
+        "images/barbecue-sauce-1.png",
+        "images/barbecue-sauce-2.png",
+        "images/barbecue-sauce-3.png",
+        "images/barbecue-sauce.png"
+      ]
     },
     {
       "id": "sriracha",
       "name": "Sriracha",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/sriracha.png"
+      "mode": "fill",
+      "image": "images/sriracha.png",
+      "levels": [
+        "images/sriracha-1.png",
+        "images/sriracha-2.png",
+        "images/sriracha-3.png",
+        "images/sriracha.png"
+      ]
     },
     {
       "id": "buffalo-sauce",
       "name": "Buffalo sauce",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/buffalo-sauce.png"
+      "mode": "fill",
+      "image": "images/buffalo-sauce.png",
+      "levels": [
+        "images/buffalo-sauce-1.png",
+        "images/buffalo-sauce-2.png",
+        "images/buffalo-sauce-3.png",
+        "images/buffalo-sauce.png"
+      ]
     },
     {
       "id": "garlic-aioli",
       "name": "Garlic aioli",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/garlic-aioli.png"
+      "mode": "fill",
+      "image": "images/garlic-aioli.png",
+      "levels": [
+        "images/garlic-aioli-1.png",
+        "images/garlic-aioli-2.png",
+        "images/garlic-aioli-3.png",
+        "images/garlic-aioli.png"
+      ]
     },
     {
       "id": "pesto",
       "name": "Pesto",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/pesto.png"
+      "mode": "fill",
+      "image": "images/pesto.png",
+      "levels": [
+        "images/pesto-1.png",
+        "images/pesto-2.png",
+        "images/pesto-3.png",
+        "images/pesto.png"
+      ]
     },
     {
       "id": "marinara-sauce",
       "name": "Marinara sauce",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/marinara-sauce.png"
+      "mode": "fill",
+      "image": "images/marinara-sauce.png",
+      "levels": [
+        "images/marinara-sauce-1.png",
+        "images/marinara-sauce-2.png",
+        "images/marinara-sauce-3.png",
+        "images/marinara-sauce.png"
+      ]
     },
     {
       "id": "teriyaki-sauce",
       "name": "Teriyaki sauce",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/teriyaki-sauce.png"
+      "mode": "fill",
+      "image": "images/teriyaki-sauce.png",
+      "levels": [
+        "images/teriyaki-sauce-1.png",
+        "images/teriyaki-sauce-2.png",
+        "images/teriyaki-sauce-3.png",
+        "images/teriyaki-sauce.png"
+      ]
     },
     {
       "id": "caesar-dressing",
       "name": "Caesar dressing",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/caesar-dressing.png"
+      "mode": "fill",
+      "image": "images/caesar-dressing.png",
+      "levels": [
+        "images/caesar-dressing-1.png",
+        "images/caesar-dressing-2.png",
+        "images/caesar-dressing-3.png",
+        "images/caesar-dressing.png"
+      ]
     },
     {
       "id": "blue-cheese-dressing",
       "name": "Blue cheese dressing",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/blue-cheese-dressing.png"
+      "mode": "fill",
+      "image": "images/blue-cheese-dressing.png",
+      "levels": [
+        "images/blue-cheese-dressing-1.png",
+        "images/blue-cheese-dressing-2.png",
+        "images/blue-cheese-dressing-3.png",
+        "images/blue-cheese-dressing.png"
+      ]
     },
     {
       "id": "balsamic-glaze",
       "name": "Balsamic glaze",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/balsamic-glaze.png"
+      "mode": "fill",
+      "image": "images/balsamic-glaze.png",
+      "levels": [
+        "images/balsamic-glaze-1.png",
+        "images/balsamic-glaze-2.png",
+        "images/balsamic-glaze-3.png",
+        "images/balsamic-glaze.png"
+      ]
     },
     {
       "id": "tzatziki",
       "name": "Tzatziki",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/tzatziki.png"
+      "mode": "fill",
+      "image": "images/tzatziki.png",
+      "levels": [
+        "images/tzatziki-1.png",
+        "images/tzatziki-2.png",
+        "images/tzatziki-3.png",
+        "images/tzatziki.png"
+      ]
     },
     {
       "id": "baba-ganoush",
       "name": "Baba ganoush",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/baba-ganoush.png"
+      "mode": "fill",
+      "image": "images/baba-ganoush.png",
+      "levels": [
+        "images/baba-ganoush-1.png",
+        "images/baba-ganoush-2.png",
+        "images/baba-ganoush-3.png",
+        "images/baba-ganoush.png"
+      ]
     },
     {
       "id": "queso-dip",
       "name": "Queso dip",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/queso-dip.png"
+      "mode": "fill",
+      "image": "images/queso-dip.png",
+      "levels": [
+        "images/queso-dip-1.png",
+        "images/queso-dip-2.png",
+        "images/queso-dip-3.png",
+        "images/queso-dip.png"
+      ]
     },
     {
       "id": "spinach-dip",
       "name": "Spinach dip",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/spinach-dip.png"
+      "mode": "fill",
+      "image": "images/spinach-dip.png",
+      "levels": [
+        "images/spinach-dip-1.png",
+        "images/spinach-dip-2.png",
+        "images/spinach-dip-3.png",
+        "images/spinach-dip.png"
+      ]
     },
     {
       "id": "pico-de-gallo",
       "name": "Pico de gallo",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/pico-de-gallo.png"
+      "mode": "fill",
+      "image": "images/pico-de-gallo.png",
+      "levels": [
+        "images/pico-de-gallo-1.png",
+        "images/pico-de-gallo-2.png",
+        "images/pico-de-gallo-3.png",
+        "images/pico-de-gallo.png"
+      ]
     },
     {
       "id": "chimichurri",
       "name": "Chimichurri",
       "category": "Sauces and dips",
-      "mode": "serving",
-      "image": "images/chimichurri.png"
+      "mode": "fill",
+      "image": "images/chimichurri.png",
+      "levels": [
+        "images/chimichurri-1.png",
+        "images/chimichurri-2.png",
+        "images/chimichurri-3.png",
+        "images/chimichurri.png"
+      ]
     },
     {
       "id": "chocolate-cake",
@@ -3387,15 +4407,27 @@
       "id": "gummy-bears",
       "name": "Gummy bears",
       "category": "Desserts",
-      "mode": "serving",
-      "image": "images/gummy-bears.png"
+      "mode": "fill",
+      "image": "images/gummy-bears.png",
+      "levels": [
+        "images/gummy-bears-1.png",
+        "images/gummy-bears-2.png",
+        "images/gummy-bears-3.png",
+        "images/gummy-bears.png"
+      ]
     },
     {
       "id": "marshmallows",
       "name": "Marshmallows",
       "category": "Desserts",
-      "mode": "serving",
-      "image": "images/marshmallows.png"
+      "mode": "fill",
+      "image": "images/marshmallows.png",
+      "levels": [
+        "images/marshmallows-1.png",
+        "images/marshmallows-2.png",
+        "images/marshmallows-3.png",
+        "images/marshmallows.png"
+      ]
     },
     {
       "id": "white-chocolate",
@@ -3415,8 +4447,14 @@
       "id": "chocolate-chips",
       "name": "Chocolate chips",
       "category": "Desserts",
-      "mode": "serving",
-      "image": "images/chocolate-chips.png"
+      "mode": "fill",
+      "image": "images/chocolate-chips.png",
+      "levels": [
+        "images/chocolate-chips-1.png",
+        "images/chocolate-chips-2.png",
+        "images/chocolate-chips-3.png",
+        "images/chocolate-chips.png"
+      ]
     },
     {
       "id": "fudge",
@@ -3429,43 +4467,79 @@
       "id": "potato-chips",
       "name": "Potato chips",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/potato-chips.png"
+      "mode": "fill",
+      "image": "images/potato-chips.png",
+      "levels": [
+        "images/potato-chips-1.png",
+        "images/potato-chips-2.png",
+        "images/potato-chips-3.png",
+        "images/potato-chips.png"
+      ]
     },
     {
       "id": "tortilla-chips",
       "name": "Tortilla chips",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/tortilla-chips.png"
+      "mode": "fill",
+      "image": "images/tortilla-chips.png",
+      "levels": [
+        "images/tortilla-chips-1.png",
+        "images/tortilla-chips-2.png",
+        "images/tortilla-chips-3.png",
+        "images/tortilla-chips.png"
+      ]
     },
     {
       "id": "pita-chips",
       "name": "Pita chips",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/pita-chips.png"
+      "mode": "fill",
+      "image": "images/pita-chips.png",
+      "levels": [
+        "images/pita-chips-1.png",
+        "images/pita-chips-2.png",
+        "images/pita-chips-3.png",
+        "images/pita-chips.png"
+      ]
     },
     {
       "id": "cheese-puffs",
       "name": "Cheese puffs",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/cheese-puffs.png"
+      "mode": "fill",
+      "image": "images/cheese-puffs.png",
+      "levels": [
+        "images/cheese-puffs-1.png",
+        "images/cheese-puffs-2.png",
+        "images/cheese-puffs-3.png",
+        "images/cheese-puffs.png"
+      ]
     },
     {
       "id": "popcorn",
       "name": "Popcorn",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/popcorn.png"
+      "mode": "fill",
+      "image": "images/popcorn.png",
+      "levels": [
+        "images/popcorn-1.png",
+        "images/popcorn-2.png",
+        "images/popcorn-3.png",
+        "images/popcorn.png"
+      ]
     },
     {
       "id": "kettle-corn",
       "name": "Kettle corn",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/kettle-corn.png"
+      "mode": "fill",
+      "image": "images/kettle-corn.png",
+      "levels": [
+        "images/kettle-corn-1.png",
+        "images/kettle-corn-2.png",
+        "images/kettle-corn-3.png",
+        "images/kettle-corn.png"
+      ]
     },
     {
       "id": "saltine-crackers",
@@ -3478,8 +4552,14 @@
       "id": "cheese-crackers",
       "name": "Cheese crackers",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/cheese-crackers.png"
+      "mode": "fill",
+      "image": "images/cheese-crackers.png",
+      "levels": [
+        "images/cheese-crackers-1.png",
+        "images/cheese-crackers-2.png",
+        "images/cheese-crackers-3.png",
+        "images/cheese-crackers.png"
+      ]
     },
     {
       "id": "graham-crackers",
@@ -3492,8 +4572,14 @@
       "id": "trail-mix",
       "name": "Trail mix",
       "category": "Snacks",
-      "mode": "serving",
-      "image": "images/trail-mix.png"
+      "mode": "fill",
+      "image": "images/trail-mix.png",
+      "levels": [
+        "images/trail-mix-1.png",
+        "images/trail-mix-2.png",
+        "images/trail-mix-3.png",
+        "images/trail-mix.png"
+      ]
     },
     {
       "id": "granola-bar",
@@ -3541,113 +4627,209 @@
       "id": "espresso",
       "name": "Espresso",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/espresso.png"
+      "mode": "fill",
+      "image": "images/espresso.png",
+      "levels": [
+        "images/espresso-1.png",
+        "images/espresso-2.png",
+        "images/espresso-3.png",
+        "images/espresso.png"
+      ]
     },
     {
       "id": "cappuccino",
       "name": "Cappuccino",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/cappuccino.png"
+      "mode": "fill",
+      "image": "images/cappuccino.png",
+      "levels": [
+        "images/cappuccino-1.png",
+        "images/cappuccino-2.png",
+        "images/cappuccino-3.png",
+        "images/cappuccino.png"
+      ]
     },
     {
       "id": "iced-coffee",
       "name": "Iced coffee",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/iced-coffee.png"
+      "mode": "fill",
+      "image": "images/iced-coffee.png",
+      "levels": [
+        "images/iced-coffee-1.png",
+        "images/iced-coffee-2.png",
+        "images/iced-coffee-3.png",
+        "images/iced-coffee.png"
+      ]
     },
     {
       "id": "matcha-latte",
       "name": "Matcha latte",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/matcha-latte.png"
+      "mode": "fill",
+      "image": "images/matcha-latte.png",
+      "levels": [
+        "images/matcha-latte-1.png",
+        "images/matcha-latte-2.png",
+        "images/matcha-latte-3.png",
+        "images/matcha-latte.png"
+      ]
     },
     {
       "id": "bubble-tea",
       "name": "Bubble tea",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/bubble-tea.png"
+      "mode": "fill",
+      "image": "images/bubble-tea.png",
+      "levels": [
+        "images/bubble-tea-1.png",
+        "images/bubble-tea-2.png",
+        "images/bubble-tea-3.png",
+        "images/bubble-tea.png"
+      ]
     },
     {
       "id": "hot-chocolate",
       "name": "Hot chocolate",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/hot-chocolate.png"
+      "mode": "fill",
+      "image": "images/hot-chocolate.png",
+      "levels": [
+        "images/hot-chocolate-1.png",
+        "images/hot-chocolate-2.png",
+        "images/hot-chocolate-3.png",
+        "images/hot-chocolate.png"
+      ]
     },
     {
       "id": "chai-latte",
       "name": "Chai latte",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/chai-latte.png"
+      "mode": "fill",
+      "image": "images/chai-latte.png",
+      "levels": [
+        "images/chai-latte-1.png",
+        "images/chai-latte-2.png",
+        "images/chai-latte-3.png",
+        "images/chai-latte.png"
+      ]
     },
     {
       "id": "iced-tea",
       "name": "Iced tea",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/iced-tea.png"
+      "mode": "fill",
+      "image": "images/iced-tea.png",
+      "levels": [
+        "images/iced-tea-1.png",
+        "images/iced-tea-2.png",
+        "images/iced-tea-3.png",
+        "images/iced-tea.png"
+      ]
     },
     {
       "id": "apple-juice",
       "name": "Apple juice",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/apple-juice.png"
+      "mode": "fill",
+      "image": "images/apple-juice.png",
+      "levels": [
+        "images/apple-juice-1.png",
+        "images/apple-juice-2.png",
+        "images/apple-juice-3.png",
+        "images/apple-juice.png"
+      ]
     },
     {
       "id": "cranberry-juice",
       "name": "Cranberry juice",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/cranberry-juice.png"
+      "mode": "fill",
+      "image": "images/cranberry-juice.png",
+      "levels": [
+        "images/cranberry-juice-1.png",
+        "images/cranberry-juice-2.png",
+        "images/cranberry-juice-3.png",
+        "images/cranberry-juice.png"
+      ]
     },
     {
       "id": "grapefruit-juice",
       "name": "Grapefruit juice",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/grapefruit-juice.png"
+      "mode": "fill",
+      "image": "images/grapefruit-juice.png",
+      "levels": [
+        "images/grapefruit-juice-1.png",
+        "images/grapefruit-juice-2.png",
+        "images/grapefruit-juice-3.png",
+        "images/grapefruit-juice.png"
+      ]
     },
     {
       "id": "carrot-juice",
       "name": "Carrot juice",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/carrot-juice.png"
+      "mode": "fill",
+      "image": "images/carrot-juice.png",
+      "levels": [
+        "images/carrot-juice-1.png",
+        "images/carrot-juice-2.png",
+        "images/carrot-juice-3.png",
+        "images/carrot-juice.png"
+      ]
     },
     {
       "id": "green-smoothie",
       "name": "Green smoothie",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/green-smoothie.png"
+      "mode": "fill",
+      "image": "images/green-smoothie.png",
+      "levels": [
+        "images/green-smoothie-1.png",
+        "images/green-smoothie-2.png",
+        "images/green-smoothie-3.png",
+        "images/green-smoothie.png"
+      ]
     },
     {
       "id": "chocolate-milk",
       "name": "Chocolate milk",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/chocolate-milk.png"
+      "mode": "fill",
+      "image": "images/chocolate-milk.png",
+      "levels": [
+        "images/chocolate-milk-1.png",
+        "images/chocolate-milk-2.png",
+        "images/chocolate-milk-3.png",
+        "images/chocolate-milk.png"
+      ]
     },
     {
       "id": "white-wine",
       "name": "White wine",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/white-wine.png"
+      "mode": "fill",
+      "image": "images/white-wine.png",
+      "levels": [
+        "images/white-wine-1.png",
+        "images/white-wine-2.png",
+        "images/white-wine-3.png",
+        "images/white-wine.png"
+      ]
     },
     {
       "id": "sparkling-water",
       "name": "Sparkling water",
       "category": "Drinks",
-      "mode": "serving",
-      "image": "images/sparkling-water.png"
+      "mode": "fill",
+      "image": "images/sparkling-water.png",
+      "levels": [
+        "images/sparkling-water-1.png",
+        "images/sparkling-water-2.png",
+        "images/sparkling-water-3.png",
+        "images/sparkling-water.png"
+      ]
     },
     {
       "id": "breakfast-burrito",
@@ -3744,43 +4926,79 @@
       "id": "acai-bowl",
       "name": "Acai bowl",
       "category": "Breakfast",
-      "mode": "serving",
-      "image": "images/acai-bowl.png"
+      "mode": "fill",
+      "image": "images/acai-bowl.png",
+      "levels": [
+        "images/acai-bowl-1.png",
+        "images/acai-bowl-2.png",
+        "images/acai-bowl-3.png",
+        "images/acai-bowl.png"
+      ]
     },
     {
       "id": "chia-pudding",
       "name": "Chia pudding",
       "category": "Breakfast",
-      "mode": "serving",
-      "image": "images/chia-pudding.png"
+      "mode": "fill",
+      "image": "images/chia-pudding.png",
+      "levels": [
+        "images/chia-pudding-1.png",
+        "images/chia-pudding-2.png",
+        "images/chia-pudding-3.png",
+        "images/chia-pudding.png"
+      ]
     },
     {
       "id": "yogurt-parfait",
       "name": "Yogurt parfait",
       "category": "Breakfast",
-      "mode": "serving",
-      "image": "images/yogurt-parfait.png"
+      "mode": "fill",
+      "image": "images/yogurt-parfait.png",
+      "levels": [
+        "images/yogurt-parfait-1.png",
+        "images/yogurt-parfait-2.png",
+        "images/yogurt-parfait-3.png",
+        "images/yogurt-parfait.png"
+      ]
     },
     {
       "id": "caesar-salad",
       "name": "Caesar salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/caesar-salad.png"
+      "mode": "fill",
+      "image": "images/caesar-salad.png",
+      "levels": [
+        "images/caesar-salad-1.png",
+        "images/caesar-salad-2.png",
+        "images/caesar-salad-3.png",
+        "images/caesar-salad.png"
+      ]
     },
     {
       "id": "cobb-salad",
       "name": "Cobb salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/cobb-salad.png"
+      "mode": "fill",
+      "image": "images/cobb-salad.png",
+      "levels": [
+        "images/cobb-salad-1.png",
+        "images/cobb-salad-2.png",
+        "images/cobb-salad-3.png",
+        "images/cobb-salad.png"
+      ]
     },
     {
       "id": "greek-salad",
       "name": "Greek salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/greek-salad.png"
+      "mode": "fill",
+      "image": "images/greek-salad.png",
+      "levels": [
+        "images/greek-salad-1.png",
+        "images/greek-salad-2.png",
+        "images/greek-salad-3.png",
+        "images/greek-salad.png"
+      ]
     },
     {
       "id": "caprese-salad",
@@ -3793,85 +5011,157 @@
       "id": "coleslaw",
       "name": "Coleslaw",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/coleslaw.png"
+      "mode": "fill",
+      "image": "images/coleslaw.png",
+      "levels": [
+        "images/coleslaw-1.png",
+        "images/coleslaw-2.png",
+        "images/coleslaw-3.png",
+        "images/coleslaw.png"
+      ]
     },
     {
       "id": "potato-salad",
       "name": "Potato salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/potato-salad.png"
+      "mode": "fill",
+      "image": "images/potato-salad.png",
+      "levels": [
+        "images/potato-salad-1.png",
+        "images/potato-salad-2.png",
+        "images/potato-salad-3.png",
+        "images/potato-salad.png"
+      ]
     },
     {
       "id": "pasta-salad",
       "name": "Pasta salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/pasta-salad.png"
+      "mode": "fill",
+      "image": "images/pasta-salad.png",
+      "levels": [
+        "images/pasta-salad-1.png",
+        "images/pasta-salad-2.png",
+        "images/pasta-salad-3.png",
+        "images/pasta-salad.png"
+      ]
     },
     {
       "id": "tuna-salad",
       "name": "Tuna salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/tuna-salad.png"
+      "mode": "fill",
+      "image": "images/tuna-salad.png",
+      "levels": [
+        "images/tuna-salad-1.png",
+        "images/tuna-salad-2.png",
+        "images/tuna-salad-3.png",
+        "images/tuna-salad.png"
+      ]
     },
     {
       "id": "egg-salad",
       "name": "Egg salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/egg-salad.png"
+      "mode": "fill",
+      "image": "images/egg-salad.png",
+      "levels": [
+        "images/egg-salad-1.png",
+        "images/egg-salad-2.png",
+        "images/egg-salad-3.png",
+        "images/egg-salad.png"
+      ]
     },
     {
       "id": "chicken-salad",
       "name": "Chicken salad",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/chicken-salad.png"
+      "mode": "fill",
+      "image": "images/chicken-salad.png",
+      "levels": [
+        "images/chicken-salad-1.png",
+        "images/chicken-salad-2.png",
+        "images/chicken-salad-3.png",
+        "images/chicken-salad.png"
+      ]
     },
     {
       "id": "tomato-soup",
       "name": "Tomato soup",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/tomato-soup.png"
+      "mode": "fill",
+      "image": "images/tomato-soup.png",
+      "levels": [
+        "images/tomato-soup-1.png",
+        "images/tomato-soup-2.png",
+        "images/tomato-soup-3.png",
+        "images/tomato-soup.png"
+      ]
     },
     {
       "id": "lentil-soup",
       "name": "Lentil soup",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/lentil-soup.png"
+      "mode": "fill",
+      "image": "images/lentil-soup.png",
+      "levels": [
+        "images/lentil-soup-1.png",
+        "images/lentil-soup-2.png",
+        "images/lentil-soup-3.png",
+        "images/lentil-soup.png"
+      ]
     },
     {
       "id": "minestrone",
       "name": "Minestrone",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/minestrone.png"
+      "mode": "fill",
+      "image": "images/minestrone.png",
+      "levels": [
+        "images/minestrone-1.png",
+        "images/minestrone-2.png",
+        "images/minestrone-3.png",
+        "images/minestrone.png"
+      ]
     },
     {
       "id": "clam-chowder",
       "name": "Clam chowder",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/clam-chowder.png"
+      "mode": "fill",
+      "image": "images/clam-chowder.png",
+      "levels": [
+        "images/clam-chowder-1.png",
+        "images/clam-chowder-2.png",
+        "images/clam-chowder-3.png",
+        "images/clam-chowder.png"
+      ]
     },
     {
       "id": "broccoli-cheddar-soup",
       "name": "Broccoli cheddar soup",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/broccoli-cheddar-soup.png"
+      "mode": "fill",
+      "image": "images/broccoli-cheddar-soup.png",
+      "levels": [
+        "images/broccoli-cheddar-soup-1.png",
+        "images/broccoli-cheddar-soup-2.png",
+        "images/broccoli-cheddar-soup-3.png",
+        "images/broccoli-cheddar-soup.png"
+      ]
     },
     {
       "id": "butternut-squash-soup",
       "name": "Butternut squash soup",
       "category": "Salads and soups",
-      "mode": "serving",
-      "image": "images/butternut-squash-soup.png"
+      "mode": "fill",
+      "image": "images/butternut-squash-soup.png",
+      "levels": [
+        "images/butternut-squash-soup-1.png",
+        "images/butternut-squash-soup-2.png",
+        "images/butternut-squash-soup-3.png",
+        "images/butternut-squash-soup.png"
+      ]
     },
     {
       "id": "quesadilla",
@@ -3933,8 +5223,14 @@
       "id": "carnitas",
       "name": "Carnitas",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/carnitas.png"
+      "mode": "fill",
+      "image": "images/carnitas.png",
+      "levels": [
+        "images/carnitas-1.png",
+        "images/carnitas-2.png",
+        "images/carnitas-3.png",
+        "images/carnitas.png"
+      ]
     },
     {
       "id": "carne-asada",
@@ -3947,8 +5243,14 @@
       "id": "burrito-bowl",
       "name": "Burrito bowl",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/burrito-bowl.png"
+      "mode": "fill",
+      "image": "images/burrito-bowl.png",
+      "levels": [
+        "images/burrito-bowl-1.png",
+        "images/burrito-bowl-2.png",
+        "images/burrito-bowl-3.png",
+        "images/burrito-bowl.png"
+      ]
     },
     {
       "id": "fajitas",
@@ -3961,8 +5263,14 @@
       "id": "mexican-rice",
       "name": "Mexican rice",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/mexican-rice.png"
+      "mode": "fill",
+      "image": "images/mexican-rice.png",
+      "levels": [
+        "images/mexican-rice-1.png",
+        "images/mexican-rice-2.png",
+        "images/mexican-rice-3.png",
+        "images/mexican-rice.png"
+      ]
     },
     {
       "id": "elote",
@@ -4045,22 +5353,40 @@
       "id": "ramen",
       "name": "Ramen",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/ramen.png"
+      "mode": "fill",
+      "image": "images/ramen.png",
+      "levels": [
+        "images/ramen-1.png",
+        "images/ramen-2.png",
+        "images/ramen-3.png",
+        "images/ramen.png"
+      ]
     },
     {
       "id": "miso-soup",
       "name": "Miso soup",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/miso-soup.png"
+      "mode": "fill",
+      "image": "images/miso-soup.png",
+      "levels": [
+        "images/miso-soup-1.png",
+        "images/miso-soup-2.png",
+        "images/miso-soup-3.png",
+        "images/miso-soup.png"
+      ]
     },
     {
       "id": "teriyaki-chicken",
       "name": "Teriyaki chicken",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/teriyaki-chicken.png"
+      "mode": "fill",
+      "image": "images/teriyaki-chicken.png",
+      "levels": [
+        "images/teriyaki-chicken-1.png",
+        "images/teriyaki-chicken-2.png",
+        "images/teriyaki-chicken-3.png",
+        "images/teriyaki-chicken.png"
+      ]
     },
     {
       "id": "shrimp-tempura",
@@ -4087,8 +5413,14 @@
       "id": "poke-bowl",
       "name": "Poke bowl",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/poke-bowl.png"
+      "mode": "fill",
+      "image": "images/poke-bowl.png",
+      "levels": [
+        "images/poke-bowl-1.png",
+        "images/poke-bowl-2.png",
+        "images/poke-bowl-3.png",
+        "images/poke-bowl.png"
+      ]
     },
     {
       "id": "mochi",
@@ -4143,50 +5475,92 @@
       "id": "orange-chicken",
       "name": "Orange chicken",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/orange-chicken.png"
+      "mode": "fill",
+      "image": "images/orange-chicken.png",
+      "levels": [
+        "images/orange-chicken-1.png",
+        "images/orange-chicken-2.png",
+        "images/orange-chicken-3.png",
+        "images/orange-chicken.png"
+      ]
     },
     {
       "id": "kung-pao-chicken",
       "name": "Kung pao chicken",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/kung-pao-chicken.png"
+      "mode": "fill",
+      "image": "images/kung-pao-chicken.png",
+      "levels": [
+        "images/kung-pao-chicken-1.png",
+        "images/kung-pao-chicken-2.png",
+        "images/kung-pao-chicken-3.png",
+        "images/kung-pao-chicken.png"
+      ]
     },
     {
       "id": "beef-and-broccoli",
       "name": "Beef and broccoli",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/beef-and-broccoli.png"
+      "mode": "fill",
+      "image": "images/beef-and-broccoli.png",
+      "levels": [
+        "images/beef-and-broccoli-1.png",
+        "images/beef-and-broccoli-2.png",
+        "images/beef-and-broccoli-3.png",
+        "images/beef-and-broccoli.png"
+      ]
     },
     {
       "id": "chow-mein",
       "name": "Chow mein",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/chow-mein.png"
+      "mode": "fill",
+      "image": "images/chow-mein.png",
+      "levels": [
+        "images/chow-mein-1.png",
+        "images/chow-mein-2.png",
+        "images/chow-mein-3.png",
+        "images/chow-mein.png"
+      ]
     },
     {
       "id": "pad-thai",
       "name": "Pad thai",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/pad-thai.png"
+      "mode": "fill",
+      "image": "images/pad-thai.png",
+      "levels": [
+        "images/pad-thai-1.png",
+        "images/pad-thai-2.png",
+        "images/pad-thai-3.png",
+        "images/pad-thai.png"
+      ]
     },
     {
       "id": "green-curry",
       "name": "Green curry",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/green-curry.png"
+      "mode": "fill",
+      "image": "images/green-curry.png",
+      "levels": [
+        "images/green-curry-1.png",
+        "images/green-curry-2.png",
+        "images/green-curry-3.png",
+        "images/green-curry.png"
+      ]
     },
     {
       "id": "pho",
       "name": "Pho",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/pho.png"
+      "mode": "fill",
+      "image": "images/pho.png",
+      "levels": [
+        "images/pho-1.png",
+        "images/pho-2.png",
+        "images/pho-3.png",
+        "images/pho.png"
+      ]
     },
     {
       "id": "banh-mi",
@@ -4199,8 +5573,14 @@
       "id": "bibimbap",
       "name": "Bibimbap",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/bibimbap.png"
+      "mode": "fill",
+      "image": "images/bibimbap.png",
+      "levels": [
+        "images/bibimbap-1.png",
+        "images/bibimbap-2.png",
+        "images/bibimbap-3.png",
+        "images/bibimbap.png"
+      ]
     },
     {
       "id": "bulgogi",
@@ -4213,15 +5593,27 @@
       "id": "chicken-tikka-masala",
       "name": "Chicken tikka masala",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/chicken-tikka-masala.png"
+      "mode": "fill",
+      "image": "images/chicken-tikka-masala.png",
+      "levels": [
+        "images/chicken-tikka-masala-1.png",
+        "images/chicken-tikka-masala-2.png",
+        "images/chicken-tikka-masala-3.png",
+        "images/chicken-tikka-masala.png"
+      ]
     },
     {
       "id": "butter-chicken",
       "name": "Butter chicken",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/butter-chicken.png"
+      "mode": "fill",
+      "image": "images/butter-chicken.png",
+      "levels": [
+        "images/butter-chicken-1.png",
+        "images/butter-chicken-2.png",
+        "images/butter-chicken-3.png",
+        "images/butter-chicken.png"
+      ]
     },
     {
       "id": "tandoori-chicken",
@@ -4234,36 +5626,66 @@
       "id": "biryani",
       "name": "Biryani",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/biryani.png"
+      "mode": "fill",
+      "image": "images/biryani.png",
+      "levels": [
+        "images/biryani-1.png",
+        "images/biryani-2.png",
+        "images/biryani-3.png",
+        "images/biryani.png"
+      ]
     },
     {
       "id": "chana-masala",
       "name": "Chana masala",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/chana-masala.png"
+      "mode": "fill",
+      "image": "images/chana-masala.png",
+      "levels": [
+        "images/chana-masala-1.png",
+        "images/chana-masala-2.png",
+        "images/chana-masala-3.png",
+        "images/chana-masala.png"
+      ]
     },
     {
       "id": "dal",
       "name": "Dal",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/dal.png"
+      "mode": "fill",
+      "image": "images/dal.png",
+      "levels": [
+        "images/dal-1.png",
+        "images/dal-2.png",
+        "images/dal-3.png",
+        "images/dal.png"
+      ]
     },
     {
       "id": "palak-paneer",
       "name": "Palak paneer",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/palak-paneer.png"
+      "mode": "fill",
+      "image": "images/palak-paneer.png",
+      "levels": [
+        "images/palak-paneer-1.png",
+        "images/palak-paneer-2.png",
+        "images/palak-paneer-3.png",
+        "images/palak-paneer.png"
+      ]
     },
     {
       "id": "aloo-gobi",
       "name": "Aloo gobi",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/aloo-gobi.png"
+      "mode": "fill",
+      "image": "images/aloo-gobi.png",
+      "levels": [
+        "images/aloo-gobi-1.png",
+        "images/aloo-gobi-2.png",
+        "images/aloo-gobi-3.png",
+        "images/aloo-gobi.png"
+      ]
     },
     {
       "id": "samosa",
@@ -4311,15 +5733,27 @@
       "id": "raita",
       "name": "Raita",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/raita.png"
+      "mode": "fill",
+      "image": "images/raita.png",
+      "levels": [
+        "images/raita-1.png",
+        "images/raita-2.png",
+        "images/raita-3.png",
+        "images/raita.png"
+      ]
     },
     {
       "id": "mango-lassi",
       "name": "Mango lassi",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/mango-lassi.png"
+      "mode": "fill",
+      "image": "images/mango-lassi.png",
+      "levels": [
+        "images/mango-lassi-1.png",
+        "images/mango-lassi-2.png",
+        "images/mango-lassi-3.png",
+        "images/mango-lassi.png"
+      ]
     },
     {
       "id": "gyro",
@@ -4360,15 +5794,27 @@
       "id": "tabbouleh",
       "name": "Tabbouleh",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/tabbouleh.png"
+      "mode": "fill",
+      "image": "images/tabbouleh.png",
+      "levels": [
+        "images/tabbouleh-1.png",
+        "images/tabbouleh-2.png",
+        "images/tabbouleh-3.png",
+        "images/tabbouleh.png"
+      ]
     },
     {
       "id": "fattoush",
       "name": "Fattoush",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/fattoush.png"
+      "mode": "fill",
+      "image": "images/fattoush.png",
+      "levels": [
+        "images/fattoush-1.png",
+        "images/fattoush-2.png",
+        "images/fattoush-3.png",
+        "images/fattoush.png"
+      ]
     },
     {
       "id": "shakshuka",
@@ -4381,8 +5827,14 @@
       "id": "couscous-salad",
       "name": "Couscous salad",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/couscous-salad.png"
+      "mode": "fill",
+      "image": "images/couscous-salad.png",
+      "levels": [
+        "images/couscous-salad-1.png",
+        "images/couscous-salad-2.png",
+        "images/couscous-salad-3.png",
+        "images/couscous-salad.png"
+      ]
     },
     {
       "id": "hummus-with-pita",
@@ -4416,8 +5868,14 @@
       "id": "labneh",
       "name": "Labneh",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/labneh.png"
+      "mode": "fill",
+      "image": "images/labneh.png",
+      "levels": [
+        "images/labneh-1.png",
+        "images/labneh-2.png",
+        "images/labneh-3.png",
+        "images/labneh.png"
+      ]
     },
     {
       "id": "pita-pocket",
@@ -4549,22 +6007,40 @@
       "id": "risotto",
       "name": "Risotto",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/risotto.png"
+      "mode": "fill",
+      "image": "images/risotto.png",
+      "levels": [
+        "images/risotto-1.png",
+        "images/risotto-2.png",
+        "images/risotto-3.png",
+        "images/risotto.png"
+      ]
     },
     {
       "id": "carbonara",
       "name": "Carbonara",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/carbonara.png"
+      "mode": "fill",
+      "image": "images/carbonara.png",
+      "levels": [
+        "images/carbonara-1.png",
+        "images/carbonara-2.png",
+        "images/carbonara-3.png",
+        "images/carbonara.png"
+      ]
     },
     {
       "id": "bolognese",
       "name": "Bolognese",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/bolognese.png"
+      "mode": "fill",
+      "image": "images/bolognese.png",
+      "levels": [
+        "images/bolognese-1.png",
+        "images/bolognese-2.png",
+        "images/bolognese-3.png",
+        "images/bolognese.png"
+      ]
     },
     {
       "id": "chicken-parmesan",
@@ -4598,15 +6074,27 @@
       "id": "gazpacho",
       "name": "Gazpacho",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/gazpacho.png"
+      "mode": "fill",
+      "image": "images/gazpacho.png",
+      "levels": [
+        "images/gazpacho-1.png",
+        "images/gazpacho-2.png",
+        "images/gazpacho-3.png",
+        "images/gazpacho.png"
+      ]
     },
     {
       "id": "beef-stew",
       "name": "Beef stew",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/beef-stew.png"
+      "mode": "fill",
+      "image": "images/beef-stew.png",
+      "levels": [
+        "images/beef-stew-1.png",
+        "images/beef-stew-2.png",
+        "images/beef-stew-3.png",
+        "images/beef-stew.png"
+      ]
     },
     {
       "id": "shepherds-pie",
@@ -4640,8 +6128,14 @@
       "id": "ratatouille",
       "name": "Ratatouille",
       "category": "Prepared foods",
-      "mode": "serving",
-      "image": "images/ratatouille.png"
+      "mode": "fill",
+      "image": "images/ratatouille.png",
+      "levels": [
+        "images/ratatouille-1.png",
+        "images/ratatouille-2.png",
+        "images/ratatouille-3.png",
+        "images/ratatouille.png"
+      ]
     },
     {
       "id": "stuffed-pepper",
@@ -4731,603 +6225,1119 @@
       "id": "macaroni-salad",
       "name": "Macaroni salad",
       "category": "Sides and snacks",
-      "mode": "serving",
-      "image": "images/macaroni-salad.png"
+      "mode": "fill",
+      "image": "images/macaroni-salad.png",
+      "levels": [
+        "images/macaroni-salad-1.png",
+        "images/macaroni-salad-2.png",
+        "images/macaroni-salad-3.png",
+        "images/macaroni-salad.png"
+      ]
     },
     {
       "id": "protein-powder",
       "name": "Protein powder",
       "category": "Sides and snacks",
-      "mode": "serving",
-      "image": "images/protein-powder.png"
+      "mode": "fill",
+      "image": "images/protein-powder.png",
+      "levels": [
+        "images/protein-powder-1.png",
+        "images/protein-powder-2.png",
+        "images/protein-powder-3.png",
+        "images/protein-powder.png"
+      ]
     },
     {
       "id": "almond-milk",
       "name": "Almond milk",
       "category": "Sides and snacks",
-      "mode": "serving",
-      "image": "images/almond-milk.png"
+      "mode": "fill",
+      "image": "images/almond-milk.png",
+      "levels": [
+        "images/almond-milk-1.png",
+        "images/almond-milk-2.png",
+        "images/almond-milk-3.png",
+        "images/almond-milk.png"
+      ]
     },
     {
       "id": "oat-milk",
       "name": "Oat milk",
       "category": "Sides and snacks",
-      "mode": "serving",
-      "image": "images/oat-milk.png"
+      "mode": "fill",
+      "image": "images/oat-milk.png",
+      "levels": [
+        "images/oat-milk-1.png",
+        "images/oat-milk-2.png",
+        "images/oat-milk-3.png",
+        "images/oat-milk.png"
+      ]
     },
     {
       "id": "tofu-scramble",
       "name": "Tofu scramble",
       "category": "Sides and snacks",
-      "mode": "serving",
-      "image": "images/tofu-scramble.png"
+      "mode": "fill",
+      "image": "images/tofu-scramble.png",
+      "levels": [
+        "images/tofu-scramble-1.png",
+        "images/tofu-scramble-2.png",
+        "images/tofu-scramble-3.png",
+        "images/tofu-scramble.png"
+      ]
     },
     {
       "id": "cauliflower-rice",
       "name": "Cauliflower rice",
       "category": "Sides and snacks",
-      "mode": "serving",
-      "image": "images/cauliflower-rice.png"
+      "mode": "fill",
+      "image": "images/cauliflower-rice.png",
+      "levels": [
+        "images/cauliflower-rice-1.png",
+        "images/cauliflower-rice-2.png",
+        "images/cauliflower-rice-3.png",
+        "images/cauliflower-rice.png"
+      ]
     },
     {
       "id": "old-fashioned",
       "name": "Old fashioned",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/old-fashioned.png"
+      "mode": "fill",
+      "image": "images/old-fashioned.png",
+      "levels": [
+        "images/old-fashioned-1.png",
+        "images/old-fashioned-2.png",
+        "images/old-fashioned-3.png",
+        "images/old-fashioned.png"
+      ]
     },
     {
       "id": "manhattan",
       "name": "Manhattan",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/manhattan.png"
+      "mode": "fill",
+      "image": "images/manhattan.png",
+      "levels": [
+        "images/manhattan-1.png",
+        "images/manhattan-2.png",
+        "images/manhattan-3.png",
+        "images/manhattan.png"
+      ]
     },
     {
       "id": "whiskey-sour",
       "name": "Whiskey sour",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/whiskey-sour.png"
+      "mode": "fill",
+      "image": "images/whiskey-sour.png",
+      "levels": [
+        "images/whiskey-sour-1.png",
+        "images/whiskey-sour-2.png",
+        "images/whiskey-sour-3.png",
+        "images/whiskey-sour.png"
+      ]
     },
     {
       "id": "mint-julep",
       "name": "Mint julep",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/mint-julep.png"
+      "mode": "fill",
+      "image": "images/mint-julep.png",
+      "levels": [
+        "images/mint-julep-1.png",
+        "images/mint-julep-2.png",
+        "images/mint-julep-3.png",
+        "images/mint-julep.png"
+      ]
     },
     {
       "id": "boulevardier",
       "name": "Boulevardier",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/boulevardier.png"
+      "mode": "fill",
+      "image": "images/boulevardier.png",
+      "levels": [
+        "images/boulevardier-1.png",
+        "images/boulevardier-2.png",
+        "images/boulevardier-3.png",
+        "images/boulevardier.png"
+      ]
     },
     {
       "id": "sazerac",
       "name": "Sazerac",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/sazerac.png"
+      "mode": "fill",
+      "image": "images/sazerac.png",
+      "levels": [
+        "images/sazerac-1.png",
+        "images/sazerac-2.png",
+        "images/sazerac-3.png",
+        "images/sazerac.png"
+      ]
     },
     {
       "id": "new-york-sour",
       "name": "New York sour",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/new-york-sour.png"
+      "mode": "fill",
+      "image": "images/new-york-sour.png",
+      "levels": [
+        "images/new-york-sour-1.png",
+        "images/new-york-sour-2.png",
+        "images/new-york-sour-3.png",
+        "images/new-york-sour.png"
+      ]
     },
     {
       "id": "paper-plane-cocktail",
       "name": "Paper plane cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/paper-plane-cocktail.png"
+      "mode": "fill",
+      "image": "images/paper-plane-cocktail.png",
+      "levels": [
+        "images/paper-plane-cocktail-1.png",
+        "images/paper-plane-cocktail-2.png",
+        "images/paper-plane-cocktail-3.png",
+        "images/paper-plane-cocktail.png"
+      ]
     },
     {
       "id": "irish-coffee",
       "name": "Irish coffee",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/irish-coffee.png"
+      "mode": "fill",
+      "image": "images/irish-coffee.png",
+      "levels": [
+        "images/irish-coffee-1.png",
+        "images/irish-coffee-2.png",
+        "images/irish-coffee-3.png",
+        "images/irish-coffee.png"
+      ]
     },
     {
       "id": "hot-toddy",
       "name": "Hot toddy",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/hot-toddy.png"
+      "mode": "fill",
+      "image": "images/hot-toddy.png",
+      "levels": [
+        "images/hot-toddy-1.png",
+        "images/hot-toddy-2.png",
+        "images/hot-toddy-3.png",
+        "images/hot-toddy.png"
+      ]
     },
     {
       "id": "rob-roy",
       "name": "Rob Roy",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/rob-roy.png"
+      "mode": "fill",
+      "image": "images/rob-roy.png",
+      "levels": [
+        "images/rob-roy-1.png",
+        "images/rob-roy-2.png",
+        "images/rob-roy-3.png",
+        "images/rob-roy.png"
+      ]
     },
     {
       "id": "rusty-nail-cocktail",
       "name": "Rusty nail cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/rusty-nail-cocktail.png"
+      "mode": "fill",
+      "image": "images/rusty-nail-cocktail.png",
+      "levels": [
+        "images/rusty-nail-cocktail-1.png",
+        "images/rusty-nail-cocktail-2.png",
+        "images/rusty-nail-cocktail-3.png",
+        "images/rusty-nail-cocktail.png"
+      ]
     },
     {
       "id": "gold-rush-cocktail",
       "name": "Gold rush cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/gold-rush-cocktail.png"
+      "mode": "fill",
+      "image": "images/gold-rush-cocktail.png",
+      "levels": [
+        "images/gold-rush-cocktail-1.png",
+        "images/gold-rush-cocktail-2.png",
+        "images/gold-rush-cocktail-3.png",
+        "images/gold-rush-cocktail.png"
+      ]
     },
     {
       "id": "penicillin-cocktail",
       "name": "Penicillin cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/penicillin-cocktail.png"
+      "mode": "fill",
+      "image": "images/penicillin-cocktail.png",
+      "levels": [
+        "images/penicillin-cocktail-1.png",
+        "images/penicillin-cocktail-2.png",
+        "images/penicillin-cocktail-3.png",
+        "images/penicillin-cocktail.png"
+      ]
     },
     {
       "id": "bourbon-smash",
       "name": "Bourbon smash",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/bourbon-smash.png"
+      "mode": "fill",
+      "image": "images/bourbon-smash.png",
+      "levels": [
+        "images/bourbon-smash-1.png",
+        "images/bourbon-smash-2.png",
+        "images/bourbon-smash-3.png",
+        "images/bourbon-smash.png"
+      ]
     },
     {
       "id": "whiskey-highball",
       "name": "Whiskey highball",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/whiskey-highball.png"
+      "mode": "fill",
+      "image": "images/whiskey-highball.png",
+      "levels": [
+        "images/whiskey-highball-1.png",
+        "images/whiskey-highball-2.png",
+        "images/whiskey-highball-3.png",
+        "images/whiskey-highball.png"
+      ]
     },
     {
       "id": "dry-martini",
       "name": "Dry martini",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/dry-martini.png"
+      "mode": "fill",
+      "image": "images/dry-martini.png",
+      "levels": [
+        "images/dry-martini-1.png",
+        "images/dry-martini-2.png",
+        "images/dry-martini-3.png",
+        "images/dry-martini.png"
+      ]
     },
     {
       "id": "dirty-martini",
       "name": "Dirty martini",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/dirty-martini.png"
+      "mode": "fill",
+      "image": "images/dirty-martini.png",
+      "levels": [
+        "images/dirty-martini-1.png",
+        "images/dirty-martini-2.png",
+        "images/dirty-martini-3.png",
+        "images/dirty-martini.png"
+      ]
     },
     {
       "id": "espresso-martini",
       "name": "Espresso martini",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/espresso-martini.png"
+      "mode": "fill",
+      "image": "images/espresso-martini.png",
+      "levels": [
+        "images/espresso-martini-1.png",
+        "images/espresso-martini-2.png",
+        "images/espresso-martini-3.png",
+        "images/espresso-martini.png"
+      ]
     },
     {
       "id": "cosmopolitan",
       "name": "Cosmopolitan",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/cosmopolitan.png"
+      "mode": "fill",
+      "image": "images/cosmopolitan.png",
+      "levels": [
+        "images/cosmopolitan-1.png",
+        "images/cosmopolitan-2.png",
+        "images/cosmopolitan-3.png",
+        "images/cosmopolitan.png"
+      ]
     },
     {
       "id": "lemon-drop-martini",
       "name": "Lemon drop martini",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/lemon-drop-martini.png"
+      "mode": "fill",
+      "image": "images/lemon-drop-martini.png",
+      "levels": [
+        "images/lemon-drop-martini-1.png",
+        "images/lemon-drop-martini-2.png",
+        "images/lemon-drop-martini-3.png",
+        "images/lemon-drop-martini.png"
+      ]
     },
     {
       "id": "french-martini",
       "name": "French martini",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/french-martini.png"
+      "mode": "fill",
+      "image": "images/french-martini.png",
+      "levels": [
+        "images/french-martini-1.png",
+        "images/french-martini-2.png",
+        "images/french-martini-3.png",
+        "images/french-martini.png"
+      ]
     },
     {
       "id": "gimlet",
       "name": "Gimlet",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/gimlet.png"
+      "mode": "fill",
+      "image": "images/gimlet.png",
+      "levels": [
+        "images/gimlet-1.png",
+        "images/gimlet-2.png",
+        "images/gimlet-3.png",
+        "images/gimlet.png"
+      ]
     },
     {
       "id": "gin-and-tonic",
       "name": "Gin and tonic",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/gin-and-tonic.png"
+      "mode": "fill",
+      "image": "images/gin-and-tonic.png",
+      "levels": [
+        "images/gin-and-tonic-1.png",
+        "images/gin-and-tonic-2.png",
+        "images/gin-and-tonic-3.png",
+        "images/gin-and-tonic.png"
+      ]
     },
     {
       "id": "tom-collins",
       "name": "Tom Collins",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/tom-collins.png"
+      "mode": "fill",
+      "image": "images/tom-collins.png",
+      "levels": [
+        "images/tom-collins-1.png",
+        "images/tom-collins-2.png",
+        "images/tom-collins-3.png",
+        "images/tom-collins.png"
+      ]
     },
     {
       "id": "moscow-mule",
       "name": "Moscow mule",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/moscow-mule.png"
+      "mode": "fill",
+      "image": "images/moscow-mule.png",
+      "levels": [
+        "images/moscow-mule-1.png",
+        "images/moscow-mule-2.png",
+        "images/moscow-mule-3.png",
+        "images/moscow-mule.png"
+      ]
     },
     {
       "id": "vodka-soda",
       "name": "Vodka soda",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/vodka-soda.png"
+      "mode": "fill",
+      "image": "images/vodka-soda.png",
+      "levels": [
+        "images/vodka-soda-1.png",
+        "images/vodka-soda-2.png",
+        "images/vodka-soda-3.png",
+        "images/vodka-soda.png"
+      ]
     },
     {
       "id": "bloody-mary",
       "name": "Bloody Mary",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/bloody-mary.png"
+      "mode": "fill",
+      "image": "images/bloody-mary.png",
+      "levels": [
+        "images/bloody-mary-1.png",
+        "images/bloody-mary-2.png",
+        "images/bloody-mary-3.png",
+        "images/bloody-mary.png"
+      ]
     },
     {
       "id": "white-russian",
       "name": "White Russian",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/white-russian.png"
+      "mode": "fill",
+      "image": "images/white-russian.png",
+      "levels": [
+        "images/white-russian-1.png",
+        "images/white-russian-2.png",
+        "images/white-russian-3.png",
+        "images/white-russian.png"
+      ]
     },
     {
       "id": "black-russian",
       "name": "Black Russian",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/black-russian.png"
+      "mode": "fill",
+      "image": "images/black-russian.png",
+      "levels": [
+        "images/black-russian-1.png",
+        "images/black-russian-2.png",
+        "images/black-russian-3.png",
+        "images/black-russian.png"
+      ]
     },
     {
       "id": "aviation-cocktail",
       "name": "Aviation cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/aviation-cocktail.png"
+      "mode": "fill",
+      "image": "images/aviation-cocktail.png",
+      "levels": [
+        "images/aviation-cocktail-1.png",
+        "images/aviation-cocktail-2.png",
+        "images/aviation-cocktail-3.png",
+        "images/aviation-cocktail.png"
+      ]
     },
     {
       "id": "clover-club",
       "name": "Clover Club",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/clover-club.png"
+      "mode": "fill",
+      "image": "images/clover-club.png",
+      "levels": [
+        "images/clover-club-1.png",
+        "images/clover-club-2.png",
+        "images/clover-club-3.png",
+        "images/clover-club.png"
+      ]
     },
     {
       "id": "margarita",
       "name": "Margarita",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/margarita.png"
+      "mode": "fill",
+      "image": "images/margarita.png",
+      "levels": [
+        "images/margarita-1.png",
+        "images/margarita-2.png",
+        "images/margarita-3.png",
+        "images/margarita.png"
+      ]
     },
     {
       "id": "spicy-margarita",
       "name": "Spicy margarita",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/spicy-margarita.png"
+      "mode": "fill",
+      "image": "images/spicy-margarita.png",
+      "levels": [
+        "images/spicy-margarita-1.png",
+        "images/spicy-margarita-2.png",
+        "images/spicy-margarita-3.png",
+        "images/spicy-margarita.png"
+      ]
     },
     {
       "id": "strawberry-margarita",
       "name": "Strawberry margarita",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/strawberry-margarita.png"
+      "mode": "fill",
+      "image": "images/strawberry-margarita.png",
+      "levels": [
+        "images/strawberry-margarita-1.png",
+        "images/strawberry-margarita-2.png",
+        "images/strawberry-margarita-3.png",
+        "images/strawberry-margarita.png"
+      ]
     },
     {
       "id": "mango-margarita",
       "name": "Mango margarita",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/mango-margarita.png"
+      "mode": "fill",
+      "image": "images/mango-margarita.png",
+      "levels": [
+        "images/mango-margarita-1.png",
+        "images/mango-margarita-2.png",
+        "images/mango-margarita-3.png",
+        "images/mango-margarita.png"
+      ]
     },
     {
       "id": "paloma",
       "name": "Paloma",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/paloma.png"
+      "mode": "fill",
+      "image": "images/paloma.png",
+      "levels": [
+        "images/paloma-1.png",
+        "images/paloma-2.png",
+        "images/paloma-3.png",
+        "images/paloma.png"
+      ]
     },
     {
       "id": "tequila-sunrise",
       "name": "Tequila sunrise",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/tequila-sunrise.png"
+      "mode": "fill",
+      "image": "images/tequila-sunrise.png",
+      "levels": [
+        "images/tequila-sunrise-1.png",
+        "images/tequila-sunrise-2.png",
+        "images/tequila-sunrise-3.png",
+        "images/tequila-sunrise.png"
+      ]
     },
     {
       "id": "mezcal-margarita",
       "name": "Mezcal margarita",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/mezcal-margarita.png"
+      "mode": "fill",
+      "image": "images/mezcal-margarita.png",
+      "levels": [
+        "images/mezcal-margarita-1.png",
+        "images/mezcal-margarita-2.png",
+        "images/mezcal-margarita-3.png",
+        "images/mezcal-margarita.png"
+      ]
     },
     {
       "id": "ranch-water",
       "name": "Ranch water",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/ranch-water.png"
+      "mode": "fill",
+      "image": "images/ranch-water.png",
+      "levels": [
+        "images/ranch-water-1.png",
+        "images/ranch-water-2.png",
+        "images/ranch-water-3.png",
+        "images/ranch-water.png"
+      ]
     },
     {
       "id": "mojito",
       "name": "Mojito",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/mojito.png"
+      "mode": "fill",
+      "image": "images/mojito.png",
+      "levels": [
+        "images/mojito-1.png",
+        "images/mojito-2.png",
+        "images/mojito-3.png",
+        "images/mojito.png"
+      ]
     },
     {
       "id": "daiquiri",
       "name": "Daiquiri",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/daiquiri.png"
+      "mode": "fill",
+      "image": "images/daiquiri.png",
+      "levels": [
+        "images/daiquiri-1.png",
+        "images/daiquiri-2.png",
+        "images/daiquiri-3.png",
+        "images/daiquiri.png"
+      ]
     },
     {
       "id": "strawberry-daiquiri",
       "name": "Strawberry daiquiri",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/strawberry-daiquiri.png"
+      "mode": "fill",
+      "image": "images/strawberry-daiquiri.png",
+      "levels": [
+        "images/strawberry-daiquiri-1.png",
+        "images/strawberry-daiquiri-2.png",
+        "images/strawberry-daiquiri-3.png",
+        "images/strawberry-daiquiri.png"
+      ]
     },
     {
       "id": "pina-colada",
       "name": "Piña colada",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/pina-colada.png"
+      "mode": "fill",
+      "image": "images/pina-colada.png",
+      "levels": [
+        "images/pina-colada-1.png",
+        "images/pina-colada-2.png",
+        "images/pina-colada-3.png",
+        "images/pina-colada.png"
+      ]
     },
     {
       "id": "mai-tai",
       "name": "Mai tai",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/mai-tai.png"
+      "mode": "fill",
+      "image": "images/mai-tai.png",
+      "levels": [
+        "images/mai-tai-1.png",
+        "images/mai-tai-2.png",
+        "images/mai-tai-3.png",
+        "images/mai-tai.png"
+      ]
     },
     {
       "id": "dark-and-stormy",
       "name": "Dark and stormy",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/dark-and-stormy.png"
+      "mode": "fill",
+      "image": "images/dark-and-stormy.png",
+      "levels": [
+        "images/dark-and-stormy-1.png",
+        "images/dark-and-stormy-2.png",
+        "images/dark-and-stormy-3.png",
+        "images/dark-and-stormy.png"
+      ]
     },
     {
       "id": "cuba-libre",
       "name": "Cuba libre",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/cuba-libre.png"
+      "mode": "fill",
+      "image": "images/cuba-libre.png",
+      "levels": [
+        "images/cuba-libre-1.png",
+        "images/cuba-libre-2.png",
+        "images/cuba-libre-3.png",
+        "images/cuba-libre.png"
+      ]
     },
     {
       "id": "caipirinha",
       "name": "Caipirinha",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/caipirinha.png"
+      "mode": "fill",
+      "image": "images/caipirinha.png",
+      "levels": [
+        "images/caipirinha-1.png",
+        "images/caipirinha-2.png",
+        "images/caipirinha-3.png",
+        "images/caipirinha.png"
+      ]
     },
     {
       "id": "negroni",
       "name": "Negroni",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/negroni.png"
+      "mode": "fill",
+      "image": "images/negroni.png",
+      "levels": [
+        "images/negroni-1.png",
+        "images/negroni-2.png",
+        "images/negroni-3.png",
+        "images/negroni.png"
+      ]
     },
     {
       "id": "aperol-spritz",
       "name": "Aperol spritz",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/aperol-spritz.png"
+      "mode": "fill",
+      "image": "images/aperol-spritz.png",
+      "levels": [
+        "images/aperol-spritz-1.png",
+        "images/aperol-spritz-2.png",
+        "images/aperol-spritz-3.png",
+        "images/aperol-spritz.png"
+      ]
     },
     {
       "id": "hugo-spritz",
       "name": "Hugo spritz",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/hugo-spritz.png"
+      "mode": "fill",
+      "image": "images/hugo-spritz.png",
+      "levels": [
+        "images/hugo-spritz-1.png",
+        "images/hugo-spritz-2.png",
+        "images/hugo-spritz-3.png",
+        "images/hugo-spritz.png"
+      ]
     },
     {
       "id": "limoncello-spritz",
       "name": "Limoncello spritz",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/limoncello-spritz.png"
+      "mode": "fill",
+      "image": "images/limoncello-spritz.png",
+      "levels": [
+        "images/limoncello-spritz-1.png",
+        "images/limoncello-spritz-2.png",
+        "images/limoncello-spritz-3.png",
+        "images/limoncello-spritz.png"
+      ]
     },
     {
       "id": "campari-spritz",
       "name": "Campari spritz",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/campari-spritz.png"
+      "mode": "fill",
+      "image": "images/campari-spritz.png",
+      "levels": [
+        "images/campari-spritz-1.png",
+        "images/campari-spritz-2.png",
+        "images/campari-spritz-3.png",
+        "images/campari-spritz.png"
+      ]
     },
     {
       "id": "bellini",
       "name": "Bellini",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/bellini.png"
+      "mode": "fill",
+      "image": "images/bellini.png",
+      "levels": [
+        "images/bellini-1.png",
+        "images/bellini-2.png",
+        "images/bellini-3.png",
+        "images/bellini.png"
+      ]
     },
     {
       "id": "mimosa",
       "name": "Mimosa",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/mimosa.png"
+      "mode": "fill",
+      "image": "images/mimosa.png",
+      "levels": [
+        "images/mimosa-1.png",
+        "images/mimosa-2.png",
+        "images/mimosa-3.png",
+        "images/mimosa.png"
+      ]
     },
     {
       "id": "french-75",
       "name": "French 75",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/french-75.png"
+      "mode": "fill",
+      "image": "images/french-75.png",
+      "levels": [
+        "images/french-75-1.png",
+        "images/french-75-2.png",
+        "images/french-75-3.png",
+        "images/french-75.png"
+      ]
     },
     {
       "id": "kir-royale",
       "name": "Kir royale",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/kir-royale.png"
+      "mode": "fill",
+      "image": "images/kir-royale.png",
+      "levels": [
+        "images/kir-royale-1.png",
+        "images/kir-royale-2.png",
+        "images/kir-royale-3.png",
+        "images/kir-royale.png"
+      ]
     },
     {
       "id": "sangria",
       "name": "Sangria",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/sangria.png"
+      "mode": "fill",
+      "image": "images/sangria.png",
+      "levels": [
+        "images/sangria-1.png",
+        "images/sangria-2.png",
+        "images/sangria-3.png",
+        "images/sangria.png"
+      ]
     },
     {
       "id": "white-sangria",
       "name": "White sangria",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/white-sangria.png"
+      "mode": "fill",
+      "image": "images/white-sangria.png",
+      "levels": [
+        "images/white-sangria-1.png",
+        "images/white-sangria-2.png",
+        "images/white-sangria-3.png",
+        "images/white-sangria.png"
+      ]
     },
     {
       "id": "pimms-cup",
       "name": "Pimm's cup",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/pimms-cup.png"
+      "mode": "fill",
+      "image": "images/pimms-cup.png",
+      "levels": [
+        "images/pimms-cup-1.png",
+        "images/pimms-cup-2.png",
+        "images/pimms-cup-3.png",
+        "images/pimms-cup.png"
+      ]
     },
     {
       "id": "long-island-iced-tea",
       "name": "Long Island iced tea",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/long-island-iced-tea.png"
+      "mode": "fill",
+      "image": "images/long-island-iced-tea.png",
+      "levels": [
+        "images/long-island-iced-tea-1.png",
+        "images/long-island-iced-tea-2.png",
+        "images/long-island-iced-tea-3.png",
+        "images/long-island-iced-tea.png"
+      ]
     },
     {
       "id": "blue-hawaiian",
       "name": "Blue Hawaiian",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/blue-hawaiian.png"
+      "mode": "fill",
+      "image": "images/blue-hawaiian.png",
+      "levels": [
+        "images/blue-hawaiian-1.png",
+        "images/blue-hawaiian-2.png",
+        "images/blue-hawaiian-3.png",
+        "images/blue-hawaiian.png"
+      ]
     },
     {
       "id": "painkiller-cocktail",
       "name": "Painkiller cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/painkiller-cocktail.png"
+      "mode": "fill",
+      "image": "images/painkiller-cocktail.png",
+      "levels": [
+        "images/painkiller-cocktail-1.png",
+        "images/painkiller-cocktail-2.png",
+        "images/painkiller-cocktail-3.png",
+        "images/painkiller-cocktail.png"
+      ]
     },
     {
       "id": "hurricane-cocktail",
       "name": "Hurricane cocktail",
       "category": "Cocktails",
-      "mode": "serving",
-      "image": "images/hurricane-cocktail.png"
+      "mode": "fill",
+      "image": "images/hurricane-cocktail.png",
+      "levels": [
+        "images/hurricane-cocktail-1.png",
+        "images/hurricane-cocktail-2.png",
+        "images/hurricane-cocktail-3.png",
+        "images/hurricane-cocktail.png"
+      ]
     },
     {
       "id": "champagne",
       "name": "Champagne",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/champagne.png"
+      "mode": "fill",
+      "image": "images/champagne.png",
+      "levels": [
+        "images/champagne-1.png",
+        "images/champagne-2.png",
+        "images/champagne-3.png",
+        "images/champagne.png"
+      ]
     },
     {
       "id": "rose-wine",
       "name": "Rosé wine",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/rose-wine.png"
+      "mode": "fill",
+      "image": "images/rose-wine.png",
+      "levels": [
+        "images/rose-wine-1.png",
+        "images/rose-wine-2.png",
+        "images/rose-wine-3.png",
+        "images/rose-wine.png"
+      ]
     },
     {
       "id": "port-wine",
       "name": "Port wine",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/port-wine.png"
+      "mode": "fill",
+      "image": "images/port-wine.png",
+      "levels": [
+        "images/port-wine-1.png",
+        "images/port-wine-2.png",
+        "images/port-wine-3.png",
+        "images/port-wine.png"
+      ]
     },
     {
       "id": "sake",
       "name": "Sake",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/sake.png"
+      "mode": "fill",
+      "image": "images/sake.png",
+      "levels": [
+        "images/sake-1.png",
+        "images/sake-2.png",
+        "images/sake-3.png",
+        "images/sake.png"
+      ]
     },
     {
       "id": "lager",
       "name": "Lager",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/lager.png"
+      "mode": "fill",
+      "image": "images/lager.png",
+      "levels": [
+        "images/lager-1.png",
+        "images/lager-2.png",
+        "images/lager-3.png",
+        "images/lager.png"
+      ]
     },
     {
       "id": "ipa",
       "name": "IPA",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/ipa.png"
+      "mode": "fill",
+      "image": "images/ipa.png",
+      "levels": [
+        "images/ipa-1.png",
+        "images/ipa-2.png",
+        "images/ipa-3.png",
+        "images/ipa.png"
+      ]
     },
     {
       "id": "stout",
       "name": "Stout",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/stout.png"
+      "mode": "fill",
+      "image": "images/stout.png",
+      "levels": [
+        "images/stout-1.png",
+        "images/stout-2.png",
+        "images/stout-3.png",
+        "images/stout.png"
+      ]
     },
     {
       "id": "wheat-beer",
       "name": "Wheat beer",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/wheat-beer.png"
+      "mode": "fill",
+      "image": "images/wheat-beer.png",
+      "levels": [
+        "images/wheat-beer-1.png",
+        "images/wheat-beer-2.png",
+        "images/wheat-beer-3.png",
+        "images/wheat-beer.png"
+      ]
     },
     {
       "id": "hard-cider",
       "name": "Hard cider",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/hard-cider.png"
+      "mode": "fill",
+      "image": "images/hard-cider.png",
+      "levels": [
+        "images/hard-cider-1.png",
+        "images/hard-cider-2.png",
+        "images/hard-cider-3.png",
+        "images/hard-cider.png"
+      ]
     },
     {
       "id": "hard-seltzer",
       "name": "Hard seltzer",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/hard-seltzer.png"
+      "mode": "fill",
+      "image": "images/hard-seltzer.png",
+      "levels": [
+        "images/hard-seltzer-1.png",
+        "images/hard-seltzer-2.png",
+        "images/hard-seltzer-3.png",
+        "images/hard-seltzer.png"
+      ]
     },
     {
       "id": "bourbon",
       "name": "Bourbon",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/bourbon.png"
+      "mode": "fill",
+      "image": "images/bourbon.png",
+      "levels": [
+        "images/bourbon-1.png",
+        "images/bourbon-2.png",
+        "images/bourbon-3.png",
+        "images/bourbon.png"
+      ]
     },
     {
       "id": "scotch",
       "name": "Scotch",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/scotch.png"
+      "mode": "fill",
+      "image": "images/scotch.png",
+      "levels": [
+        "images/scotch-1.png",
+        "images/scotch-2.png",
+        "images/scotch-3.png",
+        "images/scotch.png"
+      ]
     },
     {
       "id": "tequila-shot",
       "name": "Tequila shot",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/tequila-shot.png"
+      "mode": "fill",
+      "image": "images/tequila-shot.png",
+      "levels": [
+        "images/tequila-shot-1.png",
+        "images/tequila-shot-2.png",
+        "images/tequila-shot-3.png",
+        "images/tequila-shot.png"
+      ]
     },
     {
       "id": "vodka-shot",
       "name": "Vodka shot",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/vodka-shot.png"
+      "mode": "fill",
+      "image": "images/vodka-shot.png",
+      "levels": [
+        "images/vodka-shot-1.png",
+        "images/vodka-shot-2.png",
+        "images/vodka-shot-3.png",
+        "images/vodka-shot.png"
+      ]
     },
     {
       "id": "dark-rum",
       "name": "Dark rum",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/dark-rum.png"
+      "mode": "fill",
+      "image": "images/dark-rum.png",
+      "levels": [
+        "images/dark-rum-1.png",
+        "images/dark-rum-2.png",
+        "images/dark-rum-3.png",
+        "images/dark-rum.png"
+      ]
     },
     {
       "id": "cognac",
       "name": "Cognac",
       "category": "Wine, beer and spirits",
-      "mode": "serving",
-      "image": "images/cognac.png"
+      "mode": "fill",
+      "image": "images/cognac.png",
+      "levels": [
+        "images/cognac-1.png",
+        "images/cognac-2.png",
+        "images/cognac-3.png",
+        "images/cognac.png"
+      ]
     }
   ]
 }

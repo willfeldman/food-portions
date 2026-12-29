@@ -6,6 +6,7 @@ const preview = document.querySelector('.preview')
 const gallery = byId('foods')
 const search = byId('search')
 const category = byId('category')
+const fillOnly = byId('fill-only')
 const copyLabel = byId('copy').querySelector('span')
 const batchSize = 48
 const drinkCategories = new Set(['Cocktails', 'Wine, beer and spirits', 'Drinks'])
@@ -19,14 +20,47 @@ let foods = []
 let results = []
 let copyTimer
 
+function showDownloads(food) {
+  const group = byId('downloads')
+  const full = byId('download')
+  const levels = food.mode === 'fill' && food.levels?.length === 4
+  group.querySelectorAll('a:not(#download)').forEach(link => link.remove())
+  group.classList.toggle('levels', levels)
+  byId('png-label').hidden = !levels
+  function linkImage(link, path, label, amount) {
+    link.href = path
+    link.download = path.split('/').pop()
+    link.textContent = label
+    link.title = 'Download PNG for ' + food.name + (amount ? ', ' + amount : '')
+    link.setAttribute('aria-label', link.title)
+  }
+  if (levels) {
+    const labels = ['¼', '½', '¾']
+    labels.forEach((label, i) => {
+      const link = document.createElement('a')
+      linkImage(link, food.levels[i], label, (i + 1) * 25 + '% full')
+      group.insertBefore(link, full)
+    })
+  }
+  linkImage(full, food.image, levels ? 'Full' : 'Download PNG', levels ? 'full serving' : '')
+}
+
+function syncLocation() {
+  const url = new URL(location.href)
+  if (fillOnly.checked) url.searchParams.set('mode', 'fill')
+  else url.searchParams.delete('mode')
+  if (category.value) url.searchParams.set('category', category.value)
+  else url.searchParams.delete('category')
+  url.hash = slider.food === foods[0].id && !url.search ? '' : slider.food
+  if (url.href !== location.href) history.replaceState(null, '', url)
+}
+
 function choose(food) {
   slider.food = food.id
   byId('group').textContent = food.category
   byId('food-name').textContent = food.name
-  const download = byId('download')
-  download.href = food.image
-  download.download = food.id + '.png'
-  download.title = 'Download the original ' + food.name + ' image'
+  showDownloads(food)
+  syncLocation()
   gallery.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed', 'false')
   gallery.querySelector('[data-food="' + CSS.escape(food.id) + '"]')?.setAttribute('aria-pressed', 'true')
   resetCopyLabel()
@@ -58,6 +92,7 @@ function normalize(text) {
 function filter() {
   const terms = normalize(search.value.trim()).split(/\s+/)
   results = foods.filter(food => {
+    if (fillOnly.checked && food.mode !== 'fill') return false
     if (category.value && food.category !== category.value) return false
     const type = food.category === 'Cocktails' ? ' cocktails drinks' : drinkCategories.has(food.category) ? ' drinks' : ''
     const text = normalize(food.name + ' ' + food.id + type)
@@ -121,13 +156,16 @@ async function start() {
   const categories = new Set(foods.map(food => food.category))
   for (const group of [...categories].sort()) category.add(new Option(group, group))
 
-  const group = new URLSearchParams(location.search).get('category')
+  const params = new URLSearchParams(location.search)
+  fillOnly.checked = params.get('mode') === 'fill'
+  const group = params.get('category')
   if (categories.has(group)) category.value = group
   choose(byID.get(location.hash.slice(1)) ?? foods[0])
   search.oninput = filter
-  category.onchange = () => {
+  category.onchange = fillOnly.onchange = () => {
     filter()
     if (results.length && !results.some(food => food.id === slider.food)) choose(results[0])
+    else syncLocation()
   }
   category.onchange()
   search.onkeydown = event => {
@@ -139,7 +177,8 @@ async function start() {
   }
   byId('clear').onclick = () => {
     search.value = category.value = ''
-    filter()
+    fillOnly.checked = false
+    category.onchange()
     search.focus()
   }
   byId('previous').onclick = () => step(-1)

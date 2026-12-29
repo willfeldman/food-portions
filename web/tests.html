@@ -41,8 +41,9 @@
 
   try {
     const { foods, base } = await readCatalog()
+    check((await readCatalog()).foods === foods, 'Sliders share a cached catalog')
     const entries = [...foods.values()]
-    const pieces = entries.find(f => f.single)
+    const pieces = entries.find(f => f.single && f.mode === 'fill') || entries.find(f => f.single)
     const fill = entries.find(f => f.mode === 'fill')
     const serving = entries.find(f => f.mode === 'serving')
 
@@ -65,7 +66,34 @@
     slider.removeAttribute('mode')
     slider.value = 1.5
     check(await choose(fill.id) === 'load', 'Fill artwork loads')
-    check(await choose('missing-food-id') === 'error', 'An unknown ID reports an error')
+    const samples = slider.shadowRoot.querySelectorAll('.sample')
+    const frames = sample => {
+      for (const animation of sample.getAnimations()) animation.finish()
+      return [...sample.children].map(image => Number(getComputedStyle(image).opacity))
+    }
+    check(frames(samples[0]).join() === '0,0,0,1' && frames(samples[1]).join() === '0,1,0,0',
+      'One and a half servings use separate full and half vessels')
+    slider.value = .625
+    check(frames(samples[0]).join() === '0,0.5,0.5,0' && samples[1].style.opacity === '0',
+      'Only the adjacent levels blend and the extra vessel disappears')
+    check(part('range').getAttribute('aria-valuetext') === '0.625 serving', 'Sub-unit labels match the range announcement')
+    const size = samples[0].style.transform
+    slider.value = .125
+    check(samples[0].style.transform === size && Math.abs(Number(samples[0].style.opacity) - Math.SQRT1_2) < .001,
+      'Small amounts fade without shrinking the vessel')
+    slider.value = 1
+    check(frames(samples[0]).join() === '0,0,0,1', 'Returning to full leaves no previous fill layers')
+    let stable = true
+    for (const value of [.75, .5, .25, .625, 1, .5, .75, .25]) {
+      slider.value = value
+      await new Promise(resolve => requestAnimationFrame(resolve))
+      const weights = [...samples[0].children].map(image => Number(getComputedStyle(image).opacity))
+      stable &&= Math.abs(weights.reduce((sum, n) => sum + n, 0) - 1) < .001 &&
+        weights.filter(n => n > 0).length <= 2
+    }
+    check(stable, 'Rapid reversals keep a single blend with no opacity loss')
+    check(await choose('missing-food-id') === 'error' && !slider.shadowRoot.querySelector('.art img'),
+      'An unknown ID reports an error and clears stale artwork')
     check(await choose(serving.id) === 'load', 'A valid serving recovers after an error')
     status.textContent = 'Passed'
   } catch (error) {

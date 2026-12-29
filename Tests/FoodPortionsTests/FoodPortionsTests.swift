@@ -12,7 +12,18 @@ final class FoodPortionsTests: XCTestCase {
                 if item.mode == .fill {
                     let levels = try XCTUnwrap(item.levels, item.id)
                     XCTAssertEqual(levels.count, 4, item.id)
+                    XCTAssertEqual(Set(levels).count, levels.count, item.id)
                     XCTAssertEqual(levels.last, item.image, item.id)
+                    for (index, path) in levels.enumerated() {
+                        let fraction = Double(index + 1) / Double(levels.count)
+                        let next = index + 1 < levels.count ? levels[index + 1] : nil
+                        XCTAssertEqual(PortionStyle(food: item, fraction: fraction),
+                                       .fill(path, next: next, blend: 0), item.id)
+                    }
+                    if let single = item.single {
+                        XCTAssertEqual(PortionStyle(food: item.asPieces(), fraction: 0.5),
+                                       .slice(single, fraction: 0.5), item.id)
+                    }
                 }
                 let paths = [item.image] + (item.levels ?? []) + [item.single].compactMap { $0 }
                 for path in Set(paths) {
@@ -49,6 +60,31 @@ final class FoodPortionsTests: XCTestCase {
         XCTAssertEqual(PortionStyle(food: cup, fraction: 0.125), .fill("1", next: "2", blend: 0))
         XCTAssertEqual(PortionStyle(food: cup, fraction: 0.625), .fill("2", next: "3", blend: 0.5))
         XCTAssertEqual(PortionStyle(food: cup, fraction: 1), .fill("4", next: nil, blend: 0))
+    }
+
+    func testTranslucentFill() async throws {
+        try await MainActor.run {
+            // Half-transparent material should stay half-transparent between levels.
+            let cup = FoodItem(id: "cup", name: "Glass", image: "4", mode: .fill, levels: ["1", "2", "3", "4"])
+            let glass = try XCTUnwrap(ImageRenderer(content: Color.black.opacity(0.5).frame(width: 16, height: 16)).cgImage)
+            let texture = Image(decorative: glass, scale: 1)
+            for amount in stride(from: 0.125, through: 1.0, by: 0.125) {
+                let view = PortionIllustration(food: cup, amount: amount) { _ in texture }
+                    .frame(width: 16, height: 16)
+                let image = try XCTUnwrap(ImageRenderer(content: view).cgImage)
+                let context = try XCTUnwrap(CGContext(data: nil, width: 16, height: 16, bitsPerComponent: 8,
+                    bytesPerRow: 64, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue))
+                context.draw(image, in: CGRect(x: 0, y: 0, width: 16, height: 16))
+                let rgba = try XCTUnwrap(context.data).assumingMemoryBound(to: UInt8.self)
+                let expected = 0.5 * min(1, sqrt(amount * 4))
+                withExtendedLifetime(context) {
+                    // Sample near the corner as well as the center to catch accidental scaling.
+                    for index in [1 * 16 + 1, 8 * 16 + 8] {
+                        XCTAssertEqual(Double(rgba[index * 4 + 3]) / 255, expected, accuracy: 0.015, "Amount \(amount)")
+                    }
+                }
+            }
+        }
     }
 
     func testRenderedPortionsChange() async throws {

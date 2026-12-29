@@ -48,10 +48,11 @@
       <div id="stage"><food-portion value="1.5" min="0.125" max="4" step="0.125"></food-portion></div>
 
       <div class="actions">
-        <a id="download" download>
+        <div id="downloads" role="group" aria-label="Download PNG">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
-          Download PNG
-        </a>
+          <span id="png-label" hidden>PNG</span>
+          <a id="download" download>Download PNG</a>
+        </div>
         <button type="button" id="copy">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 7-5 5 5 5M18 7l5 5-5 5M14 4l-4 16"/></svg>
           <span aria-live="polite">Copy embed</span>
@@ -63,6 +64,7 @@
       <div class="library-top">
         <h2 id="library-heading">Food library</h2>
         <span id="count" role="status"></span>
+        <label class="fill-filter"><input type="checkbox" id="fill-only"> Fill levels</label>
       </div>
       <div class="filters">
         <label>

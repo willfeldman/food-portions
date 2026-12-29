@@ -25,7 +25,7 @@ The illustration is a visual guide. A serving has no built-in weight, volume or 
 | `disabled` | Absent | Include to lock the controls |
 | `catalog` | `../foods.json` relative to the module | Custom catalog URL relative to the page |
 
-The catalog determines how the amount appears. **Pieces** show a cut edge with a faint remainder and use the single-item PNG when available. **Fill** uses successive fill levels. **Serving** scales a partial helping. After five visible portions, a badge shows any additional amount.
+The catalog determines how the amount appears. **Pieces** show a cut edge with a faint remainder and use the single-item PNG when available. **Fill** keeps the vessel at a consistent size and blends neighboring quarter, half, three-quarter and full illustrations. Below a quarter, the first illustration fades toward zero. **Serving** scales a partial helping. After five visible portions, a badge shows any additional amount.
 
 ### Read and update the value
 
