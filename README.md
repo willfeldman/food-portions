@@ -1,6 +1,6 @@
 # Food Portions
 
-**752 foods and drinks. 1,797 transparent PNGs.** Pick a food and drag the slider to see what half, one, or several portions look like.
+**1,000 foods and drinks. 2,213 transparent PNGs.** Pick a food and drag the slider to see what half, one, or several portions look like.
 
 [Try the interactive gallery](https://willfeldman.github.io/food-portions/) · [Try the fill levels](https://willfeldman.github.io/food-portions/?mode=fill#orange-juice) · [Browse 64 cocktails](https://willfeldman.github.io/food-portions/?category=Cocktails#espresso-martini) · [Browse the PNGs](images/) · [Download everything](https://github.com/willfeldman/food-portions/archive/refs/heads/main.zip)
 
@@ -16,7 +16,7 @@
 
 ## Just the images
 
-Choose a food in the gallery and select **Download PNG**. For a bowl or glass, choose **¼**, **½**, **¾** or **Full**. You can also copy files directly from [images](images/). Each entry in [foods.json](foods.json) has a stable ID, display name, category, image path and drawing mode. The files work independently of the sliders.
+Search by name or filter by category in the gallery, then select **Download PNG**. Check **Fill levels** to find foods with separate **¼**, **½**, **¾** and **Full** downloads. You can also copy files directly from [images](images/). Each entry in [foods.json](foods.json) has a stable ID, display name, category, image path and drawing mode. The files work independently of the sliders.
 
 ## On a website
 
@@ -67,7 +67,7 @@ Use `PortionIllustration(food: food, amount: amount).frame(height: 160)` if you 
 | `serving` | A smaller or larger serving, repeated above one | Roast beef |
 | `fill` | Four fill levels blended as you drag | White rice |
 
-[Browse 343 foods and drinks with fill levels](https://willfeldman.github.io/food-portions/?mode=fill#orange-juice). Each one includes separate PNGs for ¼, ½, ¾ and a full serving. The slider blends adjacent images between these points and fades below ¼. Sixteen include a separate single piece. The images illustrate changes in quantity. A portion has no built-in weight or nutritional value.
+[Browse 399 foods and drinks with fill levels](https://willfeldman.github.io/food-portions/?mode=fill#chicken-tortilla-soup). The slider blends adjacent images between quarter servings and fades below ¼. Sixteen foods also include an individual piece. The images illustrate changes in quantity. A portion has no built-in weight or nutritional value.
 
 ## Run locally
 

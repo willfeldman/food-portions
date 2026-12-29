@@ -43,6 +43,10 @@
     const { foods, base } = await readCatalog()
     check((await readCatalog()).foods === foods, 'Sliders share a cached catalog')
     const entries = [...foods.values()]
+    check(entries.every(food => food.mode !== 'fill' || (
+      food.levels?.length === 4 && new Set(food.levels).size === 4 &&
+      food.levels.every(Boolean) && food.levels.at(-1) === food.image
+    )), 'Every fill set has four distinct images ending with its full serving')
     const pieces = entries.find(f => f.single && f.mode === 'fill') || entries.find(f => f.single)
     const fill = entries.find(f => f.mode === 'fill')
     const serving = entries.find(f => f.mode === 'serving')
