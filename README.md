@@ -2,7 +2,7 @@
 
 **752 foods and drinks. 792 transparent PNGs.** Pick a food and drag the slider to see what half, one, or several portions look like.
 
-[Try the interactive gallery](https://willfeldman.github.io/food-portions/) · [Browse the PNGs](images/) · [Download everything](https://github.com/willfeldman/food-portions/archive/refs/heads/main.zip)
+[Try the interactive gallery](https://willfeldman.github.io/food-portions/) · [Browse 64 cocktails](https://willfeldman.github.io/food-portions/?category=Cocktails#espresso-martini) · [Browse the PNGs](images/) · [Download everything](https://github.com/willfeldman/food-portions/archive/refs/heads/main.zip)
 
 <p>
   <img src="images/dragon-fruit.png" height="74" alt="Dragon fruit">

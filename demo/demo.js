@@ -8,6 +8,7 @@ const search = byId('search')
 const category = byId('category')
 const copyLabel = byId('copy').querySelector('span')
 const batchSize = 48
+const drinkCategories = new Set(['Cocktails', 'Wine, beer and spirits', 'Drinks'])
 const featured = [
   'white-rice', 'avocado', 'strawberry', 'croissant', 'salmon', 'blueberries',
   'banana', 'broccoli', 'latte', 'pancake', 'egg', 'cherries',
@@ -58,11 +59,13 @@ function filter() {
   const terms = normalize(search.value.trim()).split(/\s+/)
   results = foods.filter(food => {
     if (category.value && food.category !== category.value) return false
-    const text = normalize(food.name + ' ' + food.id)
+    const type = food.category === 'Cocktails' ? ' cocktails drinks' : drinkCategories.has(food.category) ? ' drinks' : ''
+    const text = normalize(food.name + ' ' + food.id + type)
     return terms.every(term => text.includes(term))
   })
   gallery.replaceChildren()
-  byId('count').textContent = results.length.toLocaleString() + (results.length === 1 ? ' food' : ' foods')
+  const unit = category.value === 'Cocktails' ? 'cocktail' : drinkCategories.has(category.value) ? 'drink' : 'item'
+  byId('count').textContent = results.length.toLocaleString() + ' ' + unit + (results.length === 1 ? '' : 's')
   byId('empty').hidden = results.length > 0
   setArrowState()
   showBatch()
@@ -118,9 +121,15 @@ async function start() {
   const categories = new Set(foods.map(food => food.category))
   for (const group of [...categories].sort()) category.add(new Option(group, group))
 
+  const group = new URLSearchParams(location.search).get('category')
+  if (categories.has(group)) category.value = group
   choose(byID.get(location.hash.slice(1)) ?? foods[0])
-  filter()
-  search.oninput = category.onchange = filter
+  search.oninput = filter
+  category.onchange = () => {
+    filter()
+    if (results.length && !results.some(food => food.id === slider.food)) choose(results[0])
+  }
+  category.onchange()
   search.onkeydown = event => {
     if (event.key === 'Enter' && !event.isComposing && results.length) {
       event.preventDefault()
