@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Portions checks</title>
+<style>
+  body { max-width: 30rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.5 system-ui; }
+</style>
+<h1>Food Portions checks</h1>
+<p role="status">Running…</p>
+<food-portion value="1.5"></food-portion>
+<ol></ol>
+
+<script type="module">
+  import { readCatalog } from './food-portion.js'
+
+  const slider = document.querySelector('food-portion')
+  const status = document.querySelector('[role=status]')
+  const part = key => slider.shadowRoot.querySelector('[part="' + key + '"]')
+
+  function check(condition, name) {
+    if (!condition) throw new Error(name)
+    const row = document.createElement('li')
+    row.textContent = name
+    document.querySelector('ol').append(row)
+  }
+
+  function choose(id) {
+    return new Promise(resolve => {
+      function done(event) {
+        slider.removeEventListener('load', done)
+        slider.removeEventListener('error', done)
+        resolve(event.type)
+      }
+      slider.addEventListener('load', done)
+      slider.addEventListener('error', done)
+      slider.food = id
+    })
+  }
+
+  try {
+    const { foods, base } = await readCatalog()
+    const entries = [...foods.values()]
+    const pieces = entries.find(f => f.single)
+    const fill = entries.find(f => f.mode === 'fill')
+    const serving = entries.find(f => f.mode === 'serving')
+
+    slider.setAttribute('mode', 'pieces')
+    check(await choose(pieces.id) === 'load', 'Piece artwork loads')
+    check(slider.shadowRoot.querySelector('img').src === new URL(pieces.single, base).href, 'Single-item artwork takes priority')
+    check(slider.value === 1.5 && part('range').getAttribute('aria-valuetext') === '1.5 pieces', 'The native control announces the amount')
+    const events = []
+    for (const type of ['input', 'change']) slider.addEventListener(type, e => events.push(e.type))
+    part('increase').click()
+    check(slider.value === 1.625 && events.join() === 'input,change', 'A button emits one live and one commit event')
+    slider.value = 0
+    check(slider.value === .125 && part('decrease').disabled && events.length === 2, 'Programmatic updates clamp silently')
+    part('range').value = 4
+    part('range').dispatchEvent(new Event('input', { bubbles: true, composed: true }))
+    check(slider.value === 4 && events.length === 3 && part('increase').disabled, 'A range update reaches the host once')
+    slider.setAttribute('disabled', '')
+    check(part('range').disabled && part('decrease').disabled, 'Disabled controls stay in sync')
+    slider.removeAttribute('disabled')
+    slider.removeAttribute('mode')
+    slider.value = 1.5
+    check(await choose(fill.id) === 'load', 'Fill artwork loads')
+    check(await choose('missing-food-id') === 'error', 'An unknown ID reports an error')
+    check(await choose(serving.id) === 'load', 'A valid serving recovers after an error')
+    status.textContent = 'Passed'
+  } catch (error) {
+    status.textContent = 'Failed — ' + error.message
+    throw error
+  }
+</script>
+</html>
