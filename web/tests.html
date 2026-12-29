@@ -73,6 +73,8 @@
     }
     check(frames(samples[0]).join() === '0,0,0,1' && frames(samples[1]).join() === '0,1,0,0',
       'One and a half servings use separate full and half vessels')
+    check(samples[0].getBoundingClientRect().right <= samples[1].getBoundingClientRect().left,
+      'The rims of adjacent vessels stay separate')
     slider.value = .625
     check(frames(samples[0]).join() === '0,0.5,0.5,0' && samples[1].style.opacity === '0',
       'Only the adjacent levels blend and the extra vessel disappears')

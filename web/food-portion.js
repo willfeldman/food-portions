@@ -352,11 +352,15 @@ export class FoodPortion extends HTMLElement {
     const visible = Math.min(maxVisible, amount)
     const count = Math.ceil(visible)
     // Fan out as a serving is added. Never allocate more layers for large amounts.
-    const span = Math.max(0, count - 2 + Math.min(1, (visible - count + 1) * 2)) * .76
+    // Keep rims distinct even when the last vessel is only partly filled.
+    const spacing = this.#food.mode === 'fill' ? 1.04 : .76
+    const span = this.#food.mode === 'fill'
+      ? Math.max(0, count - 1) * spacing
+      : Math.max(0, count - 2 + Math.min(1, (visible - count + 1) * 2)) * spacing
     this.#art.style.setProperty('--span', 1 + span)
     for (const [index, sample] of Array.from(this.#art.children).entries()) {
       const portion = Math.max(0, Math.min(1, visible - index))
-      const x = Math.min(index * .76, span) - span / 2
+      const x = Math.min(index * spacing, span) - span / 2
       let scale = 1
       let opacity = Math.min(1, portion * 10)
       if (this.#food.mode === 'pieces') {

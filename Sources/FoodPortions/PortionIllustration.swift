@@ -120,13 +120,12 @@ public struct PortionIllustration: View {
 
 // Animate the amount, so a drag through a level boundary changes both images
 // together. An independent opacity animation would retain the previous level.
-@MainActor
 private struct PortionUnit: View, Animatable {
     let food: FoodItem
     var fraction: Double
     let image: PortionImageLookup
 
-    var animatableData: Double {
+    nonisolated var animatableData: Double {
         get { fraction }
         set { fraction = newValue }
     }
