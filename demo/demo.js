@@ -11,9 +11,10 @@ const copyLabel = byId('copy').querySelector('span')
 const batchSize = 48
 const drinkCategories = new Set(['Cocktails', 'Wine, beer and spirits', 'Drinks'])
 const featured = [
-  'white-rice', 'crispy-fish-sandwich', 'strawberry', 'chicken-tortilla-soup',
+  'white-rice', 'blueberry-pie', 'clementine', 'mango-salsa',
+  'crispy-fish-sandwich', 'strawberry', 'chicken-tortilla-soup', 'salmon-roll',
   'avocado', 'breakfast-taco', 'croissant', 'salmon', 'blueberries',
-  'mango-sorbet', 'gyoza', 'chocolate-chip-cookie',
+  'mango-sorbet', 'gyoza', 'chocolate-chip-cookie', 'purple-cauliflower', 'brown-sugar',
   'banana', 'broccoli', 'latte', 'pancake', 'egg', 'cherries',
   'veggie-patty', 'almonds', 'greek-yogurt', 'lemon', 'shrimp', 'waffle',
   'black-beans', 'apple', 'granola', 'orange-juice', 'peach', 'pizza'
