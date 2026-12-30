@@ -14618,6 +14618,693 @@
         "images/mango-chutney-3.png",
         "images/mango-chutney.png"
       ]
+    },
+    {
+      "id": "baby-carrot",
+      "name": "Baby carrot",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/baby-carrot.png"
+    },
+    {
+      "id": "sugar-snap-pea",
+      "name": "Sugar snap pea",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/sugar-snap-pea.png"
+    },
+    {
+      "id": "grape-tomato",
+      "name": "Grape tomato",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/grape-tomato.png"
+    },
+    {
+      "id": "heirloom-tomato",
+      "name": "Heirloom tomato",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/heirloom-tomato.png"
+    },
+    {
+      "id": "yellow-onion",
+      "name": "Yellow onion",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/yellow-onion.png"
+    },
+    {
+      "id": "red-potato",
+      "name": "Red potato",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/red-potato.png"
+    },
+    {
+      "id": "yukon-gold-potato",
+      "name": "Yukon Gold potato",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/yukon-gold-potato.png"
+    },
+    {
+      "id": "russet-potato",
+      "name": "Russet potato",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/russet-potato.png"
+    },
+    {
+      "id": "mini-sweet-pepper",
+      "name": "Mini sweet pepper",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/mini-sweet-pepper.png"
+    },
+    {
+      "id": "anaheim-pepper",
+      "name": "Anaheim pepper",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/anaheim-pepper.png"
+    },
+    {
+      "id": "fresno-pepper",
+      "name": "Fresno pepper",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/fresno-pepper.png"
+    },
+    {
+      "id": "banana-pepper",
+      "name": "Banana pepper",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/banana-pepper.png"
+    },
+    {
+      "id": "red-leaf-lettuce",
+      "name": "Red leaf lettuce",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/red-leaf-lettuce.png"
+    },
+    {
+      "id": "escarole",
+      "name": "Escarole",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/escarole.png"
+    },
+    {
+      "id": "baby-corn",
+      "name": "Baby corn",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/baby-corn.png"
+    },
+    {
+      "id": "pickled-cucumber-spear",
+      "name": "Pickled cucumber spear",
+      "category": "Vegetables",
+      "mode": "pieces",
+      "image": "images/pickled-cucumber-spear.png"
+    },
+    {
+      "id": "fried-cheese-curd",
+      "name": "Fried cheese curd",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/fried-cheese-curd.png"
+    },
+    {
+      "id": "chicken-flauta",
+      "name": "Chicken flauta",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-flauta.png"
+    },
+    {
+      "id": "bean-and-cheese-burrito",
+      "name": "Bean and cheese burrito",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/bean-and-cheese-burrito.png"
+    },
+    {
+      "id": "california-burrito",
+      "name": "California burrito",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/california-burrito.png"
+    },
+    {
+      "id": "breakfast-tostada",
+      "name": "Breakfast tostada",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/breakfast-tostada.png"
+    },
+    {
+      "id": "baja-fish-taco",
+      "name": "Baja fish taco",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/baja-fish-taco.png"
+    },
+    {
+      "id": "barbacoa-taco",
+      "name": "Barbacoa taco",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/barbacoa-taco.png"
+    },
+    {
+      "id": "black-bean-taco",
+      "name": "Black bean taco",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/black-bean-taco.png"
+    },
+    {
+      "id": "chicken-tinga-taco",
+      "name": "Chicken tinga taco",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-tinga-taco.png"
+    },
+    {
+      "id": "potato-taco",
+      "name": "Potato taco",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/potato-taco.png"
+    },
+    {
+      "id": "shrimp-quesadilla",
+      "name": "Shrimp quesadilla",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/shrimp-quesadilla.png"
+    },
+    {
+      "id": "steak-quesadilla",
+      "name": "Steak quesadilla",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/steak-quesadilla.png"
+    },
+    {
+      "id": "chicken-pupusa",
+      "name": "Chicken pupusa",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-pupusa.png"
+    },
+    {
+      "id": "chilean-empanada",
+      "name": "Chilean empanada",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chilean-empanada.png"
+    },
+    {
+      "id": "pastelito-de-guayaba",
+      "name": "Pastelito de guayaba",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/pastelito-de-guayaba.png"
+    },
+    {
+      "id": "mexican-street-corn-rib",
+      "name": "Mexican street corn rib",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/mexican-street-corn-rib.png"
+    },
+    {
+      "id": "churro-cheesecake",
+      "name": "Churro cheesecake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/churro-cheesecake.png"
+    },
+    {
+      "id": "dulce-de-leche-cake",
+      "name": "Dulce de leche cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/dulce-de-leche-cake.png"
+    },
+    {
+      "id": "guava-cheesecake",
+      "name": "Guava cheesecake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/guava-cheesecake.png"
+    },
+    {
+      "id": "coconut-flan",
+      "name": "Coconut flan",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/coconut-flan.png"
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab jamun",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/gulab-jamun.png"
+    },
+    {
+      "id": "jalebi",
+      "name": "Jalebi",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/jalebi.png"
+    },
+    {
+      "id": "kaju-katli",
+      "name": "Kaju katli",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/kaju-katli.png"
+    },
+    {
+      "id": "besan-ladoo",
+      "name": "Besan ladoo",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/besan-ladoo.png"
+    },
+    {
+      "id": "mango-mochi",
+      "name": "Mango mochi",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/mango-mochi.png"
+    },
+    {
+      "id": "pandan-cake",
+      "name": "Pandan cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/pandan-cake.png"
+    },
+    {
+      "id": "ube-cake",
+      "name": "Ube cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/ube-cake.png"
+    },
+    {
+      "id": "castella-cake",
+      "name": "Castella cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/castella-cake.png"
+    },
+    {
+      "id": "strawberry-daifuku",
+      "name": "Strawberry daifuku",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/strawberry-daifuku.png"
+    },
+    {
+      "id": "matcha-mochi",
+      "name": "Matcha mochi",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/matcha-mochi.png"
+    },
+    {
+      "id": "taiwanese-pineapple-cake",
+      "name": "Taiwanese pineapple cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/taiwanese-pineapple-cake.png"
+    },
+    {
+      "id": "sesame-cookie",
+      "name": "Sesame cookie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/sesame-cookie.png"
+    },
+    {
+      "id": "navy-beans",
+      "name": "Navy beans",
+      "category": "Plant proteins",
+      "mode": "fill",
+      "image": "images/navy-beans.png",
+      "levels": [
+        "images/navy-beans-1.png",
+        "images/navy-beans-2.png",
+        "images/navy-beans-3.png",
+        "images/navy-beans.png"
+      ]
+    },
+    {
+      "id": "great-northern-beans",
+      "name": "Great Northern beans",
+      "category": "Plant proteins",
+      "mode": "fill",
+      "image": "images/great-northern-beans.png",
+      "levels": [
+        "images/great-northern-beans-1.png",
+        "images/great-northern-beans-2.png",
+        "images/great-northern-beans-3.png",
+        "images/great-northern-beans.png"
+      ]
+    },
+    {
+      "id": "adzuki-beans",
+      "name": "Adzuki beans",
+      "category": "Plant proteins",
+      "mode": "fill",
+      "image": "images/adzuki-beans.png",
+      "levels": [
+        "images/adzuki-beans-1.png",
+        "images/adzuki-beans-2.png",
+        "images/adzuki-beans-3.png",
+        "images/adzuki-beans.png"
+      ]
+    },
+    {
+      "id": "french-green-lentils",
+      "name": "French green lentils",
+      "category": "Plant proteins",
+      "mode": "fill",
+      "image": "images/french-green-lentils.png",
+      "levels": [
+        "images/french-green-lentils-1.png",
+        "images/french-green-lentils-2.png",
+        "images/french-green-lentils-3.png",
+        "images/french-green-lentils.png"
+      ]
+    },
+    {
+      "id": "pesto-tortellini",
+      "name": "Pesto tortellini",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/pesto-tortellini.png",
+      "levels": [
+        "images/pesto-tortellini-1.png",
+        "images/pesto-tortellini-2.png",
+        "images/pesto-tortellini-3.png",
+        "images/pesto-tortellini.png"
+      ]
+    },
+    {
+      "id": "shrimp-alfredo",
+      "name": "Shrimp Alfredo",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/shrimp-alfredo.png",
+      "levels": [
+        "images/shrimp-alfredo-1.png",
+        "images/shrimp-alfredo-2.png",
+        "images/shrimp-alfredo-3.png",
+        "images/shrimp-alfredo.png"
+      ]
+    },
+    {
+      "id": "lemon-ricotta-pasta",
+      "name": "Lemon ricotta pasta",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/lemon-ricotta-pasta.png",
+      "levels": [
+        "images/lemon-ricotta-pasta-1.png",
+        "images/lemon-ricotta-pasta-2.png",
+        "images/lemon-ricotta-pasta-3.png",
+        "images/lemon-ricotta-pasta.png"
+      ]
+    },
+    {
+      "id": "mushroom-ravioli",
+      "name": "Mushroom ravioli",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/mushroom-ravioli.png",
+      "levels": [
+        "images/mushroom-ravioli-1.png",
+        "images/mushroom-ravioli-2.png",
+        "images/mushroom-ravioli-3.png",
+        "images/mushroom-ravioli.png"
+      ]
+    },
+    {
+      "id": "black-bean-and-corn-salad",
+      "name": "Black bean and corn salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/black-bean-and-corn-salad.png",
+      "levels": [
+        "images/black-bean-and-corn-salad-1.png",
+        "images/black-bean-and-corn-salad-2.png",
+        "images/black-bean-and-corn-salad-3.png",
+        "images/black-bean-and-corn-salad.png"
+      ]
+    },
+    {
+      "id": "mexican-street-corn-salad",
+      "name": "Mexican street corn salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/mexican-street-corn-salad.png",
+      "levels": [
+        "images/mexican-street-corn-salad-1.png",
+        "images/mexican-street-corn-salad-2.png",
+        "images/mexican-street-corn-salad-3.png",
+        "images/mexican-street-corn-salad.png"
+      ]
+    },
+    {
+      "id": "southwest-chicken-salad",
+      "name": "Southwest chicken salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/southwest-chicken-salad.png",
+      "levels": [
+        "images/southwest-chicken-salad-1.png",
+        "images/southwest-chicken-salad-2.png",
+        "images/southwest-chicken-salad-3.png",
+        "images/southwest-chicken-salad.png"
+      ]
+    },
+    {
+      "id": "avocado-cucumber-salad",
+      "name": "Avocado cucumber salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/avocado-cucumber-salad.png",
+      "levels": [
+        "images/avocado-cucumber-salad-1.png",
+        "images/avocado-cucumber-salad-2.png",
+        "images/avocado-cucumber-salad-3.png",
+        "images/avocado-cucumber-salad.png"
+      ]
+    },
+    {
+      "id": "chicken-tinga",
+      "name": "Chicken tinga",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/chicken-tinga.png",
+      "levels": [
+        "images/chicken-tinga-1.png",
+        "images/chicken-tinga-2.png",
+        "images/chicken-tinga-3.png",
+        "images/chicken-tinga.png"
+      ]
+    },
+    {
+      "id": "chile-verde",
+      "name": "Chile verde",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/chile-verde.png",
+      "levels": [
+        "images/chile-verde-1.png",
+        "images/chile-verde-2.png",
+        "images/chile-verde-3.png",
+        "images/chile-verde.png"
+      ]
+    },
+    {
+      "id": "barbacoa-beef",
+      "name": "Barbacoa beef",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/barbacoa-beef.png",
+      "levels": [
+        "images/barbacoa-beef-1.png",
+        "images/barbacoa-beef-2.png",
+        "images/barbacoa-beef-3.png",
+        "images/barbacoa-beef.png"
+      ]
+    },
+    {
+      "id": "charro-beans",
+      "name": "Charro beans",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/charro-beans.png",
+      "levels": [
+        "images/charro-beans-1.png",
+        "images/charro-beans-2.png",
+        "images/charro-beans-3.png",
+        "images/charro-beans.png"
+      ]
+    },
+    {
+      "id": "chili-paneer",
+      "name": "Chili paneer",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/chili-paneer.png",
+      "levels": [
+        "images/chili-paneer-1.png",
+        "images/chili-paneer-2.png",
+        "images/chili-paneer-3.png",
+        "images/chili-paneer.png"
+      ]
+    },
+    {
+      "id": "chicken-vindaloo",
+      "name": "Chicken vindaloo",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/chicken-vindaloo.png",
+      "levels": [
+        "images/chicken-vindaloo-1.png",
+        "images/chicken-vindaloo-2.png",
+        "images/chicken-vindaloo-3.png",
+        "images/chicken-vindaloo.png"
+      ]
+    },
+    {
+      "id": "vegetable-biryani",
+      "name": "Vegetable biryani",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/vegetable-biryani.png",
+      "levels": [
+        "images/vegetable-biryani-1.png",
+        "images/vegetable-biryani-2.png",
+        "images/vegetable-biryani-3.png",
+        "images/vegetable-biryani.png"
+      ]
+    },
+    {
+      "id": "lamb-biryani",
+      "name": "Lamb biryani",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/lamb-biryani.png",
+      "levels": [
+        "images/lamb-biryani-1.png",
+        "images/lamb-biryani-2.png",
+        "images/lamb-biryani-3.png",
+        "images/lamb-biryani.png"
+      ]
+    },
+    {
+      "id": "garlic-fried-rice",
+      "name": "Garlic fried rice",
+      "category": "Grains",
+      "mode": "fill",
+      "image": "images/garlic-fried-rice.png",
+      "levels": [
+        "images/garlic-fried-rice-1.png",
+        "images/garlic-fried-rice-2.png",
+        "images/garlic-fried-rice-3.png",
+        "images/garlic-fried-rice.png"
+      ]
+    },
+    {
+      "id": "brown-basmati-rice",
+      "name": "Brown basmati rice",
+      "category": "Grains",
+      "mode": "fill",
+      "image": "images/brown-basmati-rice.png",
+      "levels": [
+        "images/brown-basmati-rice-1.png",
+        "images/brown-basmati-rice-2.png",
+        "images/brown-basmati-rice-3.png",
+        "images/brown-basmati-rice.png"
+      ]
+    },
+    {
+      "id": "sushi-rice",
+      "name": "Sushi rice",
+      "category": "Grains",
+      "mode": "fill",
+      "image": "images/sushi-rice.png",
+      "levels": [
+        "images/sushi-rice-1.png",
+        "images/sushi-rice-2.png",
+        "images/sushi-rice-3.png",
+        "images/sushi-rice.png"
+      ]
+    },
+    {
+      "id": "wild-rice-blend",
+      "name": "Wild rice blend",
+      "category": "Grains",
+      "mode": "fill",
+      "image": "images/wild-rice-blend.png",
+      "levels": [
+        "images/wild-rice-blend-1.png",
+        "images/wild-rice-blend-2.png",
+        "images/wild-rice-blend-3.png",
+        "images/wild-rice-blend.png"
+      ]
+    },
+    {
+      "id": "banana-pudding",
+      "name": "Banana pudding",
+      "category": "Desserts",
+      "mode": "fill",
+      "image": "images/banana-pudding.png",
+      "levels": [
+        "images/banana-pudding-1.png",
+        "images/banana-pudding-2.png",
+        "images/banana-pudding-3.png",
+        "images/banana-pudding.png"
+      ]
+    },
+    {
+      "id": "chocolate-gelato",
+      "name": "Chocolate gelato",
+      "category": "Desserts",
+      "mode": "fill",
+      "image": "images/chocolate-gelato.png",
+      "levels": [
+        "images/chocolate-gelato-1.png",
+        "images/chocolate-gelato-2.png",
+        "images/chocolate-gelato-3.png",
+        "images/chocolate-gelato.png"
+      ]
+    },
+    {
+      "id": "strawberry-sorbet",
+      "name": "Strawberry sorbet",
+      "category": "Desserts",
+      "mode": "fill",
+      "image": "images/strawberry-sorbet.png",
+      "levels": [
+        "images/strawberry-sorbet-1.png",
+        "images/strawberry-sorbet-2.png",
+        "images/strawberry-sorbet-3.png",
+        "images/strawberry-sorbet.png"
+      ]
     }
   ]
 }
