@@ -11,7 +11,8 @@ const copyLabel = byId('copy').querySelector('span')
 const batchSize = 48
 const drinkCategories = new Set(['Cocktails', 'Wine, beer and spirits', 'Drinks'])
 const featured = [
-  'white-rice', 'baja-fish-taco', 'ube-cake', 'vegetable-biryani',
+  'white-rice', 'banana-nut-muffin', 'strawberry-overnight-oats', 'chicken-avocado-sandwich',
+  'raspberry-croissant', 'baja-fish-taco', 'ube-cake', 'vegetable-biryani',
   'blueberry-bagel', 'heirloom-tomato', 'shrimp-fried-rice', 'raspberry-tart',
   'shortbread-cookie', 'clementine', 'jollof-rice', 'yellow-watermelon',
   'salmon-hand-roll', 'strawberry-cheesecake', 'avocado', 'mango-chia-pudding',
