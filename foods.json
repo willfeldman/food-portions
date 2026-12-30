@@ -11146,6 +11146,2562 @@
         "images/aloo-matar-3.png",
         "images/aloo-matar.png"
       ]
+    },
+    {
+      "id": "crumpet",
+      "name": "Crumpet",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/crumpet.png"
+    },
+    {
+      "id": "english-scone",
+      "name": "English scone",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/english-scone.png"
+    },
+    {
+      "id": "pikelet",
+      "name": "Pikelet",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/pikelet.png"
+    },
+    {
+      "id": "buckwheat-pancake",
+      "name": "Buckwheat pancake",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/buckwheat-pancake.png"
+    },
+    {
+      "id": "lemon-ricotta-pancake",
+      "name": "Lemon ricotta pancake",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/lemon-ricotta-pancake.png"
+    },
+    {
+      "id": "dutch-poffertje",
+      "name": "Dutch poffertje",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/dutch-poffertje.png"
+    },
+    {
+      "id": "liege-waffle",
+      "name": "Liège waffle",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/liege-waffle.png"
+    },
+    {
+      "id": "potato-waffle",
+      "name": "Potato waffle",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/potato-waffle.png"
+    },
+    {
+      "id": "cinnamon-raisin-toast",
+      "name": "Cinnamon raisin toast",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/cinnamon-raisin-toast.png"
+    },
+    {
+      "id": "egg-in-a-hole",
+      "name": "Egg in a hole",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/egg-in-a-hole.png"
+    },
+    {
+      "id": "cloud-egg",
+      "name": "Cloud egg",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/cloud-egg.png"
+    },
+    {
+      "id": "spinach-quiche",
+      "name": "Spinach quiche",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/spinach-quiche.png"
+    },
+    {
+      "id": "bacon-egg-and-cheese-bagel",
+      "name": "Bacon egg and cheese bagel",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/bacon-egg-and-cheese-bagel.png"
+    },
+    {
+      "id": "breakfast-slider",
+      "name": "Breakfast slider",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/breakfast-slider.png"
+    },
+    {
+      "id": "breakfast-sausage-roll",
+      "name": "Breakfast sausage roll",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/breakfast-sausage-roll.png"
+    },
+    {
+      "id": "egg-muffin-cup",
+      "name": "Egg muffin cup",
+      "category": "Breakfast",
+      "mode": "pieces",
+      "image": "images/egg-muffin-cup.png"
+    },
+    {
+      "id": "milk-bread",
+      "name": "Milk bread",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/milk-bread.png"
+    },
+    {
+      "id": "potato-bread",
+      "name": "Potato bread",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/potato-bread.png"
+    },
+    {
+      "id": "oat-bread",
+      "name": "Oat bread",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/oat-bread.png"
+    },
+    {
+      "id": "seeded-sourdough",
+      "name": "Seeded sourdough",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/seeded-sourdough.png"
+    },
+    {
+      "id": "raisin-bread",
+      "name": "Raisin bread",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/raisin-bread.png"
+    },
+    {
+      "id": "soda-farl",
+      "name": "Soda farl",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/soda-farl.png"
+    },
+    {
+      "id": "tiger-bread",
+      "name": "Tiger bread",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/tiger-bread.png"
+    },
+    {
+      "id": "corn-muffin",
+      "name": "Corn muffin",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/corn-muffin.png"
+    },
+    {
+      "id": "parker-house-roll",
+      "name": "Parker House roll",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/parker-house-roll.png"
+    },
+    {
+      "id": "pull-apart-dinner-roll",
+      "name": "Pull-apart dinner roll",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/pull-apart-dinner-roll.png"
+    },
+    {
+      "id": "popover",
+      "name": "Popover",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/popover.png"
+    },
+    {
+      "id": "bialy",
+      "name": "Bialy",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/bialy.png"
+    },
+    {
+      "id": "kouign-amann",
+      "name": "Kouign-amann",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/kouign-amann.png"
+    },
+    {
+      "id": "brioche-bun",
+      "name": "Brioche bun",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/brioche-bun.png"
+    },
+    {
+      "id": "pita-wedge",
+      "name": "Pita wedge",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/pita-wedge.png"
+    },
+    {
+      "id": "crackerbread",
+      "name": "Crackerbread",
+      "category": "Bread",
+      "mode": "pieces",
+      "image": "images/crackerbread.png"
+    },
+    {
+      "id": "skirt-steak",
+      "name": "Skirt steak",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/skirt-steak.png"
+    },
+    {
+      "id": "hanger-steak",
+      "name": "Hanger steak",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/hanger-steak.png"
+    },
+    {
+      "id": "sirloin-steak",
+      "name": "Sirloin steak",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/sirloin-steak.png"
+    },
+    {
+      "id": "tomahawk-steak",
+      "name": "Tomahawk steak",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/tomahawk-steak.png"
+    },
+    {
+      "id": "picanha",
+      "name": "Picanha",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/picanha.png"
+    },
+    {
+      "id": "steak-au-poivre",
+      "name": "Steak au poivre",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/steak-au-poivre.png"
+    },
+    {
+      "id": "breaded-steak",
+      "name": "Breaded steak",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/breaded-steak.png"
+    },
+    {
+      "id": "beef-liver",
+      "name": "Beef liver",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/beef-liver.png"
+    },
+    {
+      "id": "beef-tongue",
+      "name": "Beef tongue",
+      "category": "Meat and eggs",
+      "mode": "serving",
+      "image": "images/beef-tongue.png"
+    },
+    {
+      "id": "roast-lamb",
+      "name": "Roast lamb",
+      "category": "Meat and eggs",
+      "mode": "serving",
+      "image": "images/roast-lamb.png"
+    },
+    {
+      "id": "rack-of-lamb",
+      "name": "Rack of lamb",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/rack-of-lamb.png"
+    },
+    {
+      "id": "lamb-sausage",
+      "name": "Lamb sausage",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/lamb-sausage.png"
+    },
+    {
+      "id": "pork-spare-rib",
+      "name": "Pork spare rib",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/pork-spare-rib.png"
+    },
+    {
+      "id": "glazed-ham",
+      "name": "Glazed ham",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/glazed-ham.png"
+    },
+    {
+      "id": "turkey-breast",
+      "name": "Turkey breast",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/turkey-breast.png"
+    },
+    {
+      "id": "venison-steak",
+      "name": "Venison steak",
+      "category": "Meat and eggs",
+      "mode": "pieces",
+      "image": "images/venison-steak.png"
+    },
+    {
+      "id": "blackened-salmon",
+      "name": "Blackened salmon",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/blackened-salmon.png"
+    },
+    {
+      "id": "teriyaki-salmon",
+      "name": "Teriyaki salmon",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/teriyaki-salmon.png"
+    },
+    {
+      "id": "salmon-cake",
+      "name": "Salmon cake",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/salmon-cake.png"
+    },
+    {
+      "id": "baked-cod",
+      "name": "Baked cod",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/baked-cod.png"
+    },
+    {
+      "id": "haddock",
+      "name": "Haddock",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/haddock.png"
+    },
+    {
+      "id": "sea-bass",
+      "name": "Sea bass",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/sea-bass.png"
+    },
+    {
+      "id": "arctic-char",
+      "name": "Arctic char",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/arctic-char.png"
+    },
+    {
+      "id": "dover-sole",
+      "name": "Dover sole",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/dover-sole.png"
+    },
+    {
+      "id": "rainbow-trout",
+      "name": "Rainbow trout",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/rainbow-trout.png"
+    },
+    {
+      "id": "red-mullet",
+      "name": "Red mullet",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/red-mullet.png"
+    },
+    {
+      "id": "grilled-tilapia",
+      "name": "Grilled tilapia",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/grilled-tilapia.png"
+    },
+    {
+      "id": "breaded-fish-fillet",
+      "name": "Breaded fish fillet",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/breaded-fish-fillet.png"
+    },
+    {
+      "id": "battered-fish",
+      "name": "Battered fish",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/battered-fish.png"
+    },
+    {
+      "id": "smoked-trout",
+      "name": "Smoked trout",
+      "category": "Seafood",
+      "mode": "serving",
+      "image": "images/smoked-trout.png"
+    },
+    {
+      "id": "smoked-mackerel",
+      "name": "Smoked mackerel",
+      "category": "Seafood",
+      "mode": "serving",
+      "image": "images/smoked-mackerel.png"
+    },
+    {
+      "id": "kipper",
+      "name": "Kipper",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/kipper.png"
+    },
+    {
+      "id": "fried-oyster",
+      "name": "Fried oyster",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/fried-oyster.png"
+    },
+    {
+      "id": "oyster-rockefeller",
+      "name": "Oyster Rockefeller",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/oyster-rockefeller.png"
+    },
+    {
+      "id": "baked-scallop",
+      "name": "Baked scallop",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/baked-scallop.png"
+    },
+    {
+      "id": "bacon-wrapped-scallop",
+      "name": "Bacon wrapped scallop",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/bacon-wrapped-scallop.png"
+    },
+    {
+      "id": "fried-clam-strip",
+      "name": "Fried clam strip",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/fried-clam-strip.png"
+    },
+    {
+      "id": "crab-claw",
+      "name": "Crab claw",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/crab-claw.png"
+    },
+    {
+      "id": "crab-stuffed-mushroom",
+      "name": "Crab stuffed mushroom",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/crab-stuffed-mushroom.png"
+    },
+    {
+      "id": "stuffed-clam",
+      "name": "Stuffed clam",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/stuffed-clam.png"
+    },
+    {
+      "id": "garlic-prawn",
+      "name": "Garlic prawn",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/garlic-prawn.png"
+    },
+    {
+      "id": "shrimp-skewer",
+      "name": "Shrimp skewer",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/shrimp-skewer.png"
+    },
+    {
+      "id": "bacon-wrapped-shrimp",
+      "name": "Bacon wrapped shrimp",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/bacon-wrapped-shrimp.png"
+    },
+    {
+      "id": "shrimp-toast",
+      "name": "Shrimp toast",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/shrimp-toast.png"
+    },
+    {
+      "id": "crab-sushi-roll",
+      "name": "Crab sushi roll",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/crab-sushi-roll.png"
+    },
+    {
+      "id": "salmon-hand-roll",
+      "name": "Salmon hand roll",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/salmon-hand-roll.png"
+    },
+    {
+      "id": "scallop-nigiri",
+      "name": "Scallop nigiri",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/scallop-nigiri.png"
+    },
+    {
+      "id": "octopus-nigiri",
+      "name": "Octopus nigiri",
+      "category": "Seafood",
+      "mode": "pieces",
+      "image": "images/octopus-nigiri.png"
+    },
+    {
+      "id": "tofu-steak",
+      "name": "Tofu steak",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/tofu-steak.png"
+    },
+    {
+      "id": "tofu-puff",
+      "name": "Tofu puff",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/tofu-puff.png"
+    },
+    {
+      "id": "tofu-skin-roll",
+      "name": "Tofu skin roll",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/tofu-skin-roll.png"
+    },
+    {
+      "id": "tempeh-bacon",
+      "name": "Tempeh bacon",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/tempeh-bacon.png"
+    },
+    {
+      "id": "vegan-chicken-nugget",
+      "name": "Vegan chicken nugget",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/vegan-chicken-nugget.png"
+    },
+    {
+      "id": "lentil-burger",
+      "name": "Lentil burger",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/lentil-burger.png"
+    },
+    {
+      "id": "mushroom-burger",
+      "name": "Mushroom burger",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/mushroom-burger.png"
+    },
+    {
+      "id": "chickpea-burger",
+      "name": "Chickpea burger",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/chickpea-burger.png"
+    },
+    {
+      "id": "plant-based-beef-patty",
+      "name": "Plant based beef patty",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/plant-based-beef-patty.png"
+    },
+    {
+      "id": "vegan-hot-dog",
+      "name": "Vegan hot dog",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/vegan-hot-dog.png"
+    },
+    {
+      "id": "seitan-cutlet",
+      "name": "Seitan cutlet",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/seitan-cutlet.png"
+    },
+    {
+      "id": "soy-curl",
+      "name": "Soy curl",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/soy-curl.png"
+    },
+    {
+      "id": "lentil-meatball",
+      "name": "Lentil meatball",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/lentil-meatball.png"
+    },
+    {
+      "id": "vegetable-fritter",
+      "name": "Vegetable fritter",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/vegetable-fritter.png"
+    },
+    {
+      "id": "zucchini-fritter",
+      "name": "Zucchini fritter",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/zucchini-fritter.png"
+    },
+    {
+      "id": "corn-fritter",
+      "name": "Corn fritter",
+      "category": "Plant proteins",
+      "mode": "pieces",
+      "image": "images/corn-fritter.png"
+    },
+    {
+      "id": "cheese-straw",
+      "name": "Cheese straw",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/cheese-straw.png"
+    },
+    {
+      "id": "sesame-cracker",
+      "name": "Sesame cracker",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/sesame-cracker.png"
+    },
+    {
+      "id": "wheat-cracker",
+      "name": "Wheat cracker",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/wheat-cracker.png"
+    },
+    {
+      "id": "crispbread",
+      "name": "Crispbread",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/crispbread.png"
+    },
+    {
+      "id": "mini-pretzel",
+      "name": "Mini pretzel",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/mini-pretzel.png"
+    },
+    {
+      "id": "yogurt-covered-pretzel",
+      "name": "Yogurt covered pretzel",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/yogurt-covered-pretzel.png"
+    },
+    {
+      "id": "rye-chip",
+      "name": "Rye chip",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/rye-chip.png"
+    },
+    {
+      "id": "corn-chip",
+      "name": "Corn chip",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/corn-chip.png"
+    },
+    {
+      "id": "wasabi-pea",
+      "name": "Wasabi pea",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/wasabi-pea.png"
+    },
+    {
+      "id": "baked-kale-chip",
+      "name": "Baked kale chip",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/baked-kale-chip.png"
+    },
+    {
+      "id": "beef-snack-stick",
+      "name": "Beef snack stick",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/beef-snack-stick.png"
+    },
+    {
+      "id": "fruit-snack",
+      "name": "Fruit snack",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/fruit-snack.png"
+    },
+    {
+      "id": "mini-muffin",
+      "name": "Mini muffin",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/mini-muffin.png"
+    },
+    {
+      "id": "protein-cookie",
+      "name": "Protein cookie",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/protein-cookie.png"
+    },
+    {
+      "id": "energy-ball",
+      "name": "Energy ball",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/energy-ball.png"
+    },
+    {
+      "id": "date-bar",
+      "name": "Date bar",
+      "category": "Snacks",
+      "mode": "pieces",
+      "image": "images/date-bar.png"
+    },
+    {
+      "id": "whoopie-pie",
+      "name": "Whoopie pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/whoopie-pie.png"
+    },
+    {
+      "id": "jam-thumbprint-cookie",
+      "name": "Jam thumbprint cookie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/jam-thumbprint-cookie.png"
+    },
+    {
+      "id": "snickerdoodle",
+      "name": "Snickerdoodle",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/snickerdoodle.png"
+    },
+    {
+      "id": "shortbread-cookie",
+      "name": "Shortbread cookie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/shortbread-cookie.png"
+    },
+    {
+      "id": "molasses-cookie",
+      "name": "Molasses cookie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/molasses-cookie.png"
+    },
+    {
+      "id": "double-chocolate-cookie",
+      "name": "Double chocolate cookie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/double-chocolate-cookie.png"
+    },
+    {
+      "id": "meringue-kiss",
+      "name": "Meringue kiss",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/meringue-kiss.png"
+    },
+    {
+      "id": "florentine-biscuit",
+      "name": "Florentine biscuit",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/florentine-biscuit.png"
+    },
+    {
+      "id": "madeleine",
+      "name": "Madeleine",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/madeleine.png"
+    },
+    {
+      "id": "palmier",
+      "name": "Palmier",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/palmier.png"
+    },
+    {
+      "id": "canele",
+      "name": "Canelé",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/canele.png"
+    },
+    {
+      "id": "financier",
+      "name": "Financier",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/financier.png"
+    },
+    {
+      "id": "paris-brest",
+      "name": "Paris-Brest",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/paris-brest.png"
+    },
+    {
+      "id": "crepe-cake",
+      "name": "Crêpe cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/crepe-cake.png"
+    },
+    {
+      "id": "ice-cream-cake",
+      "name": "Ice cream cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/ice-cream-cake.png"
+    },
+    {
+      "id": "chocolate-tart",
+      "name": "Chocolate tart",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/chocolate-tart.png"
+    },
+    {
+      "id": "coconut-cream-pie",
+      "name": "Coconut cream pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/coconut-cream-pie.png"
+    },
+    {
+      "id": "boston-cream-pie",
+      "name": "Boston cream pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/boston-cream-pie.png"
+    },
+    {
+      "id": "buttermilk-pie",
+      "name": "Buttermilk pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/buttermilk-pie.png"
+    },
+    {
+      "id": "strawberry-pie",
+      "name": "Strawberry pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/strawberry-pie.png"
+    },
+    {
+      "id": "rhubarb-pie",
+      "name": "Rhubarb pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/rhubarb-pie.png"
+    },
+    {
+      "id": "blackberry-pie",
+      "name": "Blackberry pie",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/blackberry-pie.png"
+    },
+    {
+      "id": "caramel-apple",
+      "name": "Caramel apple",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/caramel-apple.png"
+    },
+    {
+      "id": "banana-split",
+      "name": "Banana split",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/banana-split.png"
+    },
+    {
+      "id": "strawberry-cheesecake",
+      "name": "Strawberry cheesecake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/strawberry-cheesecake.png"
+    },
+    {
+      "id": "chocolate-cheesecake",
+      "name": "Chocolate cheesecake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/chocolate-cheesecake.png"
+    },
+    {
+      "id": "burnt-almond-torte",
+      "name": "Burnt almond torte",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/burnt-almond-torte.png"
+    },
+    {
+      "id": "german-chocolate-cake",
+      "name": "German chocolate cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/german-chocolate-cake.png"
+    },
+    {
+      "id": "hummingbird-cake",
+      "name": "Hummingbird cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/hummingbird-cake.png"
+    },
+    {
+      "id": "bundt-cake",
+      "name": "Bundt cake",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/bundt-cake.png"
+    },
+    {
+      "id": "lemon-loaf",
+      "name": "Lemon loaf",
+      "category": "Desserts",
+      "mode": "pieces",
+      "image": "images/lemon-loaf.png"
+    },
+    {
+      "id": "bread-pudding",
+      "name": "Bread pudding",
+      "category": "Desserts",
+      "mode": "serving",
+      "image": "images/bread-pudding.png"
+    },
+    {
+      "id": "chicken-marsala",
+      "name": "Chicken marsala",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/chicken-marsala.png"
+    },
+    {
+      "id": "chicken-piccata",
+      "name": "Chicken piccata",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/chicken-piccata.png"
+    },
+    {
+      "id": "chicken-saltimbocca",
+      "name": "Chicken saltimbocca",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-saltimbocca.png"
+    },
+    {
+      "id": "veal-parmesan",
+      "name": "Veal Parmesan",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/veal-parmesan.png"
+    },
+    {
+      "id": "chicken-cordon-bleu",
+      "name": "Chicken cordon bleu",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-cordon-bleu.png"
+    },
+    {
+      "id": "pork-milanese",
+      "name": "Pork Milanese",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/pork-milanese.png"
+    },
+    {
+      "id": "beef-roulade",
+      "name": "Beef roulade",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/beef-roulade.png"
+    },
+    {
+      "id": "pork-knuckle",
+      "name": "Pork knuckle",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/pork-knuckle.png"
+    },
+    {
+      "id": "bangers-and-mash",
+      "name": "Bangers and mash",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/bangers-and-mash.png"
+    },
+    {
+      "id": "cornish-pasty",
+      "name": "Cornish pasty",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/cornish-pasty.png"
+    },
+    {
+      "id": "yorkshire-pudding",
+      "name": "Yorkshire pudding",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/yorkshire-pudding.png"
+    },
+    {
+      "id": "cottage-pie",
+      "name": "Cottage pie",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/cottage-pie.png"
+    },
+    {
+      "id": "croque-monsieur",
+      "name": "Croque monsieur",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/croque-monsieur.png"
+    },
+    {
+      "id": "raclette-potato",
+      "name": "Raclette potato",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/raclette-potato.png"
+    },
+    {
+      "id": "tarte-flambee",
+      "name": "Tarte flambée",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/tarte-flambee.png"
+    },
+    {
+      "id": "potato-croquette",
+      "name": "Potato croquette",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/potato-croquette.png"
+    },
+    {
+      "id": "stuffed-paratha",
+      "name": "Stuffed paratha",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/stuffed-paratha.png"
+    },
+    {
+      "id": "aloo-samosa",
+      "name": "Aloo samosa",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/aloo-samosa.png"
+    },
+    {
+      "id": "dhokla",
+      "name": "Dhokla",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/dhokla.png"
+    },
+    {
+      "id": "paneer-pakora",
+      "name": "Paneer pakora",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/paneer-pakora.png"
+    },
+    {
+      "id": "pani-puri",
+      "name": "Pani puri",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/pani-puri.png"
+    },
+    {
+      "id": "papri-chaat",
+      "name": "Papri chaat",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/papri-chaat.png"
+    },
+    {
+      "id": "dahi-vada",
+      "name": "Dahi vada",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/dahi-vada.png"
+    },
+    {
+      "id": "uttapam",
+      "name": "Uttapam",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/uttapam.png"
+    },
+    {
+      "id": "appam",
+      "name": "Appam",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/appam.png"
+    },
+    {
+      "id": "puri",
+      "name": "Puri",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/puri.png"
+    },
+    {
+      "id": "pav-bhaji",
+      "name": "Pav bhaji",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/pav-bhaji.png"
+    },
+    {
+      "id": "malai-kofta",
+      "name": "Malai kofta",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/malai-kofta.png"
+    },
+    {
+      "id": "chicken-tikka",
+      "name": "Chicken tikka",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-tikka.png"
+    },
+    {
+      "id": "seekh-kebab",
+      "name": "Seekh kebab",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/seekh-kebab.png"
+    },
+    {
+      "id": "reshmi-kebab",
+      "name": "Reshmi kebab",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/reshmi-kebab.png"
+    },
+    {
+      "id": "lamb-samosa",
+      "name": "Lamb samosa",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/lamb-samosa.png"
+    },
+    {
+      "id": "mantou",
+      "name": "Mantou",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/mantou.png"
+    },
+    {
+      "id": "char-siu",
+      "name": "Char siu",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/char-siu.png"
+    },
+    {
+      "id": "peking-duck-pancake",
+      "name": "Peking duck pancake",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/peking-duck-pancake.png"
+    },
+    {
+      "id": "jianbing",
+      "name": "Jianbing",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/jianbing.png"
+    },
+    {
+      "id": "chinese-tea-egg",
+      "name": "Chinese tea egg",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chinese-tea-egg.png"
+    },
+    {
+      "id": "shrimp-cheung-fun",
+      "name": "Shrimp cheung fun",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/shrimp-cheung-fun.png"
+    },
+    {
+      "id": "sticky-rice-dumpling",
+      "name": "Sticky rice dumpling",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/sticky-rice-dumpling.png"
+    },
+    {
+      "id": "beef-potsticker",
+      "name": "Beef potsticker",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/beef-potsticker.png"
+    },
+    {
+      "id": "pork-tonkatsu-sandwich",
+      "name": "Pork tonkatsu sandwich",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/pork-tonkatsu-sandwich.png"
+    },
+    {
+      "id": "yaki-onigiri",
+      "name": "Yaki onigiri",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/yaki-onigiri.png"
+    },
+    {
+      "id": "tamagoyaki",
+      "name": "Tamagoyaki",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/tamagoyaki.png"
+    },
+    {
+      "id": "salmon-teriyaki-onigiri",
+      "name": "Salmon teriyaki onigiri",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/salmon-teriyaki-onigiri.png"
+    },
+    {
+      "id": "chicken-karaage",
+      "name": "Chicken karaage",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-karaage.png"
+    },
+    {
+      "id": "banh-cuon",
+      "name": "Bánh cuốn",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/banh-cuon.png"
+    },
+    {
+      "id": "lumpia",
+      "name": "Lumpia",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/lumpia.png"
+    },
+    {
+      "id": "korean-seafood-pancake",
+      "name": "Korean seafood pancake",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/korean-seafood-pancake.png"
+    },
+    {
+      "id": "injera",
+      "name": "Injera",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/injera.png"
+    },
+    {
+      "id": "sambusa",
+      "name": "Sambusa",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/sambusa.png"
+    },
+    {
+      "id": "beef-suya",
+      "name": "Beef suya",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/beef-suya.png"
+    },
+    {
+      "id": "akara",
+      "name": "Akara",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/akara.png"
+    },
+    {
+      "id": "moi-moi",
+      "name": "Moi moi",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/moi-moi.png"
+    },
+    {
+      "id": "fufu",
+      "name": "Fufu",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/fufu.png"
+    },
+    {
+      "id": "bunny-chow",
+      "name": "Bunny chow",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/bunny-chow.png"
+    },
+    {
+      "id": "vetkoek",
+      "name": "Vetkoek",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/vetkoek.png"
+    },
+    {
+      "id": "bobotie",
+      "name": "Bobotie",
+      "category": "Prepared foods",
+      "mode": "serving",
+      "image": "images/bobotie.png"
+    },
+    {
+      "id": "sfiha",
+      "name": "Sfiha",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/sfiha.png"
+    },
+    {
+      "id": "zaatar-manakish",
+      "name": "Zaatar manakish",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/zaatar-manakish.png"
+    },
+    {
+      "id": "cheese-manakish",
+      "name": "Cheese manakish",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/cheese-manakish.png"
+    },
+    {
+      "id": "lamb-shawarma",
+      "name": "Lamb shawarma",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/lamb-shawarma.png"
+    },
+    {
+      "id": "sabich",
+      "name": "Sabich",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/sabich.png"
+    },
+    {
+      "id": "turkish-pide",
+      "name": "Turkish pide",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/turkish-pide.png"
+    },
+    {
+      "id": "gozleme",
+      "name": "Gözleme",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/gozleme.png"
+    },
+    {
+      "id": "bagel-pizza",
+      "name": "Bagel pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/bagel-pizza.png"
+    },
+    {
+      "id": "detroit-style-pizza",
+      "name": "Detroit style pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/detroit-style-pizza.png"
+    },
+    {
+      "id": "new-york-pizza-slice",
+      "name": "New York pizza slice",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/new-york-pizza-slice.png"
+    },
+    {
+      "id": "buffalo-chicken-pizza",
+      "name": "Buffalo chicken pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/buffalo-chicken-pizza.png"
+    },
+    {
+      "id": "mushroom-pizza",
+      "name": "Mushroom pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/mushroom-pizza.png"
+    },
+    {
+      "id": "four-cheese-pizza",
+      "name": "Four cheese pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/four-cheese-pizza.png"
+    },
+    {
+      "id": "meat-lovers-pizza",
+      "name": "Meat lovers pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/meat-lovers-pizza.png"
+    },
+    {
+      "id": "pesto-pizza",
+      "name": "Pesto pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/pesto-pizza.png"
+    },
+    {
+      "id": "prosciutto-arugula-pizza",
+      "name": "Prosciutto arugula pizza",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/prosciutto-arugula-pizza.png"
+    },
+    {
+      "id": "cheese-breadstick",
+      "name": "Cheese breadstick",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/cheese-breadstick.png"
+    },
+    {
+      "id": "garlic-cheesy-bread",
+      "name": "Garlic cheesy bread",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/garlic-cheesy-bread.png"
+    },
+    {
+      "id": "garlic-parmesan-wing",
+      "name": "Garlic Parmesan wing",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/garlic-parmesan-wing.png"
+    },
+    {
+      "id": "lemon-pepper-wing",
+      "name": "Lemon pepper wing",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/lemon-pepper-wing.png"
+    },
+    {
+      "id": "bbq-chicken-wing",
+      "name": "BBQ chicken wing",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/bbq-chicken-wing.png"
+    },
+    {
+      "id": "chicken-bacon-ranch-wrap",
+      "name": "Chicken bacon ranch wrap",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/chicken-bacon-ranch-wrap.png"
+    },
+    {
+      "id": "spicy-chicken-sandwich",
+      "name": "Spicy chicken sandwich",
+      "category": "Prepared foods",
+      "mode": "pieces",
+      "image": "images/spicy-chicken-sandwich.png"
+    },
+    {
+      "id": "beet-salad",
+      "name": "Beet salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/beet-salad.png",
+      "levels": [
+        "images/beet-salad-1.png",
+        "images/beet-salad-2.png",
+        "images/beet-salad-3.png",
+        "images/beet-salad.png"
+      ]
+    },
+    {
+      "id": "spinach-salad",
+      "name": "Spinach salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/spinach-salad.png",
+      "levels": [
+        "images/spinach-salad-1.png",
+        "images/spinach-salad-2.png",
+        "images/spinach-salad-3.png",
+        "images/spinach-salad.png"
+      ]
+    },
+    {
+      "id": "wedge-salad",
+      "name": "Wedge salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/wedge-salad.png",
+      "levels": [
+        "images/wedge-salad-1.png",
+        "images/wedge-salad-2.png",
+        "images/wedge-salad-3.png",
+        "images/wedge-salad.png"
+      ]
+    },
+    {
+      "id": "arugula-salad",
+      "name": "Arugula salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/arugula-salad.png",
+      "levels": [
+        "images/arugula-salad-1.png",
+        "images/arugula-salad-2.png",
+        "images/arugula-salad-3.png",
+        "images/arugula-salad.png"
+      ]
+    },
+    {
+      "id": "asian-chicken-salad",
+      "name": "Asian chicken salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/asian-chicken-salad.png",
+      "levels": [
+        "images/asian-chicken-salad-1.png",
+        "images/asian-chicken-salad-2.png",
+        "images/asian-chicken-salad-3.png",
+        "images/asian-chicken-salad.png"
+      ]
+    },
+    {
+      "id": "thai-beef-salad",
+      "name": "Thai beef salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/thai-beef-salad.png",
+      "levels": [
+        "images/thai-beef-salad-1.png",
+        "images/thai-beef-salad-2.png",
+        "images/thai-beef-salad-3.png",
+        "images/thai-beef-salad.png"
+      ]
+    },
+    {
+      "id": "watermelon-feta-salad",
+      "name": "Watermelon feta salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/watermelon-feta-salad.png",
+      "levels": [
+        "images/watermelon-feta-salad-1.png",
+        "images/watermelon-feta-salad-2.png",
+        "images/watermelon-feta-salad-3.png",
+        "images/watermelon-feta-salad.png"
+      ]
+    },
+    {
+      "id": "kale-caesar-salad",
+      "name": "Kale Caesar salad",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/kale-caesar-salad.png",
+      "levels": [
+        "images/kale-caesar-salad-1.png",
+        "images/kale-caesar-salad-2.png",
+        "images/kale-caesar-salad-3.png",
+        "images/kale-caesar-salad.png"
+      ]
+    },
+    {
+      "id": "white-bean-soup",
+      "name": "White bean soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/white-bean-soup.png",
+      "levels": [
+        "images/white-bean-soup-1.png",
+        "images/white-bean-soup-2.png",
+        "images/white-bean-soup-3.png",
+        "images/white-bean-soup.png"
+      ]
+    },
+    {
+      "id": "tortellini-soup",
+      "name": "Tortellini soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/tortellini-soup.png",
+      "levels": [
+        "images/tortellini-soup-1.png",
+        "images/tortellini-soup-2.png",
+        "images/tortellini-soup-3.png",
+        "images/tortellini-soup.png"
+      ]
+    },
+    {
+      "id": "chicken-gnocchi-soup",
+      "name": "Chicken gnocchi soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/chicken-gnocchi-soup.png",
+      "levels": [
+        "images/chicken-gnocchi-soup-1.png",
+        "images/chicken-gnocchi-soup-2.png",
+        "images/chicken-gnocchi-soup-3.png",
+        "images/chicken-gnocchi-soup.png"
+      ]
+    },
+    {
+      "id": "roasted-red-pepper-soup",
+      "name": "Roasted red pepper soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/roasted-red-pepper-soup.png",
+      "levels": [
+        "images/roasted-red-pepper-soup-1.png",
+        "images/roasted-red-pepper-soup-2.png",
+        "images/roasted-red-pepper-soup-3.png",
+        "images/roasted-red-pepper-soup.png"
+      ]
+    },
+    {
+      "id": "carrot-ginger-soup",
+      "name": "Carrot ginger soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/carrot-ginger-soup.png",
+      "levels": [
+        "images/carrot-ginger-soup-1.png",
+        "images/carrot-ginger-soup-2.png",
+        "images/carrot-ginger-soup-3.png",
+        "images/carrot-ginger-soup.png"
+      ]
+    },
+    {
+      "id": "cream-of-mushroom-soup",
+      "name": "Cream of mushroom soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/cream-of-mushroom-soup.png",
+      "levels": [
+        "images/cream-of-mushroom-soup-1.png",
+        "images/cream-of-mushroom-soup-2.png",
+        "images/cream-of-mushroom-soup-3.png",
+        "images/cream-of-mushroom-soup.png"
+      ]
+    },
+    {
+      "id": "vegetable-beef-soup",
+      "name": "Vegetable beef soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/vegetable-beef-soup.png",
+      "levels": [
+        "images/vegetable-beef-soup-1.png",
+        "images/vegetable-beef-soup-2.png",
+        "images/vegetable-beef-soup-3.png",
+        "images/vegetable-beef-soup.png"
+      ]
+    },
+    {
+      "id": "chicken-corn-soup",
+      "name": "Chicken corn soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/chicken-corn-soup.png",
+      "levels": [
+        "images/chicken-corn-soup-1.png",
+        "images/chicken-corn-soup-2.png",
+        "images/chicken-corn-soup-3.png",
+        "images/chicken-corn-soup.png"
+      ]
+    },
+    {
+      "id": "pozole-rojo",
+      "name": "Pozole rojo",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/pozole-rojo.png",
+      "levels": [
+        "images/pozole-rojo-1.png",
+        "images/pozole-rojo-2.png",
+        "images/pozole-rojo-3.png",
+        "images/pozole-rojo.png"
+      ]
+    },
+    {
+      "id": "sopa-de-fideo",
+      "name": "Sopa de fideo",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/sopa-de-fideo.png",
+      "levels": [
+        "images/sopa-de-fideo-1.png",
+        "images/sopa-de-fideo-2.png",
+        "images/sopa-de-fideo-3.png",
+        "images/sopa-de-fideo.png"
+      ]
+    },
+    {
+      "id": "caldo-de-res",
+      "name": "Caldo de res",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/caldo-de-res.png",
+      "levels": [
+        "images/caldo-de-res-1.png",
+        "images/caldo-de-res-2.png",
+        "images/caldo-de-res-3.png",
+        "images/caldo-de-res.png"
+      ]
+    },
+    {
+      "id": "albondigas-soup",
+      "name": "Albondigas soup",
+      "category": "Salads and soups",
+      "mode": "fill",
+      "image": "images/albondigas-soup.png",
+      "levels": [
+        "images/albondigas-soup-1.png",
+        "images/albondigas-soup-2.png",
+        "images/albondigas-soup-3.png",
+        "images/albondigas-soup.png"
+      ]
+    },
+    {
+      "id": "chicken-adobo",
+      "name": "Chicken adobo",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/chicken-adobo.png",
+      "levels": [
+        "images/chicken-adobo-1.png",
+        "images/chicken-adobo-2.png",
+        "images/chicken-adobo-3.png",
+        "images/chicken-adobo.png"
+      ]
+    },
+    {
+      "id": "beef-rendang",
+      "name": "Beef rendang",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/beef-rendang.png",
+      "levels": [
+        "images/beef-rendang-1.png",
+        "images/beef-rendang-2.png",
+        "images/beef-rendang-3.png",
+        "images/beef-rendang.png"
+      ]
+    },
+    {
+      "id": "pork-sisig",
+      "name": "Pork sisig",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/pork-sisig.png",
+      "levels": [
+        "images/pork-sisig-1.png",
+        "images/pork-sisig-2.png",
+        "images/pork-sisig-3.png",
+        "images/pork-sisig.png"
+      ]
+    },
+    {
+      "id": "chicken-tinola",
+      "name": "Chicken tinola",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/chicken-tinola.png",
+      "levels": [
+        "images/chicken-tinola-1.png",
+        "images/chicken-tinola-2.png",
+        "images/chicken-tinola-3.png",
+        "images/chicken-tinola.png"
+      ]
+    },
+    {
+      "id": "oyakodon",
+      "name": "Oyakodon",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/oyakodon.png",
+      "levels": [
+        "images/oyakodon-1.png",
+        "images/oyakodon-2.png",
+        "images/oyakodon-3.png",
+        "images/oyakodon.png"
+      ]
+    },
+    {
+      "id": "gyudon",
+      "name": "Gyudon",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/gyudon.png",
+      "levels": [
+        "images/gyudon-1.png",
+        "images/gyudon-2.png",
+        "images/gyudon-3.png",
+        "images/gyudon.png"
+      ]
+    },
+    {
+      "id": "katsudon",
+      "name": "Katsudon",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/katsudon.png",
+      "levels": [
+        "images/katsudon-1.png",
+        "images/katsudon-2.png",
+        "images/katsudon-3.png",
+        "images/katsudon.png"
+      ]
+    },
+    {
+      "id": "japanese-curry-rice",
+      "name": "Japanese curry rice",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/japanese-curry-rice.png",
+      "levels": [
+        "images/japanese-curry-rice-1.png",
+        "images/japanese-curry-rice-2.png",
+        "images/japanese-curry-rice-3.png",
+        "images/japanese-curry-rice.png"
+      ]
+    },
+    {
+      "id": "mapo-tofu",
+      "name": "Mapo tofu",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/mapo-tofu.png",
+      "levels": [
+        "images/mapo-tofu-1.png",
+        "images/mapo-tofu-2.png",
+        "images/mapo-tofu-3.png",
+        "images/mapo-tofu.png"
+      ]
+    },
+    {
+      "id": "danmuji",
+      "name": "Danmuji",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/danmuji.png",
+      "levels": [
+        "images/danmuji-1.png",
+        "images/danmuji-2.png",
+        "images/danmuji-3.png",
+        "images/danmuji.png"
+      ]
+    },
+    {
+      "id": "kimchi-fried-rice",
+      "name": "Kimchi fried rice",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/kimchi-fried-rice.png",
+      "levels": [
+        "images/kimchi-fried-rice-1.png",
+        "images/kimchi-fried-rice-2.png",
+        "images/kimchi-fried-rice-3.png",
+        "images/kimchi-fried-rice.png"
+      ]
+    },
+    {
+      "id": "sundubu-jjigae",
+      "name": "Sundubu jjigae",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/sundubu-jjigae.png",
+      "levels": [
+        "images/sundubu-jjigae-1.png",
+        "images/sundubu-jjigae-2.png",
+        "images/sundubu-jjigae-3.png",
+        "images/sundubu-jjigae.png"
+      ]
+    },
+    {
+      "id": "paneer-tikka-masala",
+      "name": "Paneer tikka masala",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/paneer-tikka-masala.png",
+      "levels": [
+        "images/paneer-tikka-masala-1.png",
+        "images/paneer-tikka-masala-2.png",
+        "images/paneer-tikka-masala-3.png",
+        "images/paneer-tikka-masala.png"
+      ]
+    },
+    {
+      "id": "matar-paneer",
+      "name": "Matar paneer",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/matar-paneer.png",
+      "levels": [
+        "images/matar-paneer-1.png",
+        "images/matar-paneer-2.png",
+        "images/matar-paneer-3.png",
+        "images/matar-paneer.png"
+      ]
+    },
+    {
+      "id": "kadai-chicken",
+      "name": "Kadai chicken",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/kadai-chicken.png",
+      "levels": [
+        "images/kadai-chicken-1.png",
+        "images/kadai-chicken-2.png",
+        "images/kadai-chicken-3.png",
+        "images/kadai-chicken.png"
+      ]
+    },
+    {
+      "id": "lamb-rogan-josh",
+      "name": "Lamb rogan josh",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/lamb-rogan-josh.png",
+      "levels": [
+        "images/lamb-rogan-josh-1.png",
+        "images/lamb-rogan-josh-2.png",
+        "images/lamb-rogan-josh-3.png",
+        "images/lamb-rogan-josh.png"
+      ]
+    },
+    {
+      "id": "dal-tadka",
+      "name": "Dal tadka",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/dal-tadka.png",
+      "levels": [
+        "images/dal-tadka-1.png",
+        "images/dal-tadka-2.png",
+        "images/dal-tadka-3.png",
+        "images/dal-tadka.png"
+      ]
+    },
+    {
+      "id": "aloo-palak",
+      "name": "Aloo palak",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/aloo-palak.png",
+      "levels": [
+        "images/aloo-palak-1.png",
+        "images/aloo-palak-2.png",
+        "images/aloo-palak-3.png",
+        "images/aloo-palak.png"
+      ]
+    },
+    {
+      "id": "bhindi-masala",
+      "name": "Bhindi masala",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/bhindi-masala.png",
+      "levels": [
+        "images/bhindi-masala-1.png",
+        "images/bhindi-masala-2.png",
+        "images/bhindi-masala-3.png",
+        "images/bhindi-masala.png"
+      ]
+    },
+    {
+      "id": "baingan-bharta",
+      "name": "Baingan bharta",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/baingan-bharta.png",
+      "levels": [
+        "images/baingan-bharta-1.png",
+        "images/baingan-bharta-2.png",
+        "images/baingan-bharta-3.png",
+        "images/baingan-bharta.png"
+      ]
+    },
+    {
+      "id": "jollof-rice",
+      "name": "Jollof rice",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/jollof-rice.png",
+      "levels": [
+        "images/jollof-rice-1.png",
+        "images/jollof-rice-2.png",
+        "images/jollof-rice-3.png",
+        "images/jollof-rice.png"
+      ]
+    },
+    {
+      "id": "egusi-soup",
+      "name": "Egusi soup",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/egusi-soup.png",
+      "levels": [
+        "images/egusi-soup-1.png",
+        "images/egusi-soup-2.png",
+        "images/egusi-soup-3.png",
+        "images/egusi-soup.png"
+      ]
+    },
+    {
+      "id": "peanut-stew",
+      "name": "Peanut stew",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/peanut-stew.png",
+      "levels": [
+        "images/peanut-stew-1.png",
+        "images/peanut-stew-2.png",
+        "images/peanut-stew-3.png",
+        "images/peanut-stew.png"
+      ]
+    },
+    {
+      "id": "doro-wat",
+      "name": "Doro wat",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/doro-wat.png",
+      "levels": [
+        "images/doro-wat-1.png",
+        "images/doro-wat-2.png",
+        "images/doro-wat-3.png",
+        "images/doro-wat.png"
+      ]
+    },
+    {
+      "id": "feijoada",
+      "name": "Feijoada",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/feijoada.png",
+      "levels": [
+        "images/feijoada-1.png",
+        "images/feijoada-2.png",
+        "images/feijoada-3.png",
+        "images/feijoada.png"
+      ]
+    },
+    {
+      "id": "moqueca",
+      "name": "Moqueca",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/moqueca.png",
+      "levels": [
+        "images/moqueca-1.png",
+        "images/moqueca-2.png",
+        "images/moqueca-3.png",
+        "images/moqueca.png"
+      ]
+    },
+    {
+      "id": "picadillo",
+      "name": "Picadillo",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/picadillo.png",
+      "levels": [
+        "images/picadillo-1.png",
+        "images/picadillo-2.png",
+        "images/picadillo-3.png",
+        "images/picadillo.png"
+      ]
+    },
+    {
+      "id": "ropa-vieja",
+      "name": "Ropa vieja",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/ropa-vieja.png",
+      "levels": [
+        "images/ropa-vieja-1.png",
+        "images/ropa-vieja-2.png",
+        "images/ropa-vieja-3.png",
+        "images/ropa-vieja.png"
+      ]
+    },
+    {
+      "id": "rice-and-peas",
+      "name": "Rice and peas",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/rice-and-peas.png",
+      "levels": [
+        "images/rice-and-peas-1.png",
+        "images/rice-and-peas-2.png",
+        "images/rice-and-peas-3.png",
+        "images/rice-and-peas.png"
+      ]
+    },
+    {
+      "id": "jamaican-curry-chicken",
+      "name": "Jamaican curry chicken",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/jamaican-curry-chicken.png",
+      "levels": [
+        "images/jamaican-curry-chicken-1.png",
+        "images/jamaican-curry-chicken-2.png",
+        "images/jamaican-curry-chicken-3.png",
+        "images/jamaican-curry-chicken.png"
+      ]
+    },
+    {
+      "id": "curry-goat",
+      "name": "Curry goat",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/curry-goat.png",
+      "levels": [
+        "images/curry-goat-1.png",
+        "images/curry-goat-2.png",
+        "images/curry-goat-3.png",
+        "images/curry-goat.png"
+      ]
+    },
+    {
+      "id": "callaloo",
+      "name": "Callaloo",
+      "category": "Prepared foods",
+      "mode": "fill",
+      "image": "images/callaloo.png",
+      "levels": [
+        "images/callaloo-1.png",
+        "images/callaloo-2.png",
+        "images/callaloo-3.png",
+        "images/callaloo.png"
+      ]
+    },
+    {
+      "id": "bucatini-allamatriciana",
+      "name": "Bucatini all’amatriciana",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/bucatini-allamatriciana.png",
+      "levels": [
+        "images/bucatini-allamatriciana-1.png",
+        "images/bucatini-allamatriciana-2.png",
+        "images/bucatini-allamatriciana-3.png",
+        "images/bucatini-allamatriciana.png"
+      ]
+    },
+    {
+      "id": "pasta-puttanesca",
+      "name": "Pasta puttanesca",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/pasta-puttanesca.png",
+      "levels": [
+        "images/pasta-puttanesca-1.png",
+        "images/pasta-puttanesca-2.png",
+        "images/pasta-puttanesca-3.png",
+        "images/pasta-puttanesca.png"
+      ]
+    },
+    {
+      "id": "pasta-arrabbiata",
+      "name": "Pasta arrabbiata",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/pasta-arrabbiata.png",
+      "levels": [
+        "images/pasta-arrabbiata-1.png",
+        "images/pasta-arrabbiata-2.png",
+        "images/pasta-arrabbiata-3.png",
+        "images/pasta-arrabbiata.png"
+      ]
+    },
+    {
+      "id": "pasta-alla-norma",
+      "name": "Pasta alla norma",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/pasta-alla-norma.png",
+      "levels": [
+        "images/pasta-alla-norma-1.png",
+        "images/pasta-alla-norma-2.png",
+        "images/pasta-alla-norma-3.png",
+        "images/pasta-alla-norma.png"
+      ]
+    },
+    {
+      "id": "beef-ravioli",
+      "name": "Beef ravioli",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/beef-ravioli.png",
+      "levels": [
+        "images/beef-ravioli-1.png",
+        "images/beef-ravioli-2.png",
+        "images/beef-ravioli-3.png",
+        "images/beef-ravioli.png"
+      ]
+    },
+    {
+      "id": "cheese-tortellini",
+      "name": "Cheese tortellini",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/cheese-tortellini.png",
+      "levels": [
+        "images/cheese-tortellini-1.png",
+        "images/cheese-tortellini-2.png",
+        "images/cheese-tortellini-3.png",
+        "images/cheese-tortellini.png"
+      ]
+    },
+    {
+      "id": "cavatappi",
+      "name": "Cavatappi",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/cavatappi.png",
+      "levels": [
+        "images/cavatappi-1.png",
+        "images/cavatappi-2.png",
+        "images/cavatappi-3.png",
+        "images/cavatappi.png"
+      ]
+    },
+    {
+      "id": "orecchiette",
+      "name": "Orecchiette",
+      "category": "Pasta and noodles",
+      "mode": "fill",
+      "image": "images/orecchiette.png",
+      "levels": [
+        "images/orecchiette-1.png",
+        "images/orecchiette-2.png",
+        "images/orecchiette-3.png",
+        "images/orecchiette.png"
+      ]
+    },
+    {
+      "id": "artichoke-dip",
+      "name": "Artichoke dip",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/artichoke-dip.png",
+      "levels": [
+        "images/artichoke-dip-1.png",
+        "images/artichoke-dip-2.png",
+        "images/artichoke-dip-3.png",
+        "images/artichoke-dip.png"
+      ]
+    },
+    {
+      "id": "black-olive-tapenade",
+      "name": "Black olive tapenade",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/black-olive-tapenade.png",
+      "levels": [
+        "images/black-olive-tapenade-1.png",
+        "images/black-olive-tapenade-2.png",
+        "images/black-olive-tapenade-3.png",
+        "images/black-olive-tapenade.png"
+      ]
+    },
+    {
+      "id": "muhammara",
+      "name": "Muhammara",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/muhammara.png",
+      "levels": [
+        "images/muhammara-1.png",
+        "images/muhammara-2.png",
+        "images/muhammara-3.png",
+        "images/muhammara.png"
+      ]
+    },
+    {
+      "id": "white-bean-dip",
+      "name": "White bean dip",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/white-bean-dip.png",
+      "levels": [
+        "images/white-bean-dip-1.png",
+        "images/white-bean-dip-2.png",
+        "images/white-bean-dip-3.png",
+        "images/white-bean-dip.png"
+      ]
+    },
+    {
+      "id": "harissa",
+      "name": "Harissa",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/harissa.png",
+      "levels": [
+        "images/harissa-1.png",
+        "images/harissa-2.png",
+        "images/harissa-3.png",
+        "images/harissa.png"
+      ]
+    },
+    {
+      "id": "red-enchilada-sauce",
+      "name": "Red enchilada sauce",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/red-enchilada-sauce.png",
+      "levels": [
+        "images/red-enchilada-sauce-1.png",
+        "images/red-enchilada-sauce-2.png",
+        "images/red-enchilada-sauce-3.png",
+        "images/red-enchilada-sauce.png"
+      ]
+    },
+    {
+      "id": "pesto-rosso",
+      "name": "Pesto rosso",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/pesto-rosso.png",
+      "levels": [
+        "images/pesto-rosso-1.png",
+        "images/pesto-rosso-2.png",
+        "images/pesto-rosso-3.png",
+        "images/pesto-rosso.png"
+      ]
+    },
+    {
+      "id": "garlic-butter",
+      "name": "Garlic butter",
+      "category": "Sauces and dips",
+      "mode": "fill",
+      "image": "images/garlic-butter.png",
+      "levels": [
+        "images/garlic-butter-1.png",
+        "images/garlic-butter-2.png",
+        "images/garlic-butter-3.png",
+        "images/garlic-butter.png"
+      ]
+    },
+    {
+      "id": "cashew-butter",
+      "name": "Cashew butter",
+      "category": "Nuts and spreads",
+      "mode": "fill",
+      "image": "images/cashew-butter.png",
+      "levels": [
+        "images/cashew-butter-1.png",
+        "images/cashew-butter-2.png",
+        "images/cashew-butter-3.png",
+        "images/cashew-butter.png"
+      ]
+    },
+    {
+      "id": "pistachio-butter",
+      "name": "Pistachio butter",
+      "category": "Nuts and spreads",
+      "mode": "fill",
+      "image": "images/pistachio-butter.png",
+      "levels": [
+        "images/pistachio-butter-1.png",
+        "images/pistachio-butter-2.png",
+        "images/pistachio-butter-3.png",
+        "images/pistachio-butter.png"
+      ]
+    },
+    {
+      "id": "raspberry-jam",
+      "name": "Raspberry jam",
+      "category": "Nuts and spreads",
+      "mode": "fill",
+      "image": "images/raspberry-jam.png",
+      "levels": [
+        "images/raspberry-jam-1.png",
+        "images/raspberry-jam-2.png",
+        "images/raspberry-jam-3.png",
+        "images/raspberry-jam.png"
+      ]
+    },
+    {
+      "id": "apricot-jam",
+      "name": "Apricot jam",
+      "category": "Nuts and spreads",
+      "mode": "fill",
+      "image": "images/apricot-jam.png",
+      "levels": [
+        "images/apricot-jam-1.png",
+        "images/apricot-jam-2.png",
+        "images/apricot-jam-3.png",
+        "images/apricot-jam.png"
+      ]
+    },
+    {
+      "id": "mango-chia-pudding",
+      "name": "Mango chia pudding",
+      "category": "Breakfast",
+      "mode": "fill",
+      "image": "images/mango-chia-pudding.png",
+      "levels": [
+        "images/mango-chia-pudding-1.png",
+        "images/mango-chia-pudding-2.png",
+        "images/mango-chia-pudding-3.png",
+        "images/mango-chia-pudding.png"
+      ]
+    },
+    {
+      "id": "banana-oatmeal",
+      "name": "Banana oatmeal",
+      "category": "Breakfast",
+      "mode": "fill",
+      "image": "images/banana-oatmeal.png",
+      "levels": [
+        "images/banana-oatmeal-1.png",
+        "images/banana-oatmeal-2.png",
+        "images/banana-oatmeal-3.png",
+        "images/banana-oatmeal.png"
+      ]
+    },
+    {
+      "id": "bircher-muesli",
+      "name": "Bircher muesli",
+      "category": "Breakfast",
+      "mode": "fill",
+      "image": "images/bircher-muesli.png",
+      "levels": [
+        "images/bircher-muesli-1.png",
+        "images/bircher-muesli-2.png",
+        "images/bircher-muesli-3.png",
+        "images/bircher-muesli.png"
+      ]
+    },
+    {
+      "id": "peanut-butter-granola",
+      "name": "Peanut butter granola",
+      "category": "Breakfast",
+      "mode": "fill",
+      "image": "images/peanut-butter-granola.png",
+      "levels": [
+        "images/peanut-butter-granola-1.png",
+        "images/peanut-butter-granola-2.png",
+        "images/peanut-butter-granola-3.png",
+        "images/peanut-butter-granola.png"
+      ]
     }
   ]
 }

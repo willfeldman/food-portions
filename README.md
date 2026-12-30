@@ -1,6 +1,6 @@
 # Food Portions
 
-**1,200 foods and drinks. 2,581 transparent PNGs.** Pick a food and drag the slider to see what half, one, or several portions look like.
+**1,500 foods and drinks. 3,109 transparent PNGs.** Pick a food and drag the slider to see what half, one, or several portions look like.
 
 [Try the interactive gallery](https://willfeldman.github.io/food-portions/) · [Try the fill levels](https://willfeldman.github.io/food-portions/?mode=fill#orange-juice) · [Browse 64 cocktails](https://willfeldman.github.io/food-portions/?category=Cocktails#espresso-martini) · [Browse the PNGs](images/) · [Download everything](https://github.com/willfeldman/food-portions/archive/refs/heads/main.zip)
 
@@ -67,7 +67,7 @@ Use `PortionIllustration(food: food, amount: amount).frame(height: 160)` if you 
 | `serving` | A smaller or larger serving, repeated above one | Roast beef |
 | `fill` | Four fill levels blended as you drag | White rice |
 
-[Browse 455 foods and drinks with fill levels](https://willfeldman.github.io/food-portions/?mode=fill#chicken-tortilla-soup). The slider blends adjacent images between quarter servings and fades below ¼. Sixteen foods also include an individual piece. The images illustrate changes in quantity. A portion has no built-in weight or nutritional value.
+[Browse 531 foods and drinks with fill levels](https://willfeldman.github.io/food-portions/?mode=fill#jollof-rice). The slider blends adjacent images between quarter servings and fades below ¼. Sixteen foods also include an individual piece. The images illustrate changes in quantity. A portion has no built-in weight or nutritional value.
 
 ## Run locally
 
